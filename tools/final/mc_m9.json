@@ -15,7 +15,7 @@
  ["Binding of the signalling molecule to the ligand-binding site, which turns the receptor on.",0,"That is receptor activation, the step before transduction."],
  ["Removing phosphate groups from activated proteins so the cell can respond to new signals.",0,"That is part of signal termination."],
  ["Release of the signalling molecule from the signalling cell into the extracellular space.",0,"Release happens before any of the four steps in the responding cell."],
- ["Relay of the message through a series of proteins activated or inactivated in sequence, often by phosphorylation.",1,"The activated receptor passes the signal through a pathway of distinct proteins, and the signal is amplified along the way."]]},
+ ["Relay of the message through a series of proteins activated in sequence, often by phosphorylation.",1,"The activated receptor passes the signal through a pathway of distinct proteins, and the signal is amplified along the way."]]},
 
 {"ch":2,"p":"130","src":"review","q":"Which statement about signalling distances is correct?","opts":[
  ["Paracrine signals travel through the bloodstream to reach nearby organs.",0,"Paracrine signals move by diffusion to neighbouring cells, not through the blood."],
@@ -37,7 +37,7 @@
 
 {"ch":3,"p":"131","src":"review","q":"Cortisol is a steroid hormone. Where is its receptor, and why?","opts":[
  ["On the cell surface, because steroid hormones are polar and cannot cross the membrane.",0,"Steroids are nonpolar, which is why they cross the membrane."],
- ["Inside the cell (cytosol or nucleus), because the nonpolar hormone crosses the membrane's hydrophobic core.",1,"Nonpolar signals do not need a surface receptor; they bind receptors in the cytosol or nucleus."],
+ ["Inside the cell, because the nonpolar hormone crosses the membrane's hydrophobic core.",1,"Nonpolar signals do not need a surface receptor; they bind receptors in the cytosol or nucleus."],
  ["On the cell surface, because every hormone carried in the blood needs a surface receptor.",0,"Being carried in the blood does not decide receptor location; chemical nature does."],
  ["Inside the cell, because cortisol enters through a ligand-gated ion channel in the membrane.",0,"Ligand-gated channels let ions through, not steroids; cortisol diffuses across the lipid bilayer."]]},
 
@@ -72,7 +72,7 @@
  ["Receptor protein: on cells of target organs such as the heart",1,"Epinephrine binds receptors on heart, lung, stomach and kidney cells."]]},
 
 {"ch":0,"p":"127","src":"new","q":"Which statement about cell communication is correct?","opts":[
- ["Prokaryotes and eukaryotes both need a signalling cell, signalling molecule, receptor and responding cell.",1,"The notes say all communication between cells, prokaryotic or eukaryotic, uses these four elements."],
+ ["Prokaryotes and eukaryotes both use the same four elements to communicate between cells.",1,"The notes say all communication between cells, prokaryotic or eukaryotic, uses these four elements."],
  ["Bacteria have no receptors, so they detect signals only by taking up DNA directly.",0,"Pneumococcal bacteria express a receptor for the peptide; DNA uptake is the response."],
  ["Only multicellular organisms relay a signal from the receptor by signal transduction.",0,"In bacteria the signal is relayed by signal transduction to the nucleoid."],
  ["In a multicellular organism, signalling needs only a signalling molecule and a receptor.",0,"The notes say multicellular organisms need the same four elements."]]},

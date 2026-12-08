@@ -11,7 +11,7 @@
     "That is the other requirement; this scenario is about cytoplasm, not DNA."
    ],
    [
-    "The parent cell must be big enough to divide in two so each daughter gets adequate cytoplasmic components",
+    "The parent cell must be big enough that each daughter gets adequate cytoplasmic components",
     1,
     "This is the second requirement in your notes, the one about cytoplasm."
    ],
@@ -112,7 +112,7 @@
   ]
  },
  {
-  "ch": 4,
+  "ch": 3,
   "p": "165",
   "src": "review",
   "q": "Why must primase make an RNA primer before DNA polymerase can work?",
@@ -151,7 +151,7 @@
     "Neither helicase nor primase reads a template to make DNA; DNA polymerase makes both strands."
    ],
    [
-    "The template strands are antiparallel and DNA polymerase only works 5′ to 3′, so the new strands grow in opposite directions",
+    "The templates are antiparallel and DNA polymerase only adds 5′ to 3′, so the strands grow opposite ways",
     1,
     "One new strand can grow toward the fork continuously; the other must grow away from it in fragments."
    ],
@@ -202,7 +202,7 @@
   "q": "How does telomerase restore the 3′ end of a shortened template strand?",
   "opts": [
    [
-    "It uses its own built-in RNA template to add DNA repeats to the 3′-OH end (reverse transcriptase activity)",
+    "It uses its own built-in RNA template to add DNA repeats to the 3′-OH end",
     1,
     "Telomerase carries an RNA template complementary to the telomere repeat and copies it into DNA."
    ],
@@ -464,9 +464,9 @@
     "U is an RNA base; DNA uses T."
    ],
    [
-    "5′-GCAT-3′",
+    "5′-ATGC-3′",
     0,
-    "This is the right letters read in reverse, so it does not pair base by base with the template."
+    "This copies the template letters instead of pairing A with T and G with C."
    ],
    [
     "5′-TACG-3′",
@@ -571,7 +571,7 @@
     "Only the circular chromosome has a single origin; linear ones have many."
    ],
    [
-    "Forks move in both directions from an origin, and each fork has a leading and a lagging strand",
+    "Forks move both ways from each origin, each with a leading and a lagging strand",
     1,
     "Replication is bidirectional in both, and every fork makes one leading and one lagging strand."
    ],
@@ -744,7 +744,7 @@
     "The ring forms at the equator, perpendicular to the spindle axis."
    ],
    [
-    "Actin filaments, on the inner face of the membrane at the equator, perpendicular to the old spindle",
+    "Actin filaments, at the equator, perpendicular to the old spindle axis",
     1,
     "The ring contracts there and pinches the cytoplasm into two daughter cells."
    ],
@@ -767,7 +767,7 @@
     "Mitosis is an equational division; each nucleus has the same number as the parent."
    ],
    [
-    "One cell with two nuclei, each with a full set of chromosomes identical to the parent's",
+    "One cell with two nuclei, each with the parent's full chromosome set",
     1,
     "Mitosis divides the nucleus; without cytokinesis the cytoplasm is never split."
    ],

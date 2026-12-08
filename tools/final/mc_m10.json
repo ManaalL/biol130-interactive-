@@ -45,7 +45,7 @@
  ["The ability of the cadherin to bind a cadherin on the adjacent cell",0,"Binding between cadherins uses the extracellular domain, which is intact."],
  ["The ability of the cell to attach to the extracellular matrix",0,"Cell to ECM attachment is the job of integrins."],
  ["The passage of ions directly between the two cells' cytoplasms",0,"Ions pass through gap junctions, which are made of connexins."],
- ["The link to the cytoskeleton, which connects the cytoskeletons of neighbouring cells",1,"The cytoplasmic part links to the cytoskeleton, which gives structural continuity from cell to cell."]]},
+ ["The link between the cadherin and the cell's internal cytoskeleton",1,"The cytoplasmic part links to the cytoskeleton, which gives structural continuity from cell to cell."]]},
 
 {"ch":7,"p":"152","src":"review","q":"Which feature belongs to a tight junction but NOT to an adherens junction?","opts":[
  ["It is built from cadherins that bind cadherins on the neighbouring cell.",0,"That describes the adherens junction; tight junctions are made of claudins and occludins."],
@@ -54,7 +54,7 @@
  ["It forms button-like spot welds linked to intermediate filaments.",0,"That describes desmosomes, not either junction in the question."]]},
 
 {"ch":6,"p":"151","src":"review","q":"A disease destroys the cadherins of desmosomes in the epidermis. What is the most likely result when the skin is rubbed?","opts":[
- ["Keratinocytes pull apart from each other, because cell-to-cell links to intermediate filaments are lost.",1,"Desmosomes join neighbouring cells and link their intermediate filaments, spreading mechanical stress across the tissue."],
+ ["Keratinocytes pull apart, because cell-to-cell links to intermediate filaments are lost.",1,"Desmosomes join neighbouring cells and link their intermediate filaments, spreading mechanical stress across the tissue."],
  ["The epidermis lifts off the basal lamina, because cell-to-matrix links are lost.",0,"Attachment to the basal lamina is by hemidesmosomes, which use integrins."],
  ["Substances leak between keratinocytes, because the sealed barrier between them is lost.",0,"Sealing the space between cells is the job of tight junctions."],
  ["Ions can no longer pass between keratinocytes, because the connexon channels are lost.",0,"Connexons belong to gap junctions, not desmosomes."]]},
