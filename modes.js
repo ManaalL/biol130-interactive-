@@ -9,7 +9,8 @@ const META = (window.STUDY&&STUDY.modules||[]).find(m=>m.id===MOD) || {};
 const BANK = ((window.STUDY&&STUDY.exam&&STUDY.exam[MOD])||[]);
 const REV = ((window.STUDY&&STUDY.review)||[]).filter(r=>r.mod===MOD);
 const esc = s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const strip = s=>String(s||"").replace(/<[^>]+>/g,"").replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g,"$1");
+const decode = s=>{ const t=document.createElement("textarea"); t.innerHTML=s; return t.value; };
+const strip = s=>decode(String(s||"").replace(/<[^>]+>/g,"").replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g,"$1"));
 const pickN=(a,n)=>shuffle(a).slice(0,n);
 
 /* ---------- styles ---------- */

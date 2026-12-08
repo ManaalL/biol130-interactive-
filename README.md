@@ -10,6 +10,7 @@ Interactive study modules for BIOL 130: Introductory Cell Biology at the Univers
 |---|---|
 | `index.html` | Home: today's review, before/after class shortcuts, all modules, question of the day |
 | `module-1.html` to `module-11.html` | One page per module (see below) |
+| `final.html` | Final exam prep: day-by-day plan to the exam, cumulative timed mock exams, a weak-spot drill, and a high-yield sheet per module (key facts, lists, commonly confused pairs) |
 | `review.html` | Daily review: spaced, mixed review across every module you've covered |
 | `diagrams.html` | Diagram library: every figure in course order, with a cover-the-labels quiz mode |
 | `lab3d.html` | 3D lab: rotatable 3D models (cell, membrane, DNA, protein levels, mitochondrion, chloroplast, GPCR, cytoskeleton, replication fork, mitosis) |
@@ -68,6 +69,8 @@ read/               the Read-mode notes for each module
 exam.js             the mini exam and practice exam engine
 kip.js              Kip, the study guide
 hub.css             shared styles for the hub pages
+finaldata.js        high-yield sheets for the final exam page
+tools/              merge_final.js and the final exam question bank sources (tools/final/)
 ```
 
 Plain HTML, CSS and JavaScript with no build step. Every page works in any modern browser, laptop first, phone second.
