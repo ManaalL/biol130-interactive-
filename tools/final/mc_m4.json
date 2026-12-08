@@ -18,10 +18,10 @@
  ["The 3′ carbon of one sugar to the 5′ carbon of the next, through a phosphate",1,"Phosphodiester bonds join neighbouring nucleotides into the sugar-phosphate backbone, 3′ to 5′."]]},
 
 {"ch":4,"p":"60","src":"review","q":"Which statement about RNA compared with DNA is correct?","opts":[
- ["Like DNA, an RNA strand has polarity, with a 5′ phosphate end and a 3′ hydroxyl end",1,"The notes list polarity as the way RNA and DNA are similar."],
- ["RNA uses deoxyribose, which has no oxygen at the 2′ carbon",0,"RNA uses ribose, which has a hydroxyl at the 2′ carbon."],
- ["RNA is usually double-stranded and longer than DNA",0,"RNA is usually single-stranded and shorter than DNA."],
- ["In RNA, uracil replaces cytosine, so G pairs with U",0,"Uracil replaces thymine, so A pairs with U."]]},
+ ["Like DNA, an RNA strand has a 5′ phosphate end and a 3′ hydroxyl end",1,"The notes list polarity as the way RNA and DNA are similar."],
+ ["RNA uses deoxyribose, which has no oxygen at its 2′ carbon",0,"RNA uses ribose, which has a hydroxyl at the 2′ carbon."],
+ ["RNA is usually double-stranded and longer than the DNA it copies",0,"RNA is usually single-stranded and shorter than DNA."],
+ ["In RNA, uracil replaces cytosine, so guanine pairs with uracil",0,"Uracil replaces thymine, so A pairs with U."]]},
 
 {"ch":2,"p":"57","src":"review","q":"Why is it useful that paired bases in DNA are held together by hydrogen bonds?","opts":[
  ["They are covalent, so the two strands never separate by accident",0,"Hydrogen bonds are not covalent; they are weak."],
@@ -97,9 +97,9 @@
 
 {"ch":2,"p":"56","src":"new","q":"Which statement about the DNA double helix is NOT correct?","opts":[
  ["The bases sit on the outside and the sugar-phosphate backbones point inward",1,"It is the reverse: the backbones wind around the outside and the bases point inward."],
- ["The two strands coil around each other to the right",0,"The notes describe a helix that coils to the right."],
- ["The two strands run in opposite directions",0,"The strands are antiparallel."],
- ["Its outer contours form a major and a minor groove",0,"The notes describe this uneven pair of grooves."]]},
+ ["The two strands wrap around each other in a helix that coils to the right",0,"The notes describe a helix that coils to the right."],
+ ["The two strands run in opposite directions, one 5′ to 3′ and the other 3′ to 5′",0,"The strands are antiparallel."],
+ ["The outside contours of the helix form an uneven major and minor groove",0,"The notes describe this uneven pair of grooves."]]},
 
 {"ch":2,"p":"57","src":"new","q":"Four DNA molecules have the same length. Which would need the most energy to separate its two strands?","opts":[
  ["One that is 70% A–T pairs",0,"A–T pairs have only 2 hydrogen bonds, so more of them makes the strands easier to separate."],
