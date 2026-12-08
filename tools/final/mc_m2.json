@@ -1,0 +1,926 @@
+[
+ {
+  "ch": 1,
+  "p": "14",
+  "src": "review",
+  "q": "Which statement about covalent and hydrogen bonds is correct?",
+  "opts": [
+   [
+    "Hydrogen bonds share electrons in a molecular orbital and are the strongest bonds in cells.",
+    0,
+    "Sharing in a molecular orbital is a covalent bond; hydrogen bonds are weak."
+   ],
+   [
+    "The bond between O and H inside one water molecule is a hydrogen bond.",
+    0,
+    "Inside one water molecule, O and H are joined by polar covalent bonds; hydrogen bonds are between molecules."
+   ],
+   [
+    "Covalent bonds share valence electrons and are the strong bonds in biological systems; hydrogen bonds are weak.",
+    1,
+    "Matches the notes on covalent (strong) and hydrogen (weak) bonds."
+   ],
+   [
+    "Covalent bonds form only when one atom steals an electron from another.",
+    0,
+    "Stealing an electron forms an ionic bond, not a covalent one."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "14",
+  "src": "review",
+  "q": "As the electronegativity difference between two bonded atoms goes from zero to very large, the bond type changes in which order?",
+  "opts": [
+   [
+    "Polar covalent → nonpolar covalent → ionic",
+    0,
+    "With no difference the sharing is equal, which is nonpolar, so nonpolar comes first."
+   ],
+   [
+    "Nonpolar covalent → polar covalent → ionic",
+    1,
+    "Equal sharing, then unequal sharing, then one atom taking the electron outright."
+   ],
+   [
+    "Ionic → polar covalent → nonpolar covalent",
+    0,
+    "This runs from large difference to none, the reverse order."
+   ],
+   [
+    "Nonpolar covalent → ionic → polar covalent",
+    0,
+    "Ionic bonds need the largest difference, so they come last."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "15",
+  "src": "review",
+  "q": "When chlorine takes an electron from sodium, which statement is correct?",
+  "opts": [
+   [
+    "Na⁺ is a cation with one more proton than electrons; Cl⁻ is an anion with one more electron than protons.",
+    1,
+    "A cation has an extra proton relative to its electrons; an anion has an extra electron."
+   ],
+   [
+    "Na⁺ is an anion and Cl⁻ is a cation.",
+    0,
+    "Positive ions are cations and negative ions are anions."
+   ],
+   [
+    "Na becomes positive because it has gained a proton from chlorine.",
+    0,
+    "Sodium loses an electron; its protons do not change."
+   ],
+   [
+    "Both atoms share the electron equally in a nonpolar covalent bond.",
+    0,
+    "A large electronegativity difference leads to an ionic bond, not equal sharing."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "16",
+  "src": "review",
+  "q": "A hydrogen bond between two neighbouring water molecules forms between:",
+  "opts": [
+   [
+    "The two hydrogens of the same molecule",
+    0,
+    "Hydrogens of one molecule are both δ⁺ and do not bond to each other."
+   ],
+   [
+    "The δ⁻ oxygen of one molecule and the δ⁻ oxygen of the other",
+    0,
+    "Two partial negative charges repel; the attraction is between opposite charges."
+   ],
+   [
+    "The oxygen and a hydrogen within the same molecule",
+    0,
+    "That is a polar covalent bond, not a hydrogen bond."
+   ],
+   [
+    "The δ⁺ hydrogen of one molecule and the δ⁻ oxygen of the other",
+    1,
+    "A hydrogen already bonded to O is attracted to an electronegative O on a neighbour."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "16",
+  "src": "review",
+  "q": "Oil droplets in water clump together and exclude water. What best explains this?",
+  "opts": [
+   [
+    "The oil molecules form hydrogen bonds with each other.",
+    0,
+    "Nonpolar oil molecules cannot form hydrogen bonds."
+   ],
+   [
+    "Water molecules hydrogen-bond to each other and cannot attract nonpolar molecules, so the nonpolar molecules are pushed together.",
+    1,
+    "Nonpolar molecules are hydrophobic; water excludes them and they clump."
+   ],
+   [
+    "The oil molecules form ionic bonds with each other.",
+    0,
+    "Oil is nonpolar and carries no charges for ionic bonding."
+   ],
+   [
+    "Water gives the oil molecules a negative charge so they repel the water.",
+    0,
+    "Water does not charge nonpolar molecules; they simply cannot interact with it."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "17",
+  "src": "review",
+  "q": "Which statement about pH is correct?",
+  "opts": [
+   [
+    "A solution at pH 5 is basic because it has fewer protons than pure water.",
+    0,
+    "pH below 7 is acidic, with more H⁺ than pure water."
+   ],
+   [
+    "pH measures the concentration of hydroxide ions, on a scale from 0 to 10.",
+    0,
+    "pH measures H⁺ concentration on a scale from 0 to 14."
+   ],
+   [
+    "Human blood is slightly acidic, just below pH 7.",
+    0,
+    "In Fig 2.9, blood sits just above 7, slightly basic."
+   ],
+   [
+    "A solution at pH 9 has less H⁺ than pure water and is basic.",
+    1,
+    "Above 7 is basic (alkaline), with a lower H⁺ concentration than pure water."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "20",
+  "src": "review",
+  "q": "Which statement about functional groups is NOT correct?",
+  "opts": [
+   [
+    "Groups containing N, O, P or S are polar because those atoms are more electronegative.",
+    0,
+    "This is correct per the notes."
+   ],
+   [
+    "The methyl group is polar because it contains carbon.",
+    1,
+    "Not correct: methyl (–CH₃) is the nonpolar functional group."
+   ],
+   [
+    "Sulfhydryl groups can form S–S disulfide bonds.",
+    0,
+    "This is correct; sulfhydryl is found in cysteine."
+   ],
+   [
+    "Phosphate groups are negatively charged at the pH of a cell.",
+    0,
+    "This is correct per Table 2.1."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "19",
+  "src": "review",
+  "q": "Which statement correctly contrasts condensation and hydrolysis?",
+  "opts": [
+   [
+    "Condensation adds water across a bond and releases energy; hydrolysis releases water and requires energy.",
+    0,
+    "This swaps the two reactions."
+   ],
+   [
+    "Both reactions release water, but only hydrolysis is sped up by enzymes.",
+    0,
+    "Hydrolysis uses up water, and both are sped up by specific enzymes."
+   ],
+   [
+    "Condensation releases water and requires energy; hydrolysis inserts water and releases energy.",
+    1,
+    "Condensation makes the chain; hydrolysis breaks it."
+   ],
+   [
+    "Hydrolysis builds polymers by inserting water across the bond between monomers.",
+    0,
+    "Hydrolysis breaks polymers; condensation builds them."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "27",
+  "src": "review",
+  "q": "Which order runs from the fewest to the most monosaccharide units?",
+  "opts": [
+   [
+    "Monosaccharide → disaccharide → oligosaccharide → polysaccharide",
+    1,
+    "One, two, a few, many."
+   ],
+   [
+    "Monosaccharide → oligosaccharide → disaccharide → polysaccharide",
+    0,
+    "Di means two, and oligo means a few, so disaccharide comes before oligosaccharide."
+   ],
+   [
+    "Disaccharide → monosaccharide → polysaccharide → oligosaccharide",
+    0,
+    "Mono (one) is smallest and poly (many) is largest."
+   ],
+   [
+    "Monosaccharide → disaccharide → polysaccharide → oligosaccharide",
+    0,
+    "Polysaccharides are the largest, with many units."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "30",
+  "src": "review",
+  "q": "Why do phospholipids arrange into bilayers in water?",
+  "opts": [
+   [
+    "They are polymers of fatty acids that link end to end into sheets.",
+    0,
+    "Lipids are not polymers."
+   ],
+   [
+    "Their fatty acid tails are hydrophilic and reach out to the water on both sides.",
+    0,
+    "The tails are nonpolar and hydrophobic."
+   ],
+   [
+    "They are amphipathic: polar heads face the water and nonpolar tails face each other inside.",
+    1,
+    "Hydrophilic heads contact water; hydrophobic tails are shielded inside the bilayer."
+   ],
+   [
+    "Their heads are nonpolar, so they cluster together away from water.",
+    0,
+    "The phosphate head is polar and hydrophilic."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "25",
+  "src": "review",
+  "q": "A phosphodiester bond in a DNA strand links:",
+  "opts": [
+   [
+    "The base of one nucleotide to the base of the next",
+    0,
+    "Bases are not joined along the backbone; the sugar and phosphate form it."
+   ],
+   [
+    "The phosphate on the 5′ carbon of one nucleotide to the 3′-OH of the next",
+    1,
+    "This 3′–O–P–O–5′ linkage forms the backbone and sets the strand's direction."
+   ],
+   [
+    "The 2′-OH of one sugar to the phosphate of the next",
+    0,
+    "The link uses the 3′-OH; DNA has no 2′-OH at all."
+   ],
+   [
+    "The 1′ carbon of one sugar to the 4′ carbon of the next",
+    0,
+    "The 1′ carbon holds the base; sugars connect through a phosphate."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "13",
+  "src": "new",
+  "q": "In Fig 2.1, which set of elements is shown as highly abundant in cells?",
+  "opts": [
+   [
+    "Na, Mg, K, Ca, S",
+    0,
+    "These are coloured as low abundance."
+   ],
+   [
+    "Fe, Cu, Zn, I",
+    0,
+    "These are trace elements."
+   ],
+   [
+    "H, C, N, O, P",
+    1,
+    "These are the high-abundance elements, and the main elements of life."
+   ],
+   [
+    "C, H, O, Fe, Na",
+    0,
+    "Fe is trace and Na is low abundance."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "13",
+  "src": "new",
+  "q": "An atom has 8 electrons. What is the smallest number of orbitals that can hold them?",
+  "opts": [
+   [
+    "2",
+    0,
+    "Two orbitals hold only 4 electrons."
+   ],
+   [
+    "8",
+    0,
+    "That would be one electron per orbital, more orbitals than needed."
+   ],
+   [
+    "16",
+    0,
+    "That is double the number of electrons."
+   ],
+   [
+    "4",
+    1,
+    "Each orbital holds a maximum of 2 electrons, so 8 electrons need at least 4."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "14",
+  "src": "new",
+  "q": "Which statement about a water molecule is correct?",
+  "opts": [
+   [
+    "Hydrogen is more electronegative, so each hydrogen carries a slight negative charge.",
+    0,
+    "Oxygen is the more electronegative atom."
+   ],
+   [
+    "Oxygen carries a slight negative charge and each hydrogen a slight positive charge, in a bent shape.",
+    1,
+    "Unequal sharing makes O δ⁻ and each H δ⁺, giving an angular shape."
+   ],
+   [
+    "The electrons are shared equally, so water is nonpolar.",
+    0,
+    "Oxygen pulls the electrons closer, so water is polar."
+   ],
+   [
+    "Oxygen takes one electron from each hydrogen, forming two ionic bonds.",
+    0,
+    "Water's bonds are polar covalent; electrons are shared, not taken."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "16",
+  "src": "new",
+  "q": "Which of these would dissolve most readily in water?",
+  "opts": [
+   [
+    "Sodium chloride",
+    1,
+    "NaCl is ionic and hydrophilic; water surrounds and separates its ions."
+   ],
+   [
+    "A triacylglycerol from vegetable oil",
+    0,
+    "Triacylglycerols are lipids, which are hydrophobic."
+   ],
+   [
+    "A hydrocarbon chain such as C₇H₁₄",
+    0,
+    "A chain of only C and H is nonpolar and hydrophobic."
+   ],
+   [
+    "Cholesterol",
+    0,
+    "Cholesterol is a steroid, a hydrophobic lipid."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "16",
+  "src": "new",
+  "q": "Water is called the universal solvent because:",
+  "opts": [
+   [
+    "It is nonpolar, so it mixes easily with oils and fats.",
+    0,
+    "Water is polar and does not mix with oils."
+   ],
+   [
+    "It forms covalent bonds with every molecule dissolved in it.",
+    0,
+    "Dissolving involves attractions between charges, not new covalent bonds."
+   ],
+   [
+    "Its polarity lets it dissolve more types of molecules than any other molecule.",
+    1,
+    "The notes link water's polarity to its role as the universal solvent."
+   ],
+   [
+    "It carries an overall negative charge that attracts all cations.",
+    0,
+    "Water is neutral overall; it has partial charges on O and H."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "17",
+  "src": "new",
+  "q": "Using the pH scale in Fig 2.9, which order runs from most acidic to most basic?",
+  "opts": [
+   [
+    "Black coffee, stomach fluid, human blood, household bleach",
+    0,
+    "Stomach fluid (1–2) is more acidic than black coffee (5)."
+   ],
+   [
+    "Stomach fluid, black coffee, household bleach, human blood",
+    0,
+    "Bleach (12–13) is far more basic than blood (just above 7)."
+   ],
+   [
+    "Stomach fluid, black coffee, human blood, household bleach",
+    1,
+    "About 1–2, 5, just above 7, then 12–13."
+   ],
+   [
+    "Household bleach, human blood, black coffee, stomach fluid",
+    0,
+    "This runs from most basic to most acidic, the reverse."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "18",
+  "src": "new",
+  "q": "Once water is removed, which element makes up the largest share of the human body's dry mass?",
+  "opts": [
+   [
+    "Oxygen",
+    0,
+    "Oxygen is 21.5% of dry mass."
+   ],
+   [
+    "Carbon",
+    1,
+    "Carbon is 52% of dry mass in Fig 2.10."
+   ],
+   [
+    "Hydrogen",
+    0,
+    "Hydrogen is 7.5% of dry mass."
+   ],
+   [
+    "Nitrogen",
+    0,
+    "Nitrogen is 8.5% of dry mass."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "20",
+  "src": "new",
+  "q": "Which functional group is correctly matched with molecules it is commonly found in?",
+  "opts": [
+   [
+    "Sulfhydryl: fatty acids and phospholipids",
+    0,
+    "Sulfhydryl is found in cysteine and proteins."
+   ],
+   [
+    "Amino: carbohydrates and ATP",
+    0,
+    "Amino groups are found in amino acids and proteins."
+   ],
+   [
+    "Phosphate: phospholipids, nucleic acids and ATP",
+    1,
+    "Matches Table 2.1."
+   ],
+   [
+    "Carboxyl: the S–S bonds of cysteine",
+    0,
+    "Disulfide bonds come from sulfhydryl groups."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "19",
+  "src": "new",
+  "q": "Which pairing of macromolecule and function is correct?",
+  "opts": [
+   [
+    "Lipids: catalysts that speed up chemical reactions",
+    0,
+    "Proteins act as catalysts (enzymes)."
+   ],
+   [
+    "Carbohydrates: the main component of cell membranes",
+    0,
+    "Lipids make up cell membranes."
+   ],
+   [
+    "Proteins: encode and transmit genetic information",
+    0,
+    "That is the job of nucleic acids."
+   ],
+   [
+    "Nucleic acids: encode and transmit genetic information",
+    1,
+    "Matches the notes' list of the four biological molecules."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "19",
+  "src": "new",
+  "q": "In Fig 2.12, two glucose molecules join to form a disaccharide. Where do the atoms of the released water come from?",
+  "opts": [
+   [
+    "An –OH from one glucose and an H from the other",
+    1,
+    "The OH and H leave together as H₂O when the bond forms."
+   ],
+   [
+    "A water molecule added from outside the reaction",
+    0,
+    "Adding water is hydrolysis, which splits the disaccharide."
+   ],
+   [
+    "Both hydrogens and the oxygen from the same glucose",
+    0,
+    "Each glucose contributes part of the water."
+   ],
+   [
+    "The ring oxygen of each glucose molecule",
+    0,
+    "The ring oxygens stay in the rings; water forms from –OH and H."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "21",
+  "src": "new",
+  "q": "Which list gives the four groups bonded to the α carbon of every amino acid?",
+  "opts": [
+   [
+    "Carboxyl, amino, hydroxyl, phosphate",
+    0,
+    "Hydroxyl and phosphate are not part of the general amino acid structure."
+   ],
+   [
+    "Amino, hydroxyl, carbonyl, R group",
+    0,
+    "The general structure has carboxyl and hydrogen, not hydroxyl and carbonyl."
+   ],
+   [
+    "Carboxyl, phosphate, hydrogen, R group",
+    0,
+    "There is an amino group, not a phosphate."
+   ],
+   [
+    "Carboxyl, amino, hydrogen, R group",
+    1,
+    "These four groups surround the central α carbon."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "22",
+  "src": "new",
+  "q": "At physiological pH (7.4), an amino acid is a zwitterion because:",
+  "opts": [
+   [
+    "Its amino group is negatively charged and its carboxyl group is positively charged.",
+    0,
+    "This reverses the charges."
+   ],
+   [
+    "Its amino group is positively charged and its carboxyl group is negatively charged.",
+    1,
+    "Both groups are ionized, so the molecule carries a + and a − charge."
+   ],
+   [
+    "Its R group always carries both a positive and a negative charge.",
+    0,
+    "The two charges come from the amino and carboxyl groups, not the R group."
+   ],
+   [
+    "It has lost all its charges and is neutral at every site.",
+    0,
+    "A zwitterion has both a positive and a negative charge."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "22",
+  "src": "new",
+  "q": "Four amino acids are joined into a chain, as in Fig 2.14. How many peptide bonds form, and how many water molecules are released?",
+  "opts": [
+   [
+    "4 peptide bonds; 4 water molecules",
+    0,
+    "Four monomers in a line have only three links between them."
+   ],
+   [
+    "3 peptide bonds; 4 water molecules",
+    0,
+    "One water is released per peptide bond formed."
+   ],
+   [
+    "3 peptide bonds; 3 water molecules",
+    1,
+    "Four amino acids need 3 bonds, each releasing one H₂O."
+   ],
+   [
+    "4 peptide bonds; 3 water molecules",
+    0,
+    "Four monomers give three bonds, and bonds and waters match."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "24",
+  "src": "new",
+  "q": "Which of these is a nucleoside rather than a nucleotide?",
+  "opts": [
+   [
+    "ATP",
+    0,
+    "ATP has three phosphates, so it is a nucleotide."
+   ],
+   [
+    "Adenine attached to deoxyribose and one phosphate",
+    0,
+    "With a phosphate, this is a nucleotide."
+   ],
+   [
+    "Cyclic AMP",
+    0,
+    "cAMP contains a phosphate, so it is a nucleotide."
+   ],
+   [
+    "Adenine attached to ribose, with no phosphate",
+    1,
+    "A nucleoside is just base plus sugar."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "24",
+  "src": "new",
+  "q": "In a nucleotide (Fig 2.17), which carbons of the sugar carry the base and the phosphate?",
+  "opts": [
+   [
+    "Base on the 1′ carbon; phosphate on the 5′ carbon",
+    1,
+    "The base attaches at 1′ and the phosphate at 5′; the 3′ carbon carries an OH."
+   ],
+   [
+    "Base on the 5′ carbon; phosphate on the 1′ carbon",
+    0,
+    "This swaps the two positions."
+   ],
+   [
+    "Base on the 2′ carbon; phosphate on the 3′ carbon",
+    0,
+    "The 2′ carbon carries OH or H, and 3′ carries the OH used for linking."
+   ],
+   [
+    "Base on the 1′ carbon; phosphate on the 3′ carbon",
+    0,
+    "The phosphate is on the 5′ carbon; 3′ carries an OH."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "24",
+  "src": "new",
+  "q": "Which is NOT a function of nucleotides given in the notes?",
+  "opts": [
+   [
+    "Acting as monomers of DNA and RNA",
+    0,
+    "This is a listed function."
+   ],
+   [
+    "Forming the major component of cell membranes",
+    1,
+    "Phospholipids, not nucleotides, are the major component of membranes."
+   ],
+   [
+    "Acting as signal molecules, such as cAMP",
+    0,
+    "This is a listed function."
+   ],
+   [
+    "Acting as coenzymes, such as NAD",
+    0,
+    "This is a listed function."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "26",
+  "src": "new",
+  "q": "Glucose and galactose both have the formula C₆H₁₂O₆. How do they differ?",
+  "opts": [
+   [
+    "Glucose has a ketone group at carbon 2; galactose has an aldehyde.",
+    0,
+    "Both have aldehyde groups; the ketone at carbon 2 belongs to fructose."
+   ],
+   [
+    "Galactose has five carbons and glucose has six.",
+    0,
+    "Both are six-carbon sugars with the same formula."
+   ],
+   [
+    "They differ in configuration at carbon 4, which makes them functionally different.",
+    1,
+    "They are isomers; galactose differs from glucose at carbon 4."
+   ],
+   [
+    "Galactose is a disaccharide, C₁₂H₂₂O₁₁.",
+    0,
+    "That formula is sucrose; galactose is a monosaccharide."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "27",
+  "src": "new",
+  "q": "When linear glucose closes into its ring form, which bond forms?",
+  "opts": [
+   [
+    "C1 bonds directly to C6",
+    0,
+    "The ring closes through an oxygen, not a carbon to carbon bond."
+   ],
+   [
+    "C2 bonds to the oxygen of the –OH on C6",
+    0,
+    "In glucose the aldehyde carbon is C1, and the partner –OH is on C5."
+   ],
+   [
+    "The oxygen of the C1 aldehyde bonds to C4",
+    0,
+    "The carbon of the aldehyde bonds to a hydroxyl oxygen, not the other way round."
+   ],
+   [
+    "C1 bonds to the oxygen of the –OH on C5",
+    1,
+    "The aldehyde carbon (C1) bonds to the O of the C5 hydroxyl."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "27",
+  "src": "new",
+  "q": "Which statement about starch, glycogen and cellulose is correct?",
+  "opts": [
+   [
+    "Starch and glycogen store energy; cellulose gives structural support.",
+    1,
+    "Starch and glycogen are long-term energy stores; cellulose is structural."
+   ],
+   [
+    "Glycogen is the energy store found in potatoes, wheat and corn.",
+    0,
+    "Those plants store starch; glycogen is attached to a central protein."
+   ],
+   [
+    "Cellulose is a branched energy store built around a central protein.",
+    0,
+    "That describes glycogen."
+   ],
+   [
+    "Starch is a disaccharide made of glucose and fructose.",
+    0,
+    "That is sucrose; starch is a polysaccharide of glucose."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "29",
+  "src": "new",
+  "q": "Which lipid is correctly matched with its role?",
+  "opts": [
+   [
+    "Phospholipid: precursor of cortisol",
+    0,
+    "Cholesterol is the precursor of steroid hormones such as cortisol."
+   ],
+   [
+    "Triacylglycerol: energy storage in fats and oils",
+    1,
+    "Triacylglycerol is the major component of animal fat and vegetable oil."
+   ],
+   [
+    "Steroid: the main energy store in animal fat",
+    0,
+    "Animal fat is mostly triacylglycerol."
+   ],
+   [
+    "Cholesterol: major component of plant cell membranes",
+    0,
+    "The notes place cholesterol in animal cell membranes."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "29",
+  "src": "new",
+  "q": "Lipids are grouped together as one class of macromolecule because:",
+  "opts": [
+   [
+    "They are all polymers of fatty acid monomers.",
+    0,
+    "Lipids are the only macromolecule that is NOT a polymer."
+   ],
+   [
+    "They all contain four fused carbon rings.",
+    0,
+    "Only steroids have four fused rings."
+   ],
+   [
+    "They are all hydrophobic, or insoluble in water.",
+    1,
+    "Lipids are chemically diverse; what they share is being hydrophobic."
+   ],
+   [
+    "They all have a polar phosphate head.",
+    0,
+    "Only phospholipids have a phosphate head."
+   ]
+  ]
+ },
+ {
+  "ch": 10,
+  "p": "24",
+  "src": "new",
+  "q": "A mystery molecule has a five-carbon sugar with only H on the 2′ carbon, one phosphate, and a base with a double ring. What is it?",
+  "opts": [
+   [
+    "A ribonucleotide containing uracil",
+    0,
+    "H on the 2′ carbon means deoxyribose, and uracil is a single-ring pyrimidine."
+   ],
+   [
+    "A deoxyribonucleotide containing thymine",
+    0,
+    "Thymine is a pyrimidine, with a single ring."
+   ],
+   [
+    "A deoxyribonucleotide containing a purine (A or G)",
+    1,
+    "Deoxyribose plus a double-ring base means a DNA nucleotide with adenine or guanine."
+   ],
+   [
+    "A ribonucleoside containing guanine",
+    0,
+    "It has a phosphate, so it is a nucleotide, and its sugar is deoxyribose."
+   ]
+  ]
+ }
+]

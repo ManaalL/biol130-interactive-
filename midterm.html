@@ -73,7 +73,7 @@ h1,h2,h3{font-family:var(--display);color:var(--head);font-weight:700;line-heigh
 <body data-page="midterm">
 <header class="nav"><div class="wrap">
   <a class="logo" href="index.html"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#2f8f7a" stroke-width="1.6"/><circle cx="15" cy="15" r="10.2" fill="none" stroke="#2f8f7a" stroke-width=".7" stroke-dasharray="1.6 1.4"/><circle cx="17" cy="13" r="4.4" fill="#2f8f7a" opacity=".85"/></svg><span>BIOL 130 Interactive</span></a>
-  <nav aria-label="Site"><a href="index.html#modules">Modules</a><a href="review.html">Daily review</a><a href="diagrams.html">Diagrams</a><a href="lab3d.html">3D lab</a><a href="midterm.html" aria-current="page">Exam prep</a><button type="button" onclick="window.KIP&&KIP.open()">Ask Kip</button></nav>
+  <nav aria-label="Site"><a href="index.html#modules">Modules</a><a href="review.html">Daily review</a><a href="diagrams.html">Diagrams</a><a href="lab3d.html">3D lab</a><a href="final.html">Final exam</a><a href="midterm.html" aria-current="page">Exam prep</a><button type="button" onclick="window.KIP&&KIP.open()">Ask Kip</button></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -170,7 +170,8 @@ function plan(){
   if(unrated) box.insertAdjacentHTML("beforeend",`<div class="card"><b>${unrated} review questions not rated yet.</b> Rating them makes this plan more accurate.</div>`);
 }
 review();
-const h=location.hash.slice(1); if(["exam","review","plan"].includes(h)) show(h);
+const hm=location.hash.match(/^#(exam|review|plan)(?:=(m\d+))?$/);
+if(hm){ if(hm[2]&&S.review.some(r=>r.mod===hm[2])){ curMod=hm[2]; review(); } show(hm[1]); }
 })();
 </script>
 </body>

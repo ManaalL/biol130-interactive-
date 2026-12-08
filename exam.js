@@ -20,6 +20,7 @@ const css=`
 .ex p{margin:0 0 .7em}
 .ex .muted{color:var(--ink2,#566168)}
 .ex-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ex-timeopt{display:flex;gap:8px;align-items:center;margin-top:12px;font-weight:600;cursor:pointer}
 .ex-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;border:1px solid var(--accent,#2f8f7a);background:var(--accent,#2f8f7a);color:var(--accentInk,#fff);font:600 1rem var(--sans,system-ui);cursor:pointer}
 .ex-btn.ghost{background:transparent;color:var(--accent,#2f8f7a)}
 .ex-btn[disabled]{opacity:.45;cursor:not-allowed}
@@ -86,7 +87,7 @@ function pick(items,n){
 function mount(root,cfg){
   style();
   const multi = new Set(cfg.items.map(q=>q.mod)).size>1;
-  let qs=[], ans=[], flags=[], cur=0, mode="start", chosenMods=null;
+  let qs=[], ans=[], flags=[], cur=0, mode="start", chosenMods=null, t0=0, tick=null, timed=!!cfg.timer;
   root.innerHTML=""; const wrap=el("div",{class:"ex"}); root.append(wrap);
   const saved=()=>lsGet(KEY,{})[cfg.key];
 
@@ -108,15 +109,20 @@ function mount(root,cfg){
     (cfg.sizes||[10]).filter(n=>n<avail.length).forEach(n=>row.append(el("button",{class:"ex-btn",onclick:()=>begin(avail,n)},`${n} questions`)));
     row.append(el("button",{class:"ex-btn"+((cfg.sizes||[]).some(n=>n<avail.length)?" ghost":""),onclick:()=>begin(avail,avail.length),disabled:avail.length?null:"disabled"},`All ${avail.length} questions`));
     c.append(row);
+    if(cfg.timer){ const tl=el("label",{class:"ex-timeopt"}); const cb=el("input",{type:"checkbox"}); cb.checked=timed; cb.addEventListener("change",()=>{ timed=cb.checked; });
+      tl.append(cb, document.createTextNode(` Time me (target about ${cfg.timer} min per question, like exam pace)`)); c.append(tl); }
     if(s && s.topics){ c.append(el("p",{class:"muted",style:"margin:12px 0 0"},"Your last breakdown is below.")); }
     wrap.append(c);
     if(s && s.topics) wrap.append(breakdownCard(s.topics,false));
   }
-  function begin(pool,n){ qs=pick(pool,n).map(q=>({...q,order:shuffle(q.opts.map((o,i)=>i))})); ans=new Array(qs.length).fill(null); flags=new Array(qs.length).fill(false); cur=0; mode="q"; show(); window.scrollTo(0,root.getBoundingClientRect().top+window.scrollY-80); }
+  const fmt=sec=>Math.floor(sec/60)+":"+String(Math.floor(sec%60)).padStart(2,"0");
+  function updTimer(){ const t=wrap.querySelector("#ex-timer"); if(!t||!t0) return; const e=(Date.now()-t0)/1000, target=qs.length*cfg.timer*60, left=target-e;
+    t.textContent= left>=0? `${fmt(left)} left` : `${fmt(-left)} over time`; t.style.color= left<0?"#c0482f": left<target*0.15?"#b07a12":""; }
+  function begin(pool,n){ t0=Date.now(); clearInterval(tick); if(timed&&cfg.timer) tick=setInterval(updTimer,1000); qs=pick(pool,n).map(q=>({...q,order:shuffle(q.opts.map((o,i)=>i))})); ans=new Array(qs.length).fill(null); flags=new Array(qs.length).fill(false); cur=0; mode="q"; show(); window.scrollTo(0,root.getBoundingClientRect().top+window.scrollY-80); }
   function show(){
     wrap.innerHTML=""; const q=qs[cur]; const c=el("div",{class:"ex-card"});
     const answered=ans.filter(a=>a!=null).length;
-    c.innerHTML=`<div class="ex-row" style="justify-content:space-between"><b>Question ${cur+1} of ${qs.length}</b><span class="muted">${answered} answered</span></div><div class="ex-prog"><i style="width:${answered/qs.length*100}%"></i></div><div class="ex-q">${esc(q.q)}</div>`;
+    c.innerHTML=`<div class="ex-row" style="justify-content:space-between"><b>Question ${cur+1} of ${qs.length}</b><span class="muted">${answered} answered${timed&&cfg.timer?` · <span id="ex-timer"></span>`:""}</span></div><div class="ex-prog"><i style="width:${answered/qs.length*100}%"></i></div><div class="ex-q">${esc(q.q)}</div>`;
     q.order.forEach((oi,k)=>{ const o=q.opts[oi]; const b=el("button",{class:"ex-opt"+(ans[cur]===oi?" sel":""),type:"button"},`<span class="l">${"ABCDEF"[k]}</span><span>${esc(o[0])}</span>`);
       b.addEventListener("click",()=>{ ans[cur]= ans[cur]===oi? null : oi; show(); }); c.append(b); });
     const fl=el("button",{class:"ex-flag"+(flags[cur]?" on":""),type:"button"}, flags[cur]?"Flagged":"Flag to come back");
@@ -130,7 +136,7 @@ function mount(root,cfg){
     const dots=el("div",{class:"ex-dots","aria-label":"Jump to question"});
     qs.forEach((_,i)=>{ const d=el("button",{class:(ans[i]!=null?"ans ":"")+(i===cur?"cur ":"")+(flags[i]?"flag":""),type:"button","aria-label":`Question ${i+1}`},String(i+1)); d.addEventListener("click",()=>{cur=i;show();}); dots.append(d); });
     c.append(dots);
-    wrap.append(c);
+    wrap.append(c); updTimer();
   }
   function submit(){
     const un=ans.filter(a=>a==null).length, fl=flags.filter(Boolean).length;
@@ -139,10 +145,14 @@ function mount(root,cfg){
     qs.forEach((q,i)=>{ const ok= ans[i]!=null && q.opts[ans[i]][1]; if(ok) right++; const k=topicKey(q); topics[k]=topics[k]||{right:0,total:0}; topics[k].total++; if(ok) topics[k].right++; });
     const pct=Math.round(right/qs.length*100);
     const all=lsGet(KEY,{}); const prev=all[cfg.key]||{best:0,attempts:0};
-    all[cfg.key]={last:pct,best:Math.max(prev.best||0,pct),attempts:(prev.attempts||0)+1,topics,when:Date.now(),n:qs.length};
+    clearInterval(tick); const secs=Math.round((Date.now()-t0)/1000);
+    const mods={}; qs.forEach((q,i)=>{ const ok= ans[i]!=null && q.opts[ans[i]][1]; const m=mods[q.mod]||(mods[q.mod]=[0,0]); m[1]++; if(ok) m[0]++; });
+    const hist=(prev.hist||[]).concat([{when:Date.now(),pct,n:qs.length,secs,mods}]).slice(-20);
+    all[cfg.key]={last:pct,best:Math.max(prev.best||0,pct),attempts:(prev.attempts||0)+1,topics,when:Date.now(),n:qs.length,secs,mods,hist};
     lsSet(KEY,all);
     if(window.SRS) qs.forEach((q,i)=>{ if(q.mod==null) return; const ok= ans[i]!=null && q.opts[ans[i]][1]; SRS.grade(SRS.id.exam(q.mod,q),{mod:q.mod,kind:"x",ch:q.ch},ok?2:0); });
     results(right,pct,topics,prev);
+    if(cfg.onSubmit) try{ cfg.onSubmit(all[cfg.key]); }catch(e){}
   }
   function breakdownCard(topics,withActions){
     const c=el("div",{class:"ex-card"}); c.append(el("h3",{},"By chapter"));
@@ -153,6 +163,8 @@ function mount(root,cfg){
       c.append(row); });
     return c;
   }
+  function all_mods(topics){ const out={}; Object.keys(topics).forEach(k=>{ const mod=k.split(":")[0]; const o=out[mod]||(out[mod]={right:0,total:0}); o.right+=topics[k].right; o.total+=topics[k].total; });
+    return Object.entries(out).sort((a,b)=>(modById(a[0])||{n:0}).n-(modById(b[0])||{n:0}).n); }
   function results(right,pct,topics,prev){
     mode="r"; wrap.innerHTML="";
     const s=saved(); const c=el("div",{class:"ex-card"});
@@ -172,12 +184,17 @@ function mount(root,cfg){
         li.append(r); ul.append(li); });
       box.append(ul); c.append(box);
     } else c.append(el("p",{style:"font-weight:600;color:#2a7648"},"Nothing below 75% in any chapter."));
+    if(s.secs) c.append(el("p",{class:"muted",style:"margin:8px 0 0"},`Time: ${fmt(s.secs)} (${Math.round(s.secs/qs.length)} s per question${cfg.timer?`, target ${Math.round(cfg.timer*60)} s`:""})`));
     const row=el("div",{class:"ex-row",style:"margin-top:8px"});
     row.append(el("button",{class:"ex-btn",onclick:()=>begin(cfg.items.filter(q=>!chosenMods||chosenMods.has(q.mod)),qs.length)},"Retake with new questions"));
     const missedQs=qs.filter((q,i)=>!(ans[i]!=null && q.opts[ans[i]][1]));
     if(missedQs.length) row.append(el("button",{class:"ex-btn ghost",onclick:()=>{ qs=missedQs.map(q=>({...q,order:shuffle(q.opts.map((o,i)=>i))})); ans=new Array(qs.length).fill(null); flags=new Array(qs.length).fill(false); cur=0; show(); }},`Redo the ${missedQs.length} I missed`));
     row.append(el("button",{class:"ex-btn ghost",onclick:start},"Back to start"));
     c.append(row); wrap.append(c);
+    if(multi){ const mc=el("div",{class:"ex-card"}); mc.append(el("h3",{},"By module")); const ms=all_mods(topics);
+      ms.forEach(([mod,t])=>{ const f=t.right/t.total, col= f>=0.8?"#2a7648": f>=0.6?"#d9a12b":"#c0482f"; const m=modById(mod);
+        mc.append(el("div",{class:"ex-topic"},`<span>Module ${m?m.n:"?"}: ${esc(m?m.short||m.title:mod)}</span><span class="bar"><i style="width:${Math.max(4,f*100)}%;background:${col}"></i></span><span class="n">${t.right}/${t.total}</span>`)); });
+      wrap.append(mc); }
     wrap.append(breakdownCard(topics,true));
     const rv=el("div",{class:"ex-card ex-rev"}); rv.append(el("h3",{},"Every question, explained"));
     qs.forEach((q,i)=>{ const a=ans[i], ok=a!=null&&q.opts[a][1], ri=q.opts.findIndex(o=>o[1]);
@@ -189,6 +206,7 @@ function mount(root,cfg){
     window.scrollTo(0,root.getBoundingClientRect().top+window.scrollY-80);
   }
   start();
+  return { begin:n=>{ const avail=chosenMods? cfg.items.filter(q=>chosenMods.has(q.mod)) : cfg.items; begin(avail,Math.min(n,avail.length)); }, setTimed:v=>{ timed=v; } };
 }
 window.EXAM={ mount, lastResult:k=>lsGet(KEY,{})[k] };
 })();

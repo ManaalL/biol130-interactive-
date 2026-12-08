@@ -1,0 +1,205 @@
+[
+{"ch":2,"p":"71","src":"review","q":"Which statement about how a peptide bond forms is correct?","opts":[
+["It forms between the R groups of neighbouring amino acids, which is why the R group order sets the backbone.",0,"R groups are not involved in the peptide bond; the backbone repeats N–C–C."],
+["It forms by hydrolysis: a water molecule is added to join the carboxyl group of one amino acid to the amino group of the next.",0,"Hydrolysis adds water to break bonds; peptide bonds form by removing water."],
+["It forms by a dehydration reaction between the carboxyl group of one amino acid and the amino group of the next, releasing H₂O.",1,"The notes describe peptide bond formation as a dehydration reaction that releases one molecule of water."],
+["It joins the amino groups of two adjacent amino acids, which leaves a free carboxyl group at each end of the chain.",0,"A peptide bond links a carboxyl group to an amino group, so the chain has one N-terminus and one C-terminus."]]},
+
+{"ch":3,"p":"73","src":"review","q":"In an α helix, the hydrogen bonds that stabilize the structure form between:","opts":[
+["The R groups of amino acids that sit four positions apart on the spiral",0,"R groups are not involved in secondary structure; the H-bonds are between backbone groups."],
+["The carbonyl (C=O) of one amino acid and the amide (N–H) of the amino acid four positions along",1,"The notes say each C=O in the helix bonds to the N–H of the 4th amino acid neighbour."],
+["The carbonyl of one amino acid and the amide of the very next amino acid in the chain",0,"Neighbouring amino acids are joined by the peptide bond itself; the helix H-bond reaches four positions along."],
+["The –SH groups of two cysteines, which form a disulfide cross-bridge on every turn",0,"Disulfide bonds are covalent links between R groups and belong to tertiary structure, not the helix."]]},
+
+{"ch":3,"p":"72","src":"review","q":"How do primary and secondary structure differ?","opts":[
+["Primary is held by hydrogen bonds between R groups; secondary is held by peptide bonds between backbone groups.",0,"This swaps them: primary is peptide-bonded sequence, secondary is held by backbone H-bonds."],
+["Primary is the linear sequence of amino acids; secondary is local folding of the backbone held by H-bonds between backbone groups.",1,"That matches the notes: 1° is the sequence N to C, and 2° (α helix, β sheet) comes from backbone H-bonds without R groups."],
+["Primary is the 3-D shape of one whole polypeptide; secondary is how several subunits fit together into one protein.",0,"Those describe tertiary and quaternary structure."],
+["Primary is set by how the protein folds; secondary is the sequence of amino acids that the genome codes for.",0,"Backwards: the sequence is primary structure, and it determines how the protein folds."]]},
+
+{"ch":3,"p":"74","src":"review","q":"Which statement about quaternary structure is correct?","opts":[
+["Every protein has quaternary structure, because every protein is built from at least two polypeptide chains.",0,"Many proteins have more than one subunit, but not all; single-chain proteins stop at tertiary structure."],
+["It is held together only by peptide bonds linking one subunit's C-terminus to the next subunit's N-terminus.",0,"Subunits are not joined by peptide bonds; that would make them one polypeptide."],
+["A protein made of two non-identical polypeptide subunits is called a homodimer.",0,"Two non-identical subunits make a heterodimer; homo means same."],
+["It arises from the same kinds of bonds as tertiary structure, and its subunits can be identical or non-identical.",1,"The notes say 4° structure uses the same bonds as 3°, with subunits forming homodimers or heterodimers."]]},
+
+{"ch":3,"p":"74","src":"review","q":"In a folded enzyme, a valine buried in the hydrophobic core is replaced by aspartic acid. What is the most likely outcome?","opts":[
+["Nothing changes, because only the primary structure was altered and the folded shape does not depend on it.",0,"Primary structure determines the higher levels, so changing one R group can change the fold."],
+["The negatively charged R group in the core disrupts the fold, which can change the active site and reduce activity.",1,"A charged R group does not belong in the water-avoiding interior; the changed tertiary shape can disrupt function."],
+["The secondary structure is unaffected, but the peptide bonds on either side of the new residue break apart.",0,"A substitution does not break peptide bonds; the backbone stays intact."],
+["Aspartic acid forms a disulfide bond inside the core, which makes the enzyme more stable than before.",0,"Only cysteine has the –SH group needed to form a disulfide bond."]]},
+
+{"ch":6,"p":"76","src":"review","q":"A synthetase error attaches alanine to a tRNA whose anticodon pairs with a cysteine codon. What happens when this tRNA is used in translation?","opts":[
+["Alanine is inserted wherever the mRNA has that cysteine codon, because the ribosome matches codon to anticodon only.",1,"The ribosome checks codon–anticodon base pairing, not the amino acid, which is why accurate synthetases matter."],
+["The ribosome detects the wrong amino acid and rejects the tRNA before it can enter the A site.",0,"The A site accepts a tRNA based on anticodon pairing; the amino acid it carries is not checked there."],
+["Alanine is inserted at alanine codons, because the amino acid attached decides which codon the tRNA binds.",0,"The anticodon, not the amino acid, decides which codon a tRNA pairs with."],
+["Translation stops at that codon, because a mischarged tRNA acts like a stop signal for the ribosome.",0,"Translation stops only when a stop codon reaches the A site and a release factor binds."]]},
+
+{"ch":5,"p":"76","src":"review","q":"Which statement about how tRNAs become charged is correct?","opts":[
+["The ribosome attaches each amino acid to its tRNA inside the A site, using the codon to choose the amino acid.",0,"Charging happens before the tRNA reaches the ribosome, by aminoacyl tRNA synthetases."],
+["The amino acid is attached to the anticodon loop so that it sits right next to the codon on the mRNA.",0,"The anticodon loop pairs with the codon; the amino acid attaches at the other end, the 3′ CCA end."],
+["An aminoacyl tRNA synthetase attaches a specific amino acid to the 3′ end of its tRNA, making a charged tRNA.",1,"The notes say synthetases attach the amino acid to the 3′ hydroxyl of the CCA end; a tRNA with its amino acid is charged."],
+["A tRNA carrying an amino acid is called uncharged, and it becomes charged once it hands off the amino acid.",0,"Backwards: a tRNA with an amino acid attached is charged; without one it is uncharged."]]},
+
+{"ch":7,"p":"80","src":"review","q":"Which feature is true of translation initiation in eukaryotes but NOT in prokaryotes?","opts":[
+["Translation begins at an AUG start codon, and methionine is the first amino acid.",0,"Both use AUG as the start codon for the first amino acid."],
+["The ribosome binds an internal Shine-Dalgarno sequence and starts at the next AUG downstream.",0,"This is how prokaryotes start, since their mRNA has no 5′ cap."],
+["The small subunit and initiation factors bind at the 5′ cap and scan along the mRNA for the first AUG.",1,"Only eukaryotic mRNA has a 5′ cap; the complex scans from there for the start codon."],
+["A release factor binds the A site at a stop codon to end translation and free the polypeptide.",0,"The notes say elongation and termination happen the same way in both."]]},
+
+{"ch":6,"p":"79","src":"review","q":"Which order correctly describes one cycle of translation elongation?","opts":[
+["Charged tRNA enters the A site → chain moves from the P-site tRNA to the A-site amino acid → ribosome shifts one codon → empty tRNA leaves from the E site",1,"This matches the notes: pairing in A, peptide bond formation, translocation, then exit from E."],
+["Chain moves to the A-site tRNA → charged tRNA enters the A site → empty tRNA leaves from the E site → ribosome shifts one codon",0,"The chain cannot be transferred before a charged tRNA is in the A site, and the shift puts the empty tRNA into E."],
+["Ribosome shifts one codon → charged tRNA enters the P site → chain moves to the E-site tRNA → empty tRNA leaves from the A site",0,"Incoming tRNAs enter the A site, the chain is never moved to the E site, and tRNAs exit from E."],
+["Charged tRNA enters the A site → ribosome shifts one codon → chain moves from the A-site tRNA to the P-site amino acid → empty tRNA leaves from the E site",0,"The peptide bond forms before the shift, and the chain moves from the P-site tRNA onto the A-site amino acid."]]},
+
+{"ch":9,"p":"78","src":"review","q":"A point mutation changes an mRNA codon from UGG (Trp) to UGA. What is the most likely effect on the protein?","opts":[
+["Nothing changes, because the code is redundant and UGA is just another codon for Trp.",0,"UGA is one of the three stop codons, not a Trp codon."],
+["One Trp is replaced by a different amino acid, and the rest of the protein is made normally.",0,"UGA does not code for any amino acid; it signals termination."],
+["Every codon after the mutation is read in a new reading frame, so all later amino acids change.",0,"A substitution keeps the number of bases the same, so the reading frame does not shift."],
+["UGA is a stop codon, so translation ends early and the protein is cut short.",1,"A release factor binds at UGA, so the chain is released before the rest of the coding sequence is read."]]},
+
+{"ch":8,"p":"81","src":"review","q":"A protein is normally secreted. A mutation deletes its amino-terminal ER signal sequence. Where does the protein most likely end up?","opts":[
+["In the cytosol, because without the signal SRP never brings the ribosome to the rough ER",1,"With no signal sequence, nothing sends the ribosome to the ER, so the protein is finished and stays in the cytosol."],
+["Still secreted, because proteins made in the cytosol are sent out of the cell by default",0,"No signal means the protein stays in the cytosol; secretion requires entry into the ER first."],
+["In the nucleus, because removing the amino-terminal signal leaves the internal signal in charge",0,"Nothing suggests this protein has an internal nuclear signal; losing one signal does not create another."],
+["In the ER membrane, because the protein is now threaded only partway through the channel",0,"Membrane insertion needs a signal-anchor sequence and still needs the ribosome to reach the ER."]]},
+
+{"ch":4,"p":"75","src":"review","q":"Which statement correctly contrasts transcription and translation?","opts":[
+["Transcription uses ribosomes and tRNAs to make RNA; translation uses RNA polymerase to make a polypeptide.",0,"Swapped: RNA polymerase does transcription, and ribosomes with tRNAs do translation."],
+["Transcription turns a nucleotide sequence into amino acids; translation copies one nucleic acid into another.",0,"Swapped: translation is the step that changes nucleotides into amino acids."],
+["Transcription uses DNA as a template to make mRNA; translation uses the mRNA bases to set the order of amino acids.",1,"This is the central dogma as the notes give it, with translation as the final stage."],
+["Translation is the first stage of the central dogma, and transcription is the final stage that makes protein.",0,"The notes say translation is the final stage; transcription comes first."]]},
+
+{"ch":0,"p":"69","src":"new","q":"At physiological pH, the amino and carboxyl groups of a free amino acid are:","opts":[
+["–NH₂ and –COOH, both uncharged",0,"That is the uncharged form drawn in Figure 5.2a, not the form at physiological pH."],
+["–NH₃⁺ and –COO⁻, both charged",1,"The notes say the amino and carboxyl groups are charged at physiological pH (Figure 5.2b)."],
+["–NH₃⁺ and –COOH, only the amino group charged",0,"The carboxyl group also loses H⁺ and becomes –COO⁻."],
+["–NH₂ and –COO⁻, only the carboxyl group charged",0,"The amino group also gains H⁺ and becomes –NH₃⁺."]]},
+
+{"ch":0,"p":"70","src":"new","q":"Which statement about classifying amino acids by their R groups is correct?","opts":[
+["Basic amino acids such as lysine and arginine are negatively charged at physiological pH.",0,"Basic amino acids tend to be positively charged."],
+["Hydrophilic R groups lack N and O atoms, which is why they can mix with water.",0,"Polar R groups contain electronegative N and/or O, which lets them H-bond with water."],
+["Acidic amino acids such as aspartic acid and glutamic acid are negatively charged at physiological pH.",1,"The notes classify Asp and Glu as hydrophilic and acidic, with a negative charge."],
+["Amino acids are classified by their carboxyl groups, which differ from one amino acid to the next.",0,"The carboxyl group is identical in all amino acids; only the R group differs."]]},
+
+{"ch":1,"p":"71","src":"new","q":"Which amino acid has an α carbon that is NOT asymmetric?","opts":[
+["Proline",0,"Proline's R group loops back to the amino group, but its α carbon still has four different groups."],
+["Cysteine",0,"Cysteine's R group contains –SH, so its α carbon has four different groups."],
+["Alanine",0,"Alanine has a small nonpolar R group, but its α carbon still carries four different groups."],
+["Glycine",1,"Glycine's R group is a hydrogen, so its α carbon is bonded to two H atoms and is not asymmetric."]]},
+
+{"ch":1,"p":"71","src":"new","q":"Two polypeptides are held together by an S–S cross-bridge. A mutation replaces one of the cross-bridge cysteines with serine. What is the most direct effect?","opts":[
+["The disulfide bond can no longer form, so the covalent link between the two polypeptides is lost.",1,"Only cysteine's –SH group can form a disulfide bond; serine has no sulfur."],
+["The chain becomes much more flexible at that spot, because serine's R group is just a hydrogen.",0,"Glycine is the amino acid with a hydrogen as its R group."],
+["Serine forms an even stronger S–S bond with the remaining cysteine on the other polypeptide.",0,"Serine has no sulfhydryl group, so it cannot form an S–S bond."],
+["Nothing changes, because disulfide bonds are part of the backbone and do not depend on R groups.",0,"Disulfide bonds form between cysteine R groups, so changing the R group removes the bond."]]},
+
+{"ch":2,"p":"71","src":"new","q":"A peptide is written Val–Gly–Ala–His in the standard way. Which statement is correct?","opts":[
+["Histidine carries the free amino group, because sequences are written starting from the carboxyl end.",0,"Sequences are written from the amino end to the carboxyl end, so His is at the C-terminus."],
+["Valine is at the N-terminus with the free amino group, and histidine is at the C-terminus.",1,"Primary structure is written from the amino end (N-terminus) to the carboxyl end (C-terminus)."],
+["Glycine and alanine each keep a free amino group and a free carboxyl group, since they are in the middle.",0,"Middle residues use both groups in peptide bonds; only the ends keep a free amino or carboxyl group."],
+["The peptide has four peptide bonds, one formed by each of its four amino acids.",0,"Four amino acids are joined by three peptide bonds."]]},
+
+{"ch":2,"p":"71","src":"new","q":"Which statement about the polypeptide backbone is NOT correct?","opts":[
+["The backbone repeats N–C–C along the length of the chain.",0,"This is true per the notes, so it is not the answer."],
+["The R groups are part of the repeating backbone and take part in each peptide bond.",1,"This is false: R groups stick out from the backbone and are not involved in the peptide bond."],
+["An amino acid residue is what remains of an amino acid after it forms peptide bonds.",0,"This is the notes' definition of a residue, so it is true."],
+["The chain has direction, with a free amino end and a free carboxyl end.",0,"This is true: the chain runs from N-terminus to C-terminus."]]},
+
+{"ch":3,"p":"74","src":"new","q":"A chemical breaks every disulfide bond in a protein and nothing else. Which level of structure is certain to stay unchanged?","opts":[
+["Tertiary structure",0,"Disulfide bonds between cysteine R groups help hold tertiary structure, so it can change."],
+["Quaternary structure",0,"Disulfide bonds can link subunits, so quaternary structure can change."],
+["Primary structure",1,"Peptide bonds are untouched, so the amino acid sequence is exactly the same."],
+["All four levels must change",0,"The sequence does not change when only disulfide bonds are broken."]]},
+
+{"ch":3,"p":"73","src":"new","q":"A ribbon diagram shows a β sheet whose neighbouring strands are drawn as flat arrows pointing in opposite directions. What does this show?","opts":[
+["The strands are antiparallel, held by H-bonds between carbonyl groups in one strand and amide groups in the next.",1,"Opposite arrows mean antiparallel strands; the notes say β sheets are held by backbone C=O to N–H bonds."],
+["The strands are parallel, because sheet arrows are always drawn pointing toward the N-terminus.",0,"Arrows pointing opposite ways mean the strands run in opposite directions, which is antiparallel."],
+["The strands are separate polypeptides joined by disulfide bonds, so the drawing shows quaternary structure.",0,"The notes describe the strands as parts of the same polypeptide held by H-bonds."],
+["The strands are α helices seen side-on, each held by H-bonds to the amino acid four positions along.",0,"Helices are drawn as helical ribbons; flat arrows are the symbol for β strands."]]},
+
+{"ch":3,"p":"74","src":"new","q":"Which statement about tertiary structure is NOT correct?","opts":[
+["It depends on where the hydrophilic and hydrophobic R groups end up.",0,"True: the spatial distribution of R groups is a main determinant of tertiary structure."],
+["It can include covalent disulfide bonds between two cysteine residues.",0,"True: the notes list disulfide bonds among the interactions in tertiary structure."],
+["It is held only by hydrogen bonds between backbone C=O and N–H groups.",1,"False: backbone H-bonds define secondary structure; tertiary comes from interactions between R groups."],
+["For a single-chain protein, it is usually the functional form.",0,"True: the notes say tertiary structure is the functional form unless the protein has subunits."]]},
+
+{"ch":4,"p":"76","src":"new","q":"One extra nucleotide is inserted into an mRNA just after the AUG start codon. What happens downstream?","opts":[
+["Only the one amino acid at the insertion changes, because each codon is read on its own.",0,"Codons are read as consecutive nonoverlapping triplets, so one extra base shifts every later triplet."],
+["The ribosome skips the extra base and returns to the original reading frame.",0,"The ribosome moves exactly one codon at a time from the start; it has no way to skip a base."],
+["Every codon after the insertion is read in a new reading frame, so the amino acids change from that point on.",1,"The reading frame is fixed at the start codon, so one extra base changes every triplet after it."],
+["Nothing changes, because the code is redundant and most codons still give the same amino acid.",0,"Redundancy covers some single-base substitutions, not a shifted reading frame."]]},
+
+{"ch":4,"p":"78","src":"new","q":"The template DNA strand contains 3′-TAC-5′. What is the anticodon on the tRNA that reads the resulting mRNA codon?","opts":[
+["3′-AUG-5′",0,"The codon is 5′-AUG-3′; this just writes the codon backwards instead of pairing with it."],
+["3′-UAC-5′",1,"The mRNA codon is 5′-AUG-3′, and its antiparallel partner is 3′-UAC-5′, as in Figure 5.13."],
+["5′-UAC-3′",0,"The bases are right but the direction is wrong; 5′-UAC-3′ would pair with 5′-GUA-3′."],
+["3′-TAC-5′",0,"tRNA is RNA, so it has U in place of T."]]},
+
+{"ch":4,"p":"78","src":"new","q":"Which codon is NOT a stop codon?","opts":[
+["UAA",0,"UAA is one of the three stop codons."],
+["UAG",0,"UAG is one of the three stop codons."],
+["UGG",1,"UGG codes for Trp; it differs from the stop codon UGA by one base."],
+["UGA",0,"UGA is one of the three stop codons."]]},
+
+{"ch":5,"p":"75","src":"new","q":"Which statement about ribosomes is correct?","opts":[
+["They are made of rRNA and protein in a small and a large subunit, and the large subunit holds the A, P and E sites.",1,"The notes describe ribosomes as RNA plus protein in two subunits, with the three tRNA sites in the large subunit."],
+["They are made entirely of protein, and the only RNA found inside them is the mRNA being translated.",0,"Ribosomes contain ribosomal RNA as well as protein."],
+["Prokaryotic ribosomes are larger than eukaryotic ribosomes, which is why bacteria translate faster.",0,"The notes say eukaryotic ribosomes are larger than prokaryotic ones."],
+["They move along the mRNA from the 3′ end toward the 5′ end, reading one codon at a time.",0,"Ribosomes move along the mRNA 5′ to 3′."]]},
+
+{"ch":5,"p":"76","src":"new","q":"In Figure 5.12, the synthetase for Ile charges a tRNA with the anticodon 3′-UAG-5′. Which mRNA codon does this tRNA read?","opts":[
+["5′-UAG-3′",0,"This repeats the anticodon instead of pairing with it, and UAG is a stop codon."],
+["5′-CUA-3′",0,"These are the complementary bases written in the wrong order; CUA codes for Leu."],
+["5′-GAU-3′",0,"This is just the anticodon written 5′ to 3′, not its complement."],
+["5′-AUC-3′",1,"Pairing antiparallel, the anticodon's 3′ U pairs with the codon's 5′ A, giving 5′-AUC-3′, an Ile codon."]]},
+
+{"ch":6,"p":"80","src":"new","q":"A drug prevents release factors from binding the ribosome. What happens when a ribosome reaches a UAG codon?","opts":[
+["A tRNA whose anticodon pairs with UAG enters the A site and adds one more amino acid.",0,"Stop codons are read by a release factor, not by a tRNA."],
+["The ribosome stalls with the finished chain still attached to the tRNA in the P site.",1,"The release factor is what breaks the bond between the chain and the last tRNA, so without it the chain is not released."],
+["The chain is released anyway, because the stop codon itself breaks the chain–tRNA bond.",0,"The notes say the release factor bound in the A site breaks that bond."],
+["No peptide bonds can form anywhere in the protein, because peptidyl transferase is blocked.",0,"The drug acts on termination only; peptide bonds earlier in the chain form normally."]]},
+
+{"ch":6,"p":"79","src":"new","q":"In Figure 5.15 the mRNA reads AUG GUA AGA. Right after the ribosome shifts for the first time (step 3), what is in the P site?","opts":[
+["The tRNA for Met, still carrying methionine",0,"Met was transferred onto Val in step 2, and the empty Met tRNA moves to the E site."],
+["The tRNA for Arg, carrying Met–Val–Arg",0,"The Arg tRNA has only just entered the A site; the chain moves onto it in step 4."],
+["The tRNA for Val, carrying the dipeptide Met–Val",1,"After the first peptide bond and shift, the Val tRNA holding Met–Val sits in the P site."],
+["An empty tRNA for Val, since it gave away its amino acid",0,"The chain was transferred onto Val, so the Val tRNA is carrying it, not empty."]]},
+
+{"ch":7,"p":"80","src":"new","q":"A bacterial mRNA codes for three polypeptides. A mutation destroys the Shine-Dalgarno sequence in front of the second coding region only. What is the most likely result?","opts":[
+["None of the three are made, because the bacterial ribosome must first bind the 5′ cap.",0,"Prokaryotic mRNA has no 5′ cap; ribosomes bind at each Shine-Dalgarno sequence."],
+["All three are made, because bacterial ribosomes scan from the 5′ end to find every AUG.",0,"Scanning from the 5′ cap is eukaryotic; bacterial ribosomes need a Shine-Dalgarno sequence to start."],
+["Only the first is made, because a ribosome cannot read past a damaged region of mRNA.",0,"Each coding region has its own Shine-Dalgarno start, so the third can still be started."],
+["The first and third are made, but the second is not.",1,"In polycistronic mRNA each polypeptide starts at its own Shine-Dalgarno sequence and the AUG after it."]]},
+
+{"ch":8,"p":"81","src":"new","q":"An enzyme is made in an inactive form and becomes active only after a phosphate group is added to it. This is regulation at which level?","opts":[
+["DNA accessibility",0,"That level controls whether transcription machinery can reach the gene."],
+["Post-translational modification",1,"Figure 5.18d shows proteins made inactive and activated afterward by cleavage or phosphorylation."],
+["Transcription factors",0,"Transcription factors control whether the gene is transcribed, before any protein exists."],
+["RNA processing",0,"RNA processing modifies the transcript in the nucleus, not the finished protein."]]},
+
+{"ch":8,"p":"81","src":"new","q":"Figure 5.21 shows a protein with a signal-anchor sequence. When translation ends, how is the protein arranged?","opts":[
+["In the ER membrane, with its N-terminus in the ER lumen and its C-terminus in the cytosol",1,"The channel releases the protein sideways into the membrane, leaving NH₃⁺ in the lumen and COO⁻ in the cytosol."],
+["In the ER membrane, with its N-terminus in the cytosol and its C-terminus in the ER lumen",0,"The orientation is reversed; the N-terminus is threaded into the lumen first."],
+["Free in the ER lumen, because the signal-anchor sequence is cut off once translation ends",0,"The signal-anchor sequence keeps the protein in the membrane rather than releasing it into the lumen."],
+["Free in the cytosol, because the channel pushes the protein sideways back out of the ER",0,"Sideways release puts the protein into the ER membrane, not the cytosol."]]},
+
+{"ch":8,"p":"81","src":"new","q":"A protein is translated completely on a free ribosome in the cytosol and has an amino-terminal signal sequence. Where is it sent?","opts":[
+["It stays in the cytosol",0,"Proteins with no signal sequence stay in the cytosol."],
+["To the nucleus",0,"Nuclear proteins carry an internal signal sequence."],
+["To a mitochondrion or chloroplast",1,"Figure 5.19b: an amino-terminal signal on a protein made by a free ribosome sends it to a mitochondrion or chloroplast."],
+["Into the ER lumen",0,"ER proteins are bound by SRP during synthesis and finished on the rough ER, not on a free ribosome."]]},
+
+{"ch":8,"p":"81","src":"new","q":"Which order correctly describes how a protein with an ER signal sequence gets into the ER lumen?","opts":[
+["SRP binds its receptor on the ER → SRP binds the signal sequence → protein enters the ER lumen → translation begins",0,"Translation has to start first so the signal sequence exists for SRP to bind."],
+["SRP binds the signal sequence → synthesis resumes through a channel → SRP binds its receptor on the ER → protein ends up in the ER lumen",0,"Synthesis resumes only after SRP has docked at its receptor and the ribosome is at the channel."],
+["Translation finishes in the cytosol → SRP binds the signal sequence → SRP binds its receptor on the ER → protein is threaded into the lumen",0,"SRP acts while the chain is growing and halts translation; the protein is threaded in as it is made."],
+["SRP binds the signal sequence and halts translation → SRP binds its receptor on the ER → SRP leaves and synthesis resumes through a channel → protein ends up in the ER lumen",1,"These are the four steps of Figure 5.20 in order."]]},
+
+{"ch":9,"p":"83","src":"new","q":"Which order shows eukaryotic gene expression from start to finish?","opts":[
+["Transcription → transport through nuclear pores → RNA processing → translation",0,"RNA processing happens in the nucleus, before the mRNA is transported out."],
+["Transcription → RNA processing → transport through nuclear pores → translation",1,"Figure 5.22: DNA is transcribed, processed in the nucleus into mRNA, exported, then translated."],
+["RNA processing → transcription → translation → transport through nuclear pores",0,"There is no transcript to process until transcription happens, and transport comes before translation."],
+["Transcription → translation → RNA processing → transport through nuclear pores",0,"In eukaryotes the transcript is processed and exported before ribosomes translate it."]]}
+]

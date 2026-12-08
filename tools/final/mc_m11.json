@@ -1,0 +1,982 @@
+[
+ {
+  "ch": 0,
+  "p": "159",
+  "src": "review",
+  "q": "A cell divides before it has grown enough, so one daughter cell gets very little cytoplasm. Which requirement of cell division has it failed?",
+  "opts": [
+   [
+    "Each daughter cell must receive all of the genetic material found in the parent cell",
+    0,
+    "That is the other requirement; this scenario is about cytoplasm, not DNA."
+   ],
+   [
+    "The parent cell must be big enough to divide in two so each daughter gets adequate cytoplasmic components",
+    1,
+    "This is the second requirement in your notes, the one about cytoplasm."
+   ],
+   [
+    "The nuclear membrane must be broken down and restored so the DNA is distributed into each daughter",
+    0,
+    "That is a feature of eukaryotic division in Table 11.1, not one of the two requirements."
+   ],
+   [
+    "The DNA must be attached to the plasma membrane so the copies separate as the cell elongates",
+    0,
+    "That is a step of binary fission, not a general requirement of division."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "162",
+  "src": "review",
+  "q": "A mature liver cell is alive and making proteins, but it is not preparing to divide. Which phase is it in?",
+  "opts": [
+   [
+    "G₁ phase",
+    0,
+    "G₁ cells are actively preparing for S phase by growing and making regulatory proteins."
+   ],
+   [
+    "S phase",
+    0,
+    "S phase is when the DNA is replicated, which is itself preparation for division."
+   ],
+   [
+    "G₀ phase",
+    1,
+    "G₀ is separate from G₁ and holds cells that do not actively divide, such as liver cells."
+   ],
+   [
+    "G₂ phase",
+    0,
+    "G₂ comes after DNA replication and prepares the cell for M phase."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "163",
+  "src": "review",
+  "q": "Which feature of the double helix lets each parental strand serve as a template for an accurate copy?",
+  "opts": [
+   [
+    "The sugar-phosphate backbone, whose order of sugars carries the genetic information",
+    0,
+    "The information is in the sequence of bases, not in the backbone."
+   ],
+   [
+    "Covalent bonds between the paired bases, which keep the strands together while copying",
+    0,
+    "Paired bases are held by hydrogen bonds, and the strands must separate to be copied."
+   ],
+   [
+    "Both strands running in the same direction, so polymerase can copy them the same way",
+    0,
+    "The strands are antiparallel, which is why there are leading and lagging strands."
+   ],
+   [
+    "Complementary base pairing (A with T, G with C), so each strand specifies the other",
+    1,
+    "Because each base has one partner, either strand alone dictates the sequence of the new strand."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "164",
+  "src": "review",
+  "q": "A drug blocks helicase at the replication fork. What is the most direct effect?",
+  "opts": [
+   [
+    "The parental DNA stays double-stranded, so DNA polymerase has no single-stranded template to copy",
+    1,
+    "Helicase unwinds the double helix to make a single strand available for DNA polymerase."
+   ],
+   [
+    "The separated parental strands snap back together because nothing coats the single strands",
+    0,
+    "That describes losing single-strand binding proteins, not helicase."
+   ],
+   [
+    "Supercoils build up ahead of the fork because the stress of unwinding is not relieved",
+    0,
+    "That describes losing topoisomerase II; with no unwinding, there is little stress to relieve."
+   ],
+   [
+    "Okazaki fragments are made but cannot be joined together into one continuous strand",
+    0,
+    "That describes losing DNA ligase; without helicase no fragments are made at all."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "165",
+  "src": "review",
+  "q": "Why must primase make an RNA primer before DNA polymerase can work?",
+  "opts": [
+   [
+    "DNA polymerase can only copy RNA templates, so the primer serves as its template",
+    0,
+    "DNA polymerase needs a DNA template; the primer is the start of the new strand, not the template."
+   ],
+   [
+    "The primer unwinds the double helix so the template becomes single-stranded",
+    0,
+    "Unwinding is done by helicase, not by the primer."
+   ],
+   [
+    "DNA polymerase cannot start a new chain; it can only add nucleotides to an existing 3′-OH end",
+    1,
+    "The notes say DNA polymerase needs a primer strand with a 3′-OH terminus to add to."
+   ],
+   [
+    "The primer tells DNA polymerase to synthesize in the 3′ to 5′ direction on that strand",
+    0,
+    "DNA polymerase only ever synthesizes 5′ to 3′."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "166",
+  "src": "review",
+  "q": "At one replication fork, why does one daughter strand grow continuously while the other grows in pieces?",
+  "opts": [
+   [
+    "The leading strand template is read by helicase, but the lagging strand template is read by primase",
+    0,
+    "Neither helicase nor primase reads a template to make DNA; DNA polymerase makes both strands."
+   ],
+   [
+    "The template strands are antiparallel and DNA polymerase only works 5′ to 3′, so the new strands grow in opposite directions",
+    1,
+    "One new strand can grow toward the fork continuously; the other must grow away from it in fragments."
+   ],
+   [
+    "One parental strand is made of RNA and the other of DNA, so each needs a different polymerase",
+    0,
+    "Both parental strands are DNA."
+   ],
+   [
+    "The lagging strand template has more errors, so polymerase keeps stopping to proofread it",
+    0,
+    "Discontinuous synthesis comes from strand direction, not from errors."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "167",
+  "src": "review",
+  "q": "Two different DNA polymerases work on each Okazaki fragment. What does the second one do?",
+  "opts": [
+   [
+    "Lays down the short RNA primer that starts the fragment",
+    0,
+    "Primers are made by primase, an RNA polymerase, not a DNA polymerase."
+   ],
+   [
+    "Seals the last gap in the sugar-phosphate backbone between fragments",
+    0,
+    "Sealing the backbone is the job of DNA ligase."
+   ],
+   [
+    "Unwinds the parental DNA just ahead of the new fragment",
+    0,
+    "Unwinding is done by helicase."
+   ],
+   [
+    "Removes the RNA primer and replaces it with DNA",
+    1,
+    "One DNA polymerase extends the primer; a different one removes it and fills in DNA."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "171",
+  "src": "review",
+  "q": "How does telomerase restore the 3′ end of a shortened template strand?",
+  "opts": [
+   [
+    "It uses its own built-in RNA template to add DNA repeats to the 3′-OH end (reverse transcriptase activity)",
+    1,
+    "Telomerase carries an RNA template complementary to the telomere repeat and copies it into DNA."
+   ],
+   [
+    "It uses the opposite DNA strand as its template and adds the telomere repeats to the 5′ end",
+    0,
+    "It uses its own RNA, not the other DNA strand, and it extends the 3′ end."
+   ],
+   [
+    "It adds RNA nucleotides to the end, and these stay in place as the finished telomere",
+    0,
+    "Telomerase polymerizes deoxyribonucleotides, so the telomere it adds is DNA."
+   ],
+   [
+    "It joins the two ends of the chromosome into a circle so that no free end remains",
+    0,
+    "Circular DNA avoids the end problem, but telomerase does not circularize chromosomes."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "173",
+  "src": "review",
+  "q": "Under the microscope, a cell has condensed, visible chromosomes, an intact nuclear envelope, and centrosomes moving toward opposite poles. Which stage is it in?",
+  "opts": [
+   [
+    "Prometaphase",
+    0,
+    "In prometaphase the nuclear membrane breaks down and spindle microtubules attach to chromosomes."
+   ],
+   [
+    "Prophase",
+    1,
+    "Prophase has visible chromosomes and migrating centrosomes, with the spindle forming outside the nucleus."
+   ],
+   [
+    "Metaphase",
+    0,
+    "In metaphase the envelope is gone and chromosomes are lined up at the metaphase plate."
+   ],
+   [
+    "Telophase",
+    0,
+    "In telophase chromosomes have reached the poles and decondense as new envelopes form."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "177",
+  "src": "review",
+  "q": "One chromosome has not attached to the spindle, though all the others have. Which checkpoint holds the cell, and when?",
+  "opts": [
+   [
+    "The DNA replication checkpoint, at the end of G₂",
+    0,
+    "That checkpoint checks for unreplicated DNA, not spindle attachment."
+   ],
+   [
+    "The DNA damage checkpoint, before S phase",
+    0,
+    "That checkpoint checks for damaged DNA in G₁."
+   ],
+   [
+    "The spindle assembly checkpoint, before prometaphase",
+    0,
+    "Attachment happens during prometaphase, so it can only be checked after; the check is before anaphase."
+   ],
+   [
+    "The spindle assembly checkpoint, before anaphase",
+    1,
+    "It checks that every chromosome is attached to the spindle before mitosis continues."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "177",
+  "src": "review",
+  "q": "A mutation stops cyclin B from accumulating. Where does the cell most likely stall?",
+  "opts": [
+   [
+    "In G₁, unable to prepare for S phase",
+    0,
+    "Preparing for S phase depends on cyclins D and E."
+   ],
+   [
+    "In G₂, unable to start mitosis",
+    1,
+    "Cyclin B rises in G₂ and its CDK triggers nuclear envelope breakdown and spindle formation."
+   ],
+   [
+    "At the start of S phase, unable to begin DNA synthesis",
+    0,
+    "Starting DNA synthesis depends on cyclin A."
+   ],
+   [
+    "In anaphase, unable to separate sister chromatids",
+    0,
+    "Without cyclin B the cell never enters mitosis, so it cannot get as far as anaphase."
+   ]
+  ]
+ },
+ {
+  "ch": 10,
+  "p": "180",
+  "src": "review",
+  "q": "Which pair of changes would most strongly push a cell toward uncontrolled division?",
+  "opts": [
+   [
+    "A tumour suppressor gene made overactive, plus a proto-oncogene inactivated",
+    0,
+    "Both changes add brakes or remove the accelerator, so division would slow."
+   ],
+   [
+    "Extra Bax produced, plus fully working p53",
+    0,
+    "These push damaged cells toward apoptosis, which protects against cancer."
+   ],
+   [
+    "A proto-oncogene mutated into an oncogene, plus loss of a tumour suppressor such as p53",
+    1,
+    "The accelerator is stuck on and a brake is gone, so the counterbalance system fails."
+   ],
+   [
+    "A proto-oncogene inactivated, plus a working DNA damage checkpoint",
+    0,
+    "Losing a division-promoting gene and keeping a checkpoint both reduce division."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "160",
+  "src": "new",
+  "q": "Put these binary fission events in order: (1) a constriction forms at the midpoint, (2) DNA replication starts at one spot and runs around the circle, (3) the two attachment sites move apart as the cell elongates, (4) proteins bind the circular genome to the plasma membrane.",
+  "opts": [
+   [
+    "2, 4, 3, 1",
+    0,
+    "The genome is bound to the membrane before replication starts."
+   ],
+   [
+    "4, 3, 2, 1",
+    0,
+    "The attachment sites cannot separate until replication has made a second DNA molecule."
+   ],
+   [
+    "4, 2, 3, 1",
+    1,
+    "Attach, replicate in both directions, separate as the cell elongates, then constrict."
+   ],
+   [
+    "4, 2, 1, 3",
+    0,
+    "The constriction forms only after the DNA molecules are well separated."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "162",
+  "src": "new",
+  "q": "Which statement about interphase is correct?",
+  "opts": [
+   [
+    "It is the stage in which the cytoplasm is divided between the two daughter cells",
+    0,
+    "Dividing the cytoplasm is cytokinesis, part of M phase."
+   ],
+   [
+    "It is a resting stage in which the cell makes no preparations for division",
+    0,
+    "Interphase is when the cell grows and replicates its DNA; only G₀ cells are not preparing."
+   ],
+   [
+    "Its chromosomes are fully condensed, which is when they are easiest to see",
+    0,
+    "Chromosomes are hard to see in interphase because they are not condensed."
+   ],
+   [
+    "It lasts about 10–14 hours and includes both DNA replication and growth of the cell",
+    1,
+    "Interphase is G₁, S and G₂, the preparation time between two M phases."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "164",
+  "src": "new",
+  "q": "Which enzyme is correctly matched with its job during replication?",
+  "opts": [
+   [
+    "Helicase: relieves the supercoiling that builds up ahead of the fork",
+    0,
+    "Relieving supercoiling is topoisomerase II; helicase unwinds at the fork."
+   ],
+   [
+    "Single-strand binding proteins: keep the separated parental strands from re-pairing",
+    1,
+    "SSBs bind the single-stranded regions so the template stays available."
+   ],
+   [
+    "Primase: joins Okazaki fragments by completing the sugar-phosphate backbone",
+    0,
+    "Joining fragments is DNA ligase; primase makes RNA primers."
+   ],
+   [
+    "Topoisomerase II: lays down short RNA primers on the template strand",
+    0,
+    "Primers are laid down by primase."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "164",
+  "src": "new",
+  "q": "Which order matches how synthesis gets started at a replication fork?",
+  "opts": [
+   [
+    "Helicase unwinds, SSBs coat the single strands, primase lays a primer, DNA polymerase extends it",
+    1,
+    "A template must be exposed and held open before a primer can be made and extended."
+   ],
+   [
+    "Primase lays a primer, helicase unwinds, SSBs coat the single strands, DNA polymerase extends it",
+    0,
+    "Primase needs a single-stranded template, so unwinding must come first."
+   ],
+   [
+    "Helicase unwinds, DNA polymerase starts a chain, primase lays a primer, SSBs coat the single strands",
+    0,
+    "DNA polymerase cannot start a chain; it needs the primer first."
+   ],
+   [
+    "SSBs coat the single strands, helicase unwinds, DNA polymerase extends, primase lays a primer",
+    0,
+    "SSBs bind single-stranded DNA, which only exists after helicase unwinds."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "165",
+  "src": "new",
+  "q": "A template strand reads 3′-ATGC-5′. What daughter strand does DNA polymerase make against it?",
+  "opts": [
+   [
+    "3′-TACG-5′",
+    0,
+    "The bases are right but the direction is wrong; the daughter strand is antiparallel to the template."
+   ],
+   [
+    "5′-UACG-3′",
+    0,
+    "U is an RNA base; DNA uses T."
+   ],
+   [
+    "5′-GCAT-3′",
+    0,
+    "This is the right letters read in reverse, so it does not pair base by base with the template."
+   ],
+   [
+    "5′-TACG-3′",
+    1,
+    "A pairs with T and G with C, and the new strand runs 5′ to 3′ opposite the 3′ to 5′ template."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "167",
+  "src": "new",
+  "q": "In a cell with nonfunctional DNA ligase, what would you expect to find after replication?",
+  "opts": [
+   [
+    "Leading strands that cannot be started because no RNA primer is made",
+    0,
+    "Primer synthesis is primase's job, not ligase's."
+   ],
+   [
+    "RNA primers left in the new DNA because nothing removes them",
+    0,
+    "Primer removal is done by a different DNA polymerase, not ligase."
+   ],
+   [
+    "Lagging strands left as separate Okazaki fragments with gaps in the backbone",
+    1,
+    "Ligase joins the fragments by completing the sugar-phosphate backbone."
+   ],
+   [
+    "Parental strands that never separate because the helix stays wound",
+    0,
+    "Unwinding is done by helicase."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "167",
+  "src": "new",
+  "q": "Which statement about RNA primers is NOT correct?",
+  "opts": [
+   [
+    "They are made by primase, which is a type of RNA polymerase",
+    0,
+    "This is true: primase (RNA primase) is an RNA polymerase."
+   ],
+   [
+    "They are complementary to a short sequence on the template DNA",
+    0,
+    "This is true: primase copies a short stretch of the parental strand."
+   ],
+   [
+    "They stay in the finished DNA as part of the new strand",
+    1,
+    "This is false: a different DNA polymerase removes each primer and replaces it with DNA."
+   ],
+   [
+    "They give DNA polymerase a 3′-OH end to add nucleotides to",
+    0,
+    "This is true, and it is why a primer is needed at all."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "168",
+  "src": "new",
+  "q": "A mutant DNA polymerase still adds nucleotides 5′ to 3′, but it has lost its cleavage (proofreading) function. What is the most likely result?",
+  "opts": [
+   [
+    "Replication stops completely, since nucleotides cannot be added without proofreading",
+    0,
+    "Synthesis and proofreading are separate functions; synthesis still works."
+   ],
+   [
+    "Replication still happens, but more wrong nucleotides stay in the daughter strands",
+    1,
+    "Without cleavage, mispaired nucleotides are not removed, so they remain as mutations."
+   ],
+   [
+    "The lagging strand becomes continuous, since its fragments no longer need checking",
+    0,
+    "Okazaki fragments come from the 5′ to 3′ rule, not from proofreading."
+   ],
+   [
+    "Mismatches are still removed, since DNA ligase takes over the proofreading job",
+    0,
+    "Ligase only seals the backbone; it does not check base pairing."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "170",
+  "src": "new",
+  "q": "Which statement is true of replication on BOTH a bacterial circular chromosome and a eukaryotic linear chromosome?",
+  "opts": [
+   [
+    "Each chromosome has only one origin of replication",
+    0,
+    "Only the circular chromosome has a single origin; linear ones have many."
+   ],
+   [
+    "Forks move in both directions from an origin, and each fork has a leading and a lagging strand",
+    1,
+    "Replication is bidirectional in both, and every fork makes one leading and one lagging strand."
+   ],
+   [
+    "Replication ends when two forks meet and fuse on the opposite side of the circle",
+    0,
+    "That ending is specific to circular chromosomes."
+   ],
+   [
+    "One strand gets shorter at each end every time the chromosome is copied",
+    0,
+    "Only linear chromosomes have ends, so only they shorten."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "170",
+  "src": "new",
+  "q": "Why does a bacterial chromosome not get shorter each time it replicates?",
+  "opts": [
+   [
+    "Bacteria keep telomerase active in every cell, so their ends are always rebuilt",
+    0,
+    "Telomerase acts on the ends of linear eukaryotic chromosomes."
+   ],
+   [
+    "Bacterial DNA polymerase can start new chains without needing a primer",
+    0,
+    "DNA replication works the same way in prokaryotes; primers are still needed."
+   ],
+   [
+    "Bacteria copy both strands continuously, so they make no Okazaki fragments",
+    0,
+    "Bacterial forks also have a lagging strand made in fragments."
+   ],
+   [
+    "It is circular, so there is no end where a last primer leaves template uncopied",
+    1,
+    "The end-replication problem only arises at the ends of linear DNA."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "171",
+  "src": "new",
+  "q": "Which describes a human telomere, according to your notes?",
+  "opts": [
+   [
+    "5′-TTAGGG-3′, repeated about 50 times at each telomere",
+    0,
+    "About 50 is the Hayflick limit on divisions, not the number of repeats."
+   ],
+   [
+    "5′-CCCUAA-3′, repeated 1500–3000 times at each telomere",
+    0,
+    "That resembles telomerase's RNA template; telomere DNA has no U."
+   ],
+   [
+    "5′-TTAGGG-3′, repeated 1500–3000 times at each telomere",
+    1,
+    "This is the sequence and repeat number given in your notes."
+   ],
+   [
+    "5′-AATCCC-3′, repeated about 100 times at each telomere",
+    0,
+    "Wrong sequence; about 100 nucleotides is where the last lagging-strand primer sits."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "172",
+  "src": "new",
+  "q": "DNA wrapped around histones H2A, H2B, H3 and H4 forms which level of packing?",
+  "opts": [
+   [
+    "The chromatin fiber, 30 nm in diameter",
+    0,
+    "The 30 nm chromatin fiber is the next level up, formed from the nucleosome fiber."
+   ],
+   [
+    "The nucleosome fiber, 10 nm in diameter",
+    1,
+    "Figure 11.17 gives the nucleosome fiber as DNA wrapped around these histones, 10 nm wide."
+   ],
+   [
+    "The bare DNA molecule, 2 nm in diameter",
+    0,
+    "The 2 nm level is DNA alone, before it wraps histones."
+   ],
+   [
+    "The coiled coil, 700 nm in diameter",
+    0,
+    "The coiled coil is the fifth level, much more condensed."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "172",
+  "src": "new",
+  "q": "Which statement correctly tells sister chromatids apart from homologous chromosomes?",
+  "opts": [
+   [
+    "Sister chromatids are identical copies made in S phase and joined at the centromere; homologous chromosomes come one from each parent",
+    1,
+    "Sisters are copies of one chromosome; homologs are two different chromosomes carrying the same genes."
+   ],
+   [
+    "Homologous chromosomes are identical copies made in S phase and joined at the centromere; sister chromatids come one from each parent",
+    0,
+    "This swaps the two definitions."
+   ],
+   [
+    "Sister chromatids belong to different members of a homologous pair, while homologous chromosomes are the copies made in S phase",
+    0,
+    "Chromatids from different homologs are nonsister chromatids."
+   ],
+   [
+    "Both terms name the two identical copies made in S phase; they are just used at different stages of mitosis",
+    0,
+    "They are different things: homologs exist before S phase, one from each parent."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "174",
+  "src": "new",
+  "q": "Which is the correct order of the five stages of mitosis?",
+  "opts": [
+   [
+    "Prophase, metaphase, prometaphase, anaphase, telophase",
+    0,
+    "Chromosomes must attach to the spindle in prometaphase before they can line up in metaphase."
+   ],
+   [
+    "Prometaphase, prophase, metaphase, anaphase, telophase",
+    0,
+    "Chromosomes condense and the spindle forms in prophase, before the envelope breaks down."
+   ],
+   [
+    "Prophase, prometaphase, anaphase, metaphase, telophase",
+    0,
+    "Chromosomes line up at the plate before the sister chromatids are pulled apart."
+   ],
+   [
+    "Prophase, prometaphase, metaphase, anaphase, telophase",
+    1,
+    "Condense, attach, align, separate, re-form nuclei."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "175",
+  "src": "new",
+  "q": "In animal cell cytokinesis, what forms the contractile ring, and where?",
+  "opts": [
+   [
+    "Microtubules, in the middle of the cell, guiding vesicles of cell wall material",
+    0,
+    "That is the phragmoplast of a plant cell."
+   ],
+   [
+    "Actin filaments, at the two spindle poles, running parallel to the old spindle axis",
+    0,
+    "The ring forms at the equator, perpendicular to the spindle axis."
+   ],
+   [
+    "Actin filaments, on the inner face of the membrane at the equator, perpendicular to the old spindle",
+    1,
+    "The ring contracts there and pinches the cytoplasm into two daughter cells."
+   ],
+   [
+    "Kinetochore microtubules, at the centromeres, pulling the cytoplasm apart",
+    0,
+    "Kinetochore microtubules move chromatids in anaphase; they do not divide the cytoplasm."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "174",
+  "src": "new",
+  "q": "A cell completes mitosis normally, but cytokinesis fails. What results?",
+  "opts": [
+   [
+    "Two daughter cells, each with half the parent's number of chromosomes",
+    0,
+    "Mitosis is an equational division; each nucleus has the same number as the parent."
+   ],
+   [
+    "One cell with two nuclei, each with a full set of chromosomes identical to the parent's",
+    1,
+    "Mitosis divides the nucleus; without cytokinesis the cytoplasm is never split."
+   ],
+   [
+    "One cell with a single nucleus holding one set of unreplicated chromosomes",
+    0,
+    "Mitosis still made two nuclei; only the cytoplasm failed to divide."
+   ],
+   [
+    "Two daughter cells that share a single nucleus between them",
+    0,
+    "If the cytoplasm never divides there are not two cells."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "176",
+  "src": "new",
+  "q": "Figure 11.23 plots cyclin level over several divisions of an embryo. What pattern does it show?",
+  "opts": [
+   [
+    "It stays at a constant level, while the CDK levels rise and fall with each division",
+    0,
+    "It is the reverse: CDKs are always present, and cyclin levels cycle."
+   ],
+   [
+    "It peaks during S phase and then falls to its lowest level just before mitosis",
+    0,
+    "Cyclin is highest just before mitosis."
+   ],
+   [
+    "It rises during the first division and then stays high through all the later divisions",
+    0,
+    "The level drops sharply during each mitosis and rises again."
+   ],
+   [
+    "It rises through interphase, peaks just before mitosis, then drops sharply in each mitosis",
+    1,
+    "This is the sawtooth pattern shown as the embryo goes from 1 to 2 to 4 cells."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "177",
+  "src": "new",
+  "q": "Starting in G₁, in which order do these cyclins rise during one cell cycle?",
+  "opts": [
+   [
+    "Cyclins D and E, then cyclin A, then cyclin B",
+    1,
+    "D and E in G₁, A in S phase, B in G₂."
+   ],
+   [
+    "Cyclin A, then cyclins D and E, then cyclin B",
+    0,
+    "Cyclin A rises in S phase, after D and E have prepared the cell in G₁."
+   ],
+   [
+    "Cyclin B, then cyclin A, then cyclins D and E",
+    0,
+    "This is the reverse order; B is the G₂ cyclin."
+   ],
+   [
+    "Cyclins D and E, then cyclin B, then cyclin A",
+    0,
+    "Cyclin B rises in G₂, after cyclin A in S phase."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "178",
+  "src": "new",
+  "q": "Cells with a nonfunctional p53 are exposed to radiation that damages their DNA. What is the most likely outcome?",
+  "opts": [
+   [
+    "They arrest at G₁/S even more firmly, because damaged DNA makes p53 build up",
+    0,
+    "With p53 nonfunctional, the arrest signal is never sent."
+   ],
+   [
+    "They stop at the spindle assembly checkpoint until the DNA is repaired",
+    0,
+    "That checkpoint checks spindle attachment, not DNA damage."
+   ],
+   [
+    "They are not arrested at G₁/S, so they enter S phase and copy the damaged DNA",
+    1,
+    "p53 normally turns on the inhibitor of the G₁/S cyclin-CDK; without it there is no pause for repair."
+   ],
+   [
+    "They skip S phase and go straight into G₀ while waiting for repair",
+    0,
+    "Nothing in the p53 pathway sends cells to G₀."
+   ]
+  ]
+ },
+ {
+  "ch": 10,
+  "p": "179",
+  "src": "new",
+  "q": "A drug makes a cell with damaged DNA overproduce Bcl-2. What is the most likely effect?",
+  "opts": [
+   [
+    "More Bax/Bax dimers form, so the cell undergoes apoptosis faster",
+    0,
+    "Bcl-2 is anti-apoptotic; more of it pulls Bax into Bax/Bcl-2 dimers."
+   ],
+   [
+    "Fewer Bax/Bax dimers form, so the cell resists apoptosis despite the damage",
+    1,
+    "Extra Bcl-2 keeps Bax in Bax/Bcl-2 dimers, the healthy-cell balance."
+   ],
+   [
+    "p53 can no longer be phosphorylated, so the damage is never detected",
+    0,
+    "Bcl-2 acts downstream of p53; it does not stop p53 from being phosphorylated."
+   ],
+   [
+    "The cell is held at the spindle assembly checkpoint before anaphase",
+    0,
+    "Bcl-2 affects apoptosis, not spindle attachment."
+   ]
+  ]
+ },
+ {
+  "ch": 10,
+  "p": "180",
+  "src": "new",
+  "q": "In the multiple mutation model (Figure 11.29), which sequence takes a cell to metastatic cancer?",
+  "opts": [
+   [
+    "Oncogene activated → suppressor 1 lost (malignant) → suppressor 2 lost (benign) → suppressor 3 lost (metastatic)",
+    0,
+    "The model starts with a tumour suppressor, and benign comes before malignant."
+   ],
+   [
+    "Suppressor 1 lost → suppressor 2 lost (benign) → suppressor 3 lost (malignant) → oncogene activated (metastatic)",
+    0,
+    "The oncogene is activated second, giving the benign stage."
+   ],
+   [
+    "Suppressor 1 lost → oncogene activated (malignant) → suppressor 2 lost (benign) → suppressor 3 lost (metastatic)",
+    0,
+    "Benign comes before malignant, not after."
+   ],
+   [
+    "Suppressor 1 lost → oncogene activated (benign) → suppressor 2 lost (malignant) → suppressor 3 lost (metastatic)",
+    1,
+    "This is the order in Figure 11.29: each extra mutation makes the tumour more dangerous."
+   ]
+  ]
+ },
+ {
+  "ch": 10,
+  "p": "180",
+  "src": "new",
+  "q": "Which is NOT one of the key features of cancer cells listed in your notes?",
+  "opts": [
+   [
+    "Dividing on their own, without growth signals",
+    0,
+    "This is a listed feature."
+   ],
+   [
+    "Invading other tissues (metastasis)",
+    0,
+    "This is a listed feature."
+   ],
+   [
+    "Increased sensitivity to inhibitory and death signals",
+    1,
+    "Cancer cells resist inhibitory and cell death signals; they are not more sensitive."
+   ],
+   [
+    "Promoting new blood vessel formation (angiogenesis)",
+    0,
+    "This is a listed feature."
+   ]
+  ]
+ },
+ {
+  "ch": 11,
+  "p": "181",
+  "src": "new",
+  "q": "A skin stem cell goes through mitotic cell division. The two daughter cells are:",
+  "opts": [
+   [
+    "Genetically identical to each other, but with half the parent's chromosome number",
+    0,
+    "Mitosis is an equational division; the chromosome number stays the same."
+   ],
+   [
+    "Genetically different from the parent, since each gets a mix of old and new DNA strands",
+    0,
+    "Semiconservative replication mixes old and new strands, but the sequence is copied, so the genes are the same."
+   ],
+   [
+    "Identical to the parent only if telomerase is active in that cell",
+    0,
+    "Telomerase affects telomere length, not whether daughters get the same genes."
+   ],
+   [
+    "Genetically identical to the parent, with the same chromosome number, except for rare mutations",
+    1,
+    "Figure 11.30 defines mitotic cell division this way."
+   ]
+  ]
+ }
+]

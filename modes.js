@@ -100,6 +100,7 @@ const bar = h("div",{class:"modebar"}); const bin = h("div",{class:"in"}); bar.a
 const MODES=[["read","Read","Before class"],["prep","Prep",null],["story","Learn","Class"],["check","Check","After class"]];
 MODES.forEach(([v,label,grp])=>{ if(grp){ if(bin.children.length) bin.append(h("span",{class:"sep"})); bin.append(h("span",{class:"lbl"},grp)); } bin.append(h("button",{class:"md","data-mode":v,onclick:()=>openMode(v)},label)); });
 const dueN = SRS.due().length;
+bin.append(h("a",{class:"out",href:"final.html"},"Final exam"));
 bin.append(h("a",{class:"out",href:"review.html"},"Daily review",dueN?h("span",{class:"dot"},String(dueN)):null));
 bin.append(h("a",{class:"out",href:"diagrams.html#"+MOD},"Diagrams"));
 const SCENE={m1:"cell",m2:"protein",m3:"membrane",m4:"dna",m5:"protein",m6:"mito",m7:"mito",m8:"chloro",m9:"gpcr",m10:"cyto",m11:"fork"};

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Final Exam Prep | BIOL 130</title>
+<meta name="description" content="BIOL 130 final exam prep: a day-by-day plan, cumulative multiple-choice mock exams, a weak-spot drill and high-yield sheets for all 11 modules.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub.css">
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px;align-items:end}
+.cd{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:16px 18px}
+.cd .big{font-family:var(--display);font-size:3.2rem;line-height:1;color:var(--head);font-weight:600}
+.cd .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.92rem}
+.cd input{padding:5px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}
+.tabs{position:sticky;top:56px;z-index:20;background:color-mix(in srgb,var(--page) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+.tabs button{background:none;border:1px solid transparent;border-radius:8px;padding:8px 14px;font:700 .95rem var(--sans);color:var(--ink2);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accentInk)}
+.tabs button:hover:not([aria-selected="true"]){background:var(--accentSoft);color:var(--head)}
+.panel{padding:24px 0 10px}
+.lead{max-width:48em;color:var(--ink2);margin:6px 0 18px}
+/* plan */
+.days{display:grid;gap:14px}
+.day{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.day.today{border-color:var(--accent);box-shadow:0 0 0 2px var(--accentSoft)}
+.day.past{opacity:.7}
+.day h3{font-size:1.15rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.day h3 .mono{margin-left:auto}
+.day .focus{color:var(--ink2);margin:2px 0 8px;font-size:.95rem}
+.task{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--rule)}
+.task:last-child{border-bottom:0}
+.task input{margin-top:5px;width:17px;height:17px;accent-color:var(--accent);flex:none}
+.task .tx{flex:1}
+.task .tx b{color:var(--head)}
+.task .tx .muted{font-size:.88rem}
+.task a.go{white-space:nowrap;font-weight:700;font-size:.9rem;text-decoration:none;padding:4px 10px;border:1px solid var(--accent);border-radius:6px}
+.task.done .tx{text-decoration:line-through;color:var(--ink2)}
+.ready{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:0 0 20px}
+.rm{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px;font-size:.9rem}
+.rm b{color:var(--head)} .rm .bar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden;margin:6px 0 3px}
+.rm .bar i{display:block;height:100%;background:var(--c)}
+.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.tips ul{margin:6px 0 0;padding-left:18px} .tips li{margin:4px 0}
+/* drill */
+.qc{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--c,var(--accent));border-radius:10px;padding:20px 22px;max-width:860px}
+.qtop{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.qtop .count{margin-left:auto;font:500 .78rem var(--mono);color:var(--ink2)}
+.qtext{font-weight:650;font-size:1.1rem;margin:2px 0 14px;line-height:1.45}
+.opt{display:block;width:100%;text-align:left;padding:11px 14px;margin:0 0 8px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt.right{border-color:var(--ok);background:var(--okSoft)} .opt.wrong{border-color:var(--bad);background:var(--badSoft)}
+.fb{margin-top:10px;padding:10px 14px;border-radius:8px;background:color-mix(in srgb,var(--ink2) 8%,var(--paper))}
+.nrow{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.scope{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
+.prog{height:4px;background:var(--rule);border-radius:2px;margin-bottom:12px;overflow:hidden}.prog i{display:block;height:100%;background:var(--accent)}
+/* high-yield */
+.hy-mod{margin:0 0 30px;scroll-margin-top:130px}
+.hy-mod>h2{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;border-bottom:2px solid var(--c);padding-bottom:6px;margin-bottom:12px}
+.hy-mod>h2 .mono{color:var(--c)}
+.hy-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.hy-facts{margin:0;padding-left:18px}
+.hy-facts li{margin:5px 0;line-height:1.45}
+.pg{font:500 .72rem var(--mono);color:var(--ink2);white-space:nowrap}
+.hy-list{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.hy-list b{color:var(--head)} .hy-list ol{margin:6px 0 0;padding-left:20px} .hy-list li{margin:2px 0}
+.pairs{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:6px}
+.pairs td,.pairs th{border-bottom:1px solid var(--rule);padding:8px 8px;vertical-align:top;text-align:left}
+.pairs th{font:500 .72rem var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink2)}
+.pairs td.ab{font-weight:700;color:var(--head);white-space:nowrap}
+.pq{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.pq button{padding:14px 12px;border-radius:8px;border:1.5px solid var(--rule);background:var(--paper);font:700 1.02rem var(--sans);color:var(--head);cursor:pointer}
+.pq button:hover:not([disabled]){border-color:var(--accent)}
+.pq button.right{border-color:var(--ok);background:var(--okSoft)} .pq button.wrong{border-color:var(--bad);background:var(--badSoft)}
+.empty{padding:20px;border:1px dashed var(--rule);border-radius:10px;color:var(--ink2)}
+@media (max-width:900px){ .hero .wrap,.hy-grid,.tips{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:600px){ .qc{padding:16px 14px} .pairs td.ab{white-space:normal} .ready{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .rm{padding:8px 10px;font-size:.82rem} .counts{gap:18px} }
+@media print{
+  .nav,.tabs,.hero,.foot,.noprint,#kip-root,.kip-dock,.kip-panel{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .panel{padding:0} .hy-mod{break-inside:auto;margin-bottom:16px}
+  .hy-grid{grid-template-columns:1.1fr 1fr;gap:12px}
+}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="var(--accent)" stroke-width="1.6"/><circle cx="15" cy="15" r="10.2" fill="none" stroke="var(--accent)" stroke-width=".7" stroke-dasharray="1.6 1.4"/><circle cx="17" cy="13" r="4.4" fill="var(--accent)" opacity=".85"/></svg><span>BIOL 130 Interactive</span></a>
+  <nav aria-label="Site">
+    <a href="index.html#modules">Modules</a>
+    <a href="final.html" aria-current="page">Final exam</a>
+    <a href="review.html">Daily review</a>
+    <a href="diagrams.html">Diagrams</a>
+    <a href="lab3d.html">3D lab</a>
+  </nav>
+</div></header>
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="mono" style="margin:0 0 8px">Cumulative · multiple choice · all 11 modules</p>
+    <h1>Final exam <em>prep</em></h1>
+    <p class="lede">A plan for every day until the exam, mock exams that work like the real thing, a drill that keeps hitting what you miss, and a one-page high-yield sheet per module.</p>
+    <div class="counts" id="counts"></div>
+  </div>
+  <div class="cd" id="cd"></div>
+</div></section>
+<div class="tabs"><div class="wrap" role="tablist" id="tabs">
+  <button role="tab" data-t="plan">My plan</button>
+  <button role="tab" data-t="mock">Mock exam</button>
+  <button role="tab" data-t="drill">Weak-spot drill</button>
+  <button role="tab" data-t="hy">High-yield sheets</button>
+</div></div>
+<main class="wrap">
+  <section class="panel" id="p-plan" hidden></section>
+  <section class="panel" id="p-mock" hidden><div id="mockhost"></div></section>
+  <section class="panel" id="p-drill" hidden></section>
+  <section class="panel" id="p-hy" hidden></section>
+</main>
+<footer class="wrap foot">Questions follow the BIOL 130 course notes. The exam also draws on lectures and the textbook (Biology: How Life Works, 4th ed.), which this site doesn't cover directly. Your progress is saved only in this browser.</footer>
+<script src="studydata.js"></script>
+<script src="finaldata.js"></script>
+<script src="srs.js"></script>
+<script src="exam.js"></script>
+<script src="kip.js"></script>
+<script>
+(function(){
+const S=window.STUDY, F=window.FINAL||{hy:{}};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle=a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const lsGet=(k,d)=>{ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v); }catch(e){ return d; } };
+const lsSet=(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} };
+const KEY="biol130-final-v1";
+const st=Object.assign({date:"2026-12-14",order:null,done:{},pairs:{}},lsGet(KEY,{}));
+const save=()=>lsSet(KEY,st);
+const MODS=S.modules.filter(m=>m.ready);
+const modBy=Object.fromEntries(S.modules.map(m=>[m.id,m]));
+const ITEMS=[]; MODS.forEach(m=>(S.exam[m.id]||[]).forEach(q=>ITEMS.push({...q,mod:m.id})));
+const dstr=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>{ const d=new Date(); d.setHours(12,0,0,0); return d; };
+const parse=s=>{ const d=new Date(s+"T12:00:00"); return isNaN(d)?null:d; };
+const daysUntil=()=>{ const e=parse(st.date); return e?Math.round((e-today())/864e5):null; };
+const nice=d=>d.toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"});
+const chapLink=(mod,ch)=>`${modBy[mod].file}#ch=${(ch||0)+1}`;
+
+/* ---------- readiness from your answers (SRS keeps the last result of every question you've answered) ---------- */
+function modScore(mod){
+  const its=Object.entries(SRS.items()).filter(([id,it])=>it.mod===mod&&it.kind==="x"&&it.seen>0);
+  if(its.length<3) return null;
+  const s=its.reduce((a,[,it])=>a+(it.g>=2?1:it.g===1?.5:0),0)/its.length;
+  return {pct:Math.round(s*100),n:its.length};
+}
+function orderByWeakness(){
+  return MODS.map(m=>({id:m.id,n:m.n,s:modScore(m.id)})).sort((a,b)=>{ const sa=a.s?a.s.pct:-1, sb=b.s?b.s.pct:-1; return sa-sb || a.n-b.n; }).map(x=>x.id);
+}
+const mockHist=()=>((EXAM.lastResult("final")||{}).hist)||[];
+
+/* ---------- header ---------- */
+function header(){
+  const n=daysUntil(), e=parse(st.date);
+  $("#cd").innerHTML=`<span class="mono">Exam day</span><div class="big">${n==null?"?":n<0?"Done":n===0?"Today":n}</div>
+    <div class="muted">${n==null?"Set your exam date below.":n<0?"Your exam date has passed.":n===0?"Good luck. Warm up, don't cram.":`day${n===1?"":"s"} until ${e?nice(e):""}`}</div>
+    <div class="row"><label for="edate">Exam date</label><input type="date" id="edate" value="${esc(st.date)}"><span class="muted">Time and room: UW final exam schedule and Learn.</span></div>`;
+  $("#edate").addEventListener("change",e=>{ if(parse(e.target.value)){ st.date=e.target.value; save(); header(); renderPlan(); } });
+  const h=mockHist(), best=h.length?Math.max(...h.map(x=>x.pct)):null;
+  $("#counts").innerHTML=`<span><b>${ITEMS.length}</b>practice questions</span><span><b>${MODS.length}</b>modules</span><span><b>${h.length}</b>mock${h.length===1?"":"s"} taken</span><span><b>${best==null?"–":best+"%"}</b>best mock</span>`;
+}
+
+/* ---------- plan ---------- */
+function buildDays(){
+  const n=daysUntil(); if(n==null||n<0) return {days:[],examDay:null};
+  const days=[]; for(let i=0;i<n;i++){ const d=today(); d.setDate(d.getDate()+i); days.push({date:d,tasks:[],focus:""}); }
+  const examDay={date:parse(st.date),tasks:[],focus:"Exam day"};
+  const hist=mockHist();
+  const order=st.order||orderByWeakness();
+  const T=(d,kind,mod,title,sub,href,mins)=>d.tasks.push({id:dstr(d.date)+"|"+kind+"|"+(mod||""),title,sub,href,mins});
+  const block=(d,mod)=>{ const m=modBy[mod]; const s=modScore(mod);
+    T(d,"hy",mod,`Module ${m.n} high-yield sheet`,`${esc(m.title)}. Read it, then quiz the confused pairs.`,`#hy=${mod}`,10);
+    T(d,"drill",mod,`Drill Module ${m.n}: 20 questions`,s?`You're at ${s.pct}% on this module so far.`:"Instant feedback on every question.",`#drill=${mod}`,20);
+    T(d,"rq",mod,`Prof's review questions, Module ${m.n}`,"Answer each one in your head before you look, then rate yourself.",`midterm.html#review=${mod}`,20); };
+  if(n===0){ return {days:[],examDay:withExam(examDay,order)}; }
+  // first day: diagnostic
+  const d0=days[0];
+  T(d0,"rev","", "Daily review","Your spaced review: what's due today across every module.","review.html",15);
+  const diagDay=!hist.length||dstr(new Date(hist[0].when))===dstr(today());
+  if(diagDay){ T(d0,"diag","","Diagnostic mock: 55 questions, timed","Covers all 11 modules. It tells the plan which modules to put first.","#mock=55",60);
+                    T(d0,"miss","","Go through every question you missed","Open the explanations at the bottom of your results. Write down the 5 ideas you'd forgotten.","#mock",25); }
+  d0.focus= diagDay?"Find out where you stand":"Weakest modules first";
+  // spread the 11 modules over the days before the last one
+  const last=days.length>=3?days[days.length-1]:null;
+  const studyDays=last?days.slice(0,-1):days;
+  const slots=studyDays.map((d,i)=>i===0&&diagDay?(studyDays.length===1?order.length:1):0);
+  let remaining=order.length-slots.reduce((a,b)=>a+b,0); const rest=studyDays.length-(slots[0]?1:0);
+  studyDays.forEach((d,i)=>{ if(i===0&&slots[0]) return; const k=Math.ceil(remaining/Math.max(1,rest-(i-(slots[0]?1:0)))); slots[i]=k; remaining-=k; });
+  let mi=0;
+  studyDays.forEach((d,i)=>{ if(i>0) T(d,"rev","","Daily review","Spaced review first: it keeps the earlier modules from fading while you work on new ones.","review.html",15);
+    const mods=order.slice(mi,mi+slots[i]); mi+=slots[i];
+    if(mods.length) { if(i>0) d.focus="Modules "+mods.map(x=>modBy[x].n).join(", "); mods.forEach(x=>block(d,x)); }
+    if(i>0 && i%2===0) T(d,"mix","",`Mixed set: 30 questions from everything so far`,"Mixing modules is harder than one at a time, and closer to the real exam.","#drill=mixed",25);
+  });
+  if(last){ last.focus="Dress rehearsal";
+    T(last,"rev","","Daily review","","review.html",15);
+    T(last,"mock2","","Full mock: 100 questions, timed","Do it in one sitting, at about 1 minute per question.","#mock=100",100);
+    T(last,"miss2","","Redo every question you missed","Use the Redo button on your results, then reread those notes pages.","#mock",30);
+    const weak=orderByWeakness().slice(0,3);
+    weak.forEach(x=>T(last,"pairs",x,`Confused pairs quiz, Module ${modBy[x].n}`,"One of your three weakest modules.",`#hy=${x}`,5));
+    T(last,"sleep","","Stop by a reasonable hour and sleep","Sleep after studying is when memories get consolidated. An all-nighter costs more than it gains.","",0);
+  }
+  return {days,examDay:withExam(examDay,order)};
+}
+function withExam(d,order){
+  const T=(kind,title,sub,href)=>d.tasks.push({id:dstr(d.date)+"|"+kind+"|",title,sub,href,mins:0});
+  T("warm","Warm-up: 15 mixed questions","Wake your memory up. Don't learn anything new today.","#drill=mixed");
+  T("lists","Skim the high-yield lists","Only the lists and pairs, not the full sheets.","#hy=all");
+  T("go","Bring your WatCard and a pencil, check the room","Room and time are on the UW final exam schedule.","");
+  return d;
+}
+function renderPlan(){
+  const p=$("#p-plan"); p.innerHTML="";
+  const {days,examDay}=buildDays();
+  const hist=mockHist();
+  p.insertAdjacentHTML("beforeend",`<h2>My plan</h2><p class="lead">${hist.length?`Built from your answers so far, weakest modules first.`:`Start with the diagnostic mock today. When you finish it, the plan reorders the modules so your weakest come first.`} Each module block takes about 50 minutes. Tick tasks off as you go; links open the right tool.</p>`);
+  // readiness
+  const rd=document.createElement("div"); rd.className="ready";
+  MODS.forEach(m=>{ const s=modScore(m.id); rd.insertAdjacentHTML("beforeend",`<a class="rm" style="--c:var(--${m.id});text-decoration:none;color:inherit" href="#drill=${m.id}"><b>${m.n} · ${esc(m.short)}</b><div class="bar"><i style="width:${s?s.pct:0}%"></i></div><span class="muted">${s?`${s.pct}% right · ${s.n} questions answered`:"not enough answers yet"}</span></a>`); });
+  p.append(rd);
+  const row=document.createElement("div"); row.className="nrow noprint"; row.style.margin="-6px 0 18px";
+  row.innerHTML=`<button class="btn ghost" id="reorder">Reorder the plan by my latest results</button><span class="muted small">${st.order?"The module order is locked in so the days don't shuffle. Reorder whenever you want.":"The order updates as you answer questions."}</span>`;
+  p.append(row);
+  $("#reorder").onclick=()=>{ st.order=orderByWeakness(); save(); renderPlan(); };
+  const box=document.createElement("div"); box.className="days"; p.append(box);
+  const tday=dstr(today());
+  const dayCard=(d,label)=>{ const k=dstr(d.date); const c=document.createElement("div"); c.className="day"+(k===tday?" today":k<tday?" past":"");
+    const mins=d.tasks.reduce((a,t)=>a+(t.mins||0),0);
+    c.innerHTML=`<h3>${label||nice(d.date)}${k===tday?' <span class="pill">Today</span>':""}<span class="mono">${mins?`about ${mins>=60?(Math.round(mins/30)/2)+" h":Math.round(mins/5)*5+" min"}`:""}</span></h3>${d.focus?`<p class="focus">${esc(d.focus)}</p>`:""}`;
+    d.tasks.forEach(t=>{ if(/\|(diag|mock2)\|/.test(t.id)&&!st.done[t.id]){ const h=mockHist(); if(h.some(x=>dstr(new Date(x.when))===k&&x.n>=(t.id.includes("diag")?50:90))) st.done[t.id]=true; }
+      const r=document.createElement("label"); r.className="task"+(st.done[t.id]?" done":"");
+      r.innerHTML=`<input type="checkbox" ${st.done[t.id]?"checked":""}><span class="tx"><b>${esc(t.title)}</b>${t.sub?`<br><span class="muted">${t.sub}</span>`:""}</span>${t.href?`<a class="go" href="${t.href}">Open</a>`:""}`;
+      r.querySelector("input").addEventListener("change",e=>{ st.done[t.id]=e.target.checked||undefined; save(); r.classList.toggle("done",e.target.checked); });
+      const a=r.querySelector("a.go"); if(a&&a.getAttribute("href").startsWith("#")) a.addEventListener("click",ev=>{ ev.preventDefault(); location.hash=a.getAttribute("href"); route(); });
+      c.append(r); });
+    box.append(c); };
+  days.forEach(d=>dayCard(d));
+  if(examDay) dayCard(examDay,"Exam day: "+nice(examDay.date));
+  if(!days.length&&!examDay) box.innerHTML=`<p class="empty">Set your exam date above to build a plan.</p>`;
+  p.insertAdjacentHTML("beforeend",`<div class="tips">
+    <div class="card"><h3 style="font-size:1.1rem">How to study for a multiple-choice final</h3><ul>
+      <li><b>Test yourself, don't reread.</b> Answering questions beats rereading notes, even when you get them wrong.</li>
+      <li><b>Mix modules.</b> The exam jumps between topics, so practise that way once you've done each module.</li>
+      <li><b>Learn from every miss.</b> Read why your answer was wrong, not just what was right. That's where the marks are.</li>
+      <li><b>Know the pairs.</b> Most wrong options are the neighbouring concept. The high-yield sheets list the ones students mix up.</li>
+      <li><b>Sleep.</b> It's when the day's studying gets stored.</li></ul></div>
+    <div class="card"><h3 style="font-size:1.1rem">In the exam room</h3><ul>
+      <li><b>Answer in your head first,</b> then look for your answer among the options.</li>
+      <li><b>Read every option</b> before choosing. "Which is NOT" and "which is correct" questions hinge on one word.</li>
+      <li><b>Cross out what's clearly wrong.</b> Two left is a coin flip you can usually win by recalling one detail.</li>
+      <li><b>Pace:</b> about 1 minute per question. Mark hard ones and come back.</li>
+      <li><b>Change an answer only for a reason,</b> like remembering a fact. Changes made for a reason are more often right than wrong.</li></ul></div></div>`);
+}
+
+/* ---------- mock exam ---------- */
+let MOCK=null;
+function renderMock(n){
+  if(!MOCK) MOCK=EXAM.mount($("#mockhost"),{key:"final",title:"Cumulative mock exam",timer:1,
+    intro:`Drawn from all ${ITEMS.length} practice questions across the 11 modules, spread across chapters like a real final.`,
+    items:ITEMS,sizes:[55,100],modulePicker:true,onSubmit:()=>{ if(!st.order){ st.order=orderByWeakness(); save(); } header(); }});
+  if(n){ MOCK.setTimed(true); MOCK.begin(n); }
+}
+
+/* ---------- weak-spot drill ---------- */
+let D=null;
+function weightOf(q){
+  const it=SRS.get(SRS.id.exam(q.mod,q));
+  if(!it||!it.seen) return 1.3;
+  if(it.g===0) return 4+Math.min(3,it.lapses||0);
+  if(it.g===1) return 2.5;
+  return it.due<=SRS.today()?1:0.35;
+}
+function drawWeighted(pool,n){
+  const out=[], arr=pool.map(q=>({q,w:weightOf(q)}));
+  while(out.length<n&&arr.length){ const tot=arr.reduce((a,x)=>a+x.w,0); let r=Math.random()*tot, i=0; while(i<arr.length-1&&(r-=arr[i].w)>0) i++; out.push(arr.splice(i,1)[0].q); }
+  return out;
+}
+function renderDrill(scope){
+  const p=$("#p-drill"); scope=scope||(D&&D.scope)||"weak";
+  let pool, label;
+  if(scope==="weak"){ const ord=orderByWeakness().slice(0,4); pool=ITEMS.filter(q=>ord.includes(q.mod)); label="your weakest modules"; }
+  else if(scope==="mixed"){ pool=ITEMS; label="every module, mixed"; }
+  else { pool=ITEMS.filter(q=>q.mod===scope); label=`Module ${modBy[scope].n}: ${modBy[scope].title}`; }
+  const n=scope==="mixed"?30:20;
+  D={scope,qs:drawWeighted(pool,n),i:0,res:[]};
+  if(scope==="mixed"){ // interleave modules
+    const g={}; D.qs.forEach(q=>(g[q.mod]=g[q.mod]||[]).push(q)); const out=[]; let ks=Object.keys(g);
+    while(ks.length){ ks.forEach(k=>{ if(g[k].length) out.push(g[k].shift()); }); ks=ks.filter(k=>g[k].length); } D.qs=out; }
+  D.label=label; drillCard();
+}
+function drillHead(){
+  const p=$("#p-drill"); p.innerHTML=`<h2>Weak-spot drill</h2><p class="lead">Instant feedback on every question. It picks questions you've missed or guessed most often, plus ones you haven't seen, from ${esc(D.label)}. Everything you answer feeds your daily review.</p>`;
+  const sc=document.createElement("div"); sc.className="scope noprint";
+  const mk=(id,txt,c)=>{ const b=document.createElement("button"); b.className="chip"; if(c) b.style.setProperty("--c",c); b.setAttribute("aria-pressed",String(D.scope===id)); b.innerHTML=(c?"<i></i>":"")+txt; b.onclick=()=>{ location.hash="#drill="+id; renderDrill(id); }; sc.append(b); };
+  mk("weak","Weakest first"); mk("mixed","Mixed: all modules");
+  MODS.forEach(m=>mk(m.id,`${m.n}`,`var(--${m.id})`));
+  p.append(sc); return p;
+}
+function drillCard(){
+  const p=drillHead();
+  if(D.i>=D.qs.length){ const r=D.res.filter(x=>x.ok).length;
+    const by={}; D.res.forEach(x=>{ const o=by[x.q.mod]||(by[x.q.mod]={r:0,t:0}); o.t++; if(x.ok) o.r++; });
+    const miss=D.res.filter(x=>!x.ok);
+    p.insertAdjacentHTML("beforeend",`<div class="qc"><span class="pill">Round done</span><h2 style="margin:10px 0 4px;font-size:2rem">${r}/${D.res.length}</h2>
+      <p class="muted">${Object.entries(by).map(([m,o])=>`M${modBy[m].n}: ${o.r}/${o.t}`).join(" · ")}</p>
+      ${miss.length?`<h3 style="font-size:1.05rem;margin-top:12px">Missed</h3><ul style="padding-left:18px">${miss.map(x=>`<li>${esc(x.q.q)} <a href="${chapLink(x.q.mod,x.q.ch)}">M${modBy[x.q.mod].n} notes p. ${esc(x.q.p||"")}</a></li>`).join("")}</ul>`:"<p>No misses this round.</p>"}
+      <div class="nrow"><button class="btn" id="again">Another round</button></div></div>`);
+    $("#again").onclick=()=>renderDrill(D.scope); return; }
+  const q=D.qs[D.i], m=modBy[q.mod];
+  const c=document.createElement("div"); c.className="qc"; c.style.setProperty("--c",`var(--${q.mod})`);
+  c.innerHTML=`<div class="prog"><i style="width:${D.i/D.qs.length*100}%"></i></div><div class="qtop"><span class="pill" style="--c:var(--${q.mod})">M${m.n} · ${esc((m.chapters[q.ch]||{}).title||"")}</span><span class="count">${D.i+1} / ${D.qs.length}</span></div><div class="qtext">${esc(q.q)}</div><label style="display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--ink2);margin-bottom:10px"><input type="checkbox" id="gs"> I'm guessing</label><div id="opts"></div>`;
+  p.append(c);
+  const os=c.querySelector("#opts");
+  shuffle(q.opts.map((o,i)=>i)).forEach(i=>{ const b=document.createElement("button"); b.className="opt"; b.textContent=q.opts[i][0]; b.dataset.i=i;
+    b.onclick=()=>{ const ok=!!q.opts[i][1], gs=c.querySelector("#gs").checked; os.querySelectorAll(".opt").forEach(x=>{ x.disabled=true; if(q.opts[+x.dataset.i][1]) x.classList.add("right"); else if(x===b) x.classList.add("wrong"); });
+      SRS.grade(SRS.id.exam(q.mod,q),{mod:q.mod,kind:"x",ch:q.ch},ok?(gs?1:2):0); D.res.push({q,ok});
+      const right=q.opts.find(o=>o[1]);
+      c.insertAdjacentHTML("beforeend",`<div class="fb"><b>${ok?(gs?"Right, but you guessed, so it'll come back soon.":"Right."):"Not quite."}</b> ${esc(ok?q.opts[i][2]:"The answer is: "+right[0]+". "+(q.opts[i][2]||"")+" "+(right[2]||""))} <span class="muted small">Notes p. ${esc(q.p||"")}.</span> ${ok?"":`<a href="${chapLink(q.mod,q.ch)}">Open the chapter</a>`}</div><div class="nrow"><button class="btn" id="nx">${D.i+1<D.qs.length?"Next":"Finish round"}</button></div>`);
+      const nx=c.querySelector("#nx"); nx.onclick=()=>{ D.i++; drillCard(); const t=$("#p-drill").getBoundingClientRect().top; if(t<0) window.scrollTo(0,window.scrollY+t-110); }; nx.focus(); };
+    os.append(b); });
+}
+
+/* ---------- high-yield sheets ---------- */
+let HYsel="all";
+function renderHY(sel){
+  HYsel=sel||HYsel; const p=$("#p-hy"); p.innerHTML="";
+  p.insertAdjacentHTML("beforeend",`<h2>High-yield sheets</h2><p class="lead">The facts most likely to be tested, the lists to know in order, and the pairs of ideas multiple-choice questions like to swap. Read a sheet, then quiz its pairs. Print them if you like paper.</p>`);
+  const sc=document.createElement("div"); sc.className="scope noprint";
+  const mk=(id,txt,c)=>{ const b=document.createElement("button"); b.className="chip"; if(c) b.style.setProperty("--c",c); b.setAttribute("aria-pressed",String(HYsel===id)); b.innerHTML=(c?"<i></i>":"")+txt; b.onclick=()=>{ location.hash="#hy="+id; renderHY(id); }; sc.append(b); };
+  mk("all","All modules"); MODS.forEach(m=>mk(m.id,`${m.n} · ${m.short}`,`var(--${m.id})`));
+  const pr=document.createElement("button"); pr.className="btn ghost"; pr.style.marginLeft="auto"; pr.textContent="Print"; pr.onclick=()=>window.print(); sc.append(pr);
+  p.append(sc);
+  const list=HYsel==="all"?MODS:MODS.filter(m=>m.id===HYsel);
+  let any=false;
+  list.forEach(m=>{ const hy=F.hy&&F.hy[m.id]; if(!hy) return; any=true;
+    const sec=document.createElement("section"); sec.className="hy-mod"; sec.id="hy-"+m.id; sec.style.setProperty("--c",`var(--${m.id})`);
+    const ps=st.pairs[m.id];
+    sec.innerHTML=`<h2><span class="mono">Module ${m.n}</span>${esc(m.title)}</h2>
+      <div class="hy-grid"><div><h3 style="font-size:1.05rem;margin-bottom:6px">Key facts</h3><ul class="hy-facts">${(hy.facts||[]).map(f=>`<li>${esc(f.t)} <a class="pg" href="${chapLink(m.id,f.ch)}">p. ${esc(f.p)}</a></li>`).join("")}</ul></div>
+      <div><h3 style="font-size:1.05rem;margin-bottom:6px">Know these in order</h3>${(hy.lists||[]).map(l=>`<div class="hy-list"><b>${esc(l.title)}</b> <span class="pg">p. ${esc(l.p)}</span><ol>${l.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ol></div>`).join("")}</div></div>
+      <h3 style="font-size:1.05rem;margin:16px 0 0">Don't mix these up</h3>
+      <table class="pairs"><thead><tr><th>Pair</th><th>How to tell them apart</th></tr></thead><tbody>${(hy.pairs||[]).map(x=>`<tr><td class="ab">${esc(x.a)}<br><span class="muted" style="font-weight:400">vs</span> ${esc(x.b)}</td><td>${esc(x.diff)} <span class="pg">p. ${esc(x.p)}</span></td></tr>`).join("")}</tbody></table>
+      <div class="nrow noprint"><button class="btn" data-q="${m.id}">Quiz these pairs</button>${ps?`<span class="muted small">Last time: ${ps.r}/${ps.t}</span>`:""}</div><div class="pqhost"></div>`;
+    p.append(sec);
+    sec.querySelector("[data-q]").onclick=()=>pairQuiz(m.id,sec.querySelector(".pqhost"));
+  });
+  if(!any) p.insertAdjacentHTML("beforeend",`<p class="empty">The high-yield sheets are on their way.</p>`);
+}
+function pairQuiz(mod,host){
+  const hy=F.hy[mod]; const qs=shuffle((hy.pairs||[]).flatMap(x=>x.qs.map(q=>({...q,a:x.a,b:x.b,diff:x.diff})))); let i=0, r=0;
+  const step=()=>{ host.innerHTML="";
+    if(i>=qs.length){ st.pairs[mod]={r,t:qs.length}; save(); host.innerHTML=`<div class="qc" style="margin-top:12px"><b>${r}/${qs.length}</b> right. ${r===qs.length?"Clean sweep.":"Reread the rows for the ones you missed."}</div>`; return; }
+    const q=qs[i]; const c=document.createElement("div"); c.className="qc"; c.style.marginTop="12px"; c.style.setProperty("--c",`var(--${mod})`);
+    c.innerHTML=`<div class="qtop"><span class="q-kind mono">Which one?</span><span class="count">${i+1} / ${qs.length}</span></div><div class="qtext">${esc(q.q)}</div><div class="pq"><button data-v="a">${esc(q.a)}</button><button data-v="b">${esc(q.b)}</button></div>`;
+    c.querySelectorAll(".pq button").forEach(b=>b.onclick=()=>{ const ok=b.dataset.v===q.ans; if(ok) r++;
+      c.querySelectorAll(".pq button").forEach(x=>{ x.disabled=true; if(x.dataset.v===q.ans) x.classList.add("right"); else if(x===b) x.classList.add("wrong"); });
+      c.insertAdjacentHTML("beforeend",`<div class="fb"><b>${ok?"Right.":"Not quite."}</b> ${esc(q.diff)}</div><div class="nrow"><button class="btn">${i+1<qs.length?"Next":"Done"}</button></div>`);
+      const n=c.querySelector(".nrow .btn"); n.onclick=()=>{ i++; step(); }; n.focus(); });
+    host.append(c); };
+  step();
+}
+
+/* ---------- tabs and deep links: #plan  #mock  #mock=55  #drill  #drill=m7  #drill=mixed  #hy  #hy=m7 ---------- */
+function show(t){ $$(".tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.t===t))); ["plan","mock","drill","hy"].forEach(x=>$("#p-"+x).hidden=x!==t); }
+function route(){
+  const m=location.hash.match(/^#(plan|mock|drill|hy)(?:=([\w]+))?$/); const t=m?m[1]:"plan", arg=m&&m[2];
+  show(t);
+  if(t==="plan") renderPlan();
+  else if(t==="mock") renderMock(arg?+arg:0);
+  else if(t==="drill") renderDrill(arg||null);
+  else if(t==="hy"){ renderHY(arg||"all"); if(arg&&arg!=="all"){ const el=document.getElementById("hy-"+arg); if(el) setTimeout(()=>el.scrollIntoView(),30); } }
+  const top=$(".tabs").getBoundingClientRect().top+window.scrollY; if(window.scrollY>top) window.scrollTo(0,top);
+}
+$$(".tabs button").forEach(b=>b.onclick=()=>{ location.hash="#"+b.dataset.t; });
+window.addEventListener("hashchange",route);
+header(); route();
+})();
+</script>
+</body>
+</html>

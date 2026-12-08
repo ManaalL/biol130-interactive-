@@ -1,0 +1,898 @@
+[
+ {
+  "ch": 0,
+  "p": "4",
+  "src": "review",
+  "q": "Which statement correctly contrasts what Hooke and Leeuwenhoek observed?",
+  "opts": [
+   [
+    "Hooke described the chambers of cork as \"cells\"; Leeuwenhoek saw living \"animalcules\" in pond water.",
+    1,
+    "Hooke (1665) saw the empty walls of dead cork cells; Leeuwenhoek (1673–1700) saw living organisms in pond water."
+   ],
+   [
+    "Hooke saw living animalcules in pond water; Leeuwenhoek named the chambers of cork \"cells\".",
+    0,
+    "This swaps the two scientists."
+   ],
+   [
+    "Both saw living, moving cells, but Leeuwenhoek used an electron microscope to do it.",
+    0,
+    "Leeuwenhoek was an early light microscopist, and Hooke's cork cells were dead."
+   ],
+   [
+    "Hooke watched cork cells divide, which led him to propose that cells come from cells.",
+    0,
+    "Hooke saw only empty walls of dead cells; the third tenet came from Virchow."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "5",
+  "src": "review",
+  "q": "A student lists the tenets of the cell theory. Which statement is NOT one of them?",
+  "opts": [
+   [
+    "All living organisms are composed of one or more cells.",
+    0,
+    "This is the first tenet."
+   ],
+   [
+    "Each cell is the structural and functional unit of life.",
+    0,
+    "This is the second tenet."
+   ],
+   [
+    "All cells store their DNA in a membrane-bound nucleus.",
+    1,
+    "Not a tenet: prokaryotes are cells and have no nucleus."
+   ],
+   [
+    "Cells can arise only from pre-existing cells.",
+    0,
+    "This is the third tenet, added by Virchow."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "5",
+  "src": "review",
+  "q": "Schleiden, Schwann and Virchow were, in that order:",
+  "opts": [
+   [
+    "A zoologist, a botanist and a physician",
+    0,
+    "Schleiden studied plants and Schwann studied animals, not the other way round."
+   ],
+   [
+    "A botanist, a zoologist and a physician",
+    1,
+    "Schleiden (plants), Schwann (animals) and Virchow (physician, third tenet)."
+   ],
+   [
+    "A physician, a botanist and a zoologist",
+    0,
+    "Virchow, the last in the list, was the physician."
+   ],
+   [
+    "A botanist, a physician and a zoologist",
+    0,
+    "Schwann was the zoologist and Virchow the physician."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "5",
+  "src": "review",
+  "q": "Which structure does a living cell have that a virus lacks?",
+  "opts": [
+   [
+    "A nucleic acid genome",
+    0,
+    "Viruses have nucleic acid inside their protein coat."
+   ],
+   [
+    "A protein capsid around its genome",
+    0,
+    "The capsid is a viral structure; cells do not have one."
+   ],
+   [
+    "Ribosomes to make its own proteins",
+    1,
+    "A virus has no ribosomes or metabolism, so it needs a host cell's machinery."
+   ],
+   [
+    "An outer envelope",
+    0,
+    "Many viruses have an envelope; this is not what separates them from cells."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "5",
+  "src": "review",
+  "q": "Which pairing correctly describes viroids and prions?",
+  "opts": [
+   [
+    "Viroid: an infectious protein with no nucleic acid. Prion: a small circular RNA with no protein coat.",
+    0,
+    "This swaps the two."
+   ],
+   [
+    "Viroid: DNA in a protein coat. Prion: a misfolded RNA molecule.",
+    0,
+    "DNA in a protein coat describes a virus, and prions are proteins, not RNA."
+   ],
+   [
+    "Viroid: a small circular RNA with no protein coat. Prion: an infectious protein with no nucleic acid.",
+    1,
+    "Matches the notes: viroids are naked circular RNA; prions have NO nucleic acids."
+   ],
+   [
+    "Viroid: a circular RNA inside a capsid. Prion: a protein carrying a small RNA genome.",
+    0,
+    "Viroids lack a protein coat, and prions have no nucleic acid at all."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "6",
+  "src": "review",
+  "q": "Which is NOT one of the basic properties shared by all cells?",
+  "opts": [
+   [
+    "Converting light energy into chemical energy",
+    1,
+    "Only photosynthetic cells do this; the shared property is acquiring and using energy in some form."
+   ],
+   [
+    "Responding to stimuli through receptors",
+    0,
+    "All cells respond to stimuli."
+   ],
+   [
+    "Duplicating their genetic material before dividing",
+    0,
+    "All cells can produce more of themselves this way."
+   ],
+   [
+    "Regulating their own activities",
+    0,
+    "Self-regulation is a basic property; losing it leads to uncontrolled growth."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "7",
+  "src": "review",
+  "q": "Which statement correctly compares prokaryotic and eukaryotic cells?",
+  "opts": [
+   [
+    "Prokaryotes have a nucleus but lack a plasma membrane.",
+    0,
+    "Prokaryotes have a plasma membrane but no nucleus."
+   ],
+   [
+    "Both have ribosomes and a plasma membrane, but only eukaryotes have membrane-bound organelles.",
+    1,
+    "Ribosomes and a membrane are shared; the nucleus and membrane-bound organelles are eukaryotic."
+   ],
+   [
+    "Eukaryotes keep a single circular chromosome in a nucleoid region.",
+    0,
+    "The circular chromosome in a nucleoid is the prokaryotic arrangement."
+   ],
+   [
+    "Only prokaryotes have ribosomes; eukaryotes use the rough ER to make protein instead.",
+    0,
+    "Eukaryotes have ribosomes too, including those on the rough ER."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "9",
+  "src": "review",
+  "q": "Which pairing of plant cell structure and function is correct?",
+  "opts": [
+   [
+    "Vacuole: harnesses sunlight to synthesize sugars",
+    0,
+    "That is the chloroplast; the vacuole absorbs water to build turgor pressure."
+   ],
+   [
+    "Chloroplast: a rigid polysaccharide barrier around the cell",
+    0,
+    "That describes the cell wall."
+   ],
+   [
+    "Cell wall: channels that connect neighbouring plant cells",
+    0,
+    "Those connections are plasmodesmata."
+   ],
+   [
+    "Plasmodesmata: connections between neighbouring plant cells",
+    1,
+    "Plasmodesmata are the intercellular connections in plants."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "9",
+  "src": "review",
+  "q": "A protein is made for secretion out of the cell. Which order of locations is correct?",
+  "opts": [
+   [
+    "Ribosome on rough ER → ER → vesicle → Golgi apparatus → vesicle → plasma membrane",
+    1,
+    "Rough ER ribosomes make it, the ER passes it in vesicles to the Golgi, which sorts it out to the membrane."
+   ],
+   [
+    "Golgi apparatus → rough ER → ribosome → vesicle → plasma membrane",
+    0,
+    "Proteins are made on ribosomes first; the Golgi comes after the ER."
+   ],
+   [
+    "Ribosome → Golgi apparatus → ER → lysosome → plasma membrane",
+    0,
+    "The ER comes before the Golgi, and a secreted protein is not routed through a lysosome."
+   ],
+   [
+    "Nucleus → smooth ER → mitochondrion → plasma membrane",
+    0,
+    "Proteins are not made in the nucleus, and mitochondria are not on the secretory route."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "9",
+  "src": "review",
+  "q": "A cell cannot break down the old proteins, nucleic acids, lipids and carbohydrates delivered for digestion. Which organelle is most likely defective?",
+  "opts": [
+   [
+    "Peroxisome",
+    0,
+    "Peroxisomes break down specific molecules such as fatty acids, not all four classes of macromolecule."
+   ],
+   [
+    "Mitochondrion",
+    0,
+    "Mitochondria produce most of the cell's ATP."
+   ],
+   [
+    "Lysosome",
+    1,
+    "Lysosomes contain enzymes that break down proteins, nucleic acids, lipids and carbohydrates."
+   ],
+   [
+    "Golgi apparatus",
+    0,
+    "The Golgi modifies and sorts proteins and lipids; it does not digest them."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "10",
+  "src": "review",
+  "q": "Why can research on a model organism such as yeast tell us about human cells?",
+  "opts": [
+   [
+    "Yeast is a prokaryote, so its cells are simpler versions of human cells.",
+    0,
+    "Yeast is a eukaryote (a fungus)."
+   ],
+   [
+    "All cells share basic properties, so processes studied in a simpler species often work the same way in humans.",
+    1,
+    "Model organisms are non-human species used to understand biology because cells share core features."
+   ],
+   [
+    "Model organisms are human cell lines grown in the lab.",
+    0,
+    "Model organisms are non-human species."
+   ],
+   [
+    "Model organisms are chosen because their cells have no walls, just like human cells.",
+    0,
+    "Yeast, E. coli and Arabidopsis all have cell walls."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "4",
+  "src": "new",
+  "q": "In Fig 1.2, rod-shaped Salmonella bacteria are shown in 3D on the surface of host cells, with a 1 µm scale bar. Which method made this image?",
+  "opts": [
+   [
+    "Light microscopy of stained tissue",
+    0,
+    "The light micrograph in Fig 1.2 shows stained tissue at a 25 µm scale."
+   ],
+   [
+    "Fluorescence microscopy with DAPI and phalloidin",
+    0,
+    "That is the trout gut image, with glowing nuclei and actin."
+   ],
+   [
+    "Scanning electron microscopy",
+    1,
+    "The Salmonella image is a scanning electron micrograph, which shows surfaces at high resolution."
+   ],
+   [
+    "Hooke's compound microscope",
+    0,
+    "Hooke's drawing is of cork in Fig 1.1, not bacteria."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "4",
+  "src": "new",
+  "q": "In the fluorescence image of rainbow trout gut cells, what do the two stains show?",
+  "opts": [
+   [
+    "DAPI marks actin (green) and phalloidin marks the nucleus (blue).",
+    0,
+    "This swaps the stains."
+   ],
+   [
+    "DAPI marks the cell wall and phalloidin marks the plasma membrane.",
+    0,
+    "Animal cells have no cell wall; these stains label the nucleus and actin."
+   ],
+   [
+    "DAPI marks mitochondria and phalloidin marks the ER.",
+    0,
+    "Neither stain is described as labelling these organelles."
+   ],
+   [
+    "DAPI marks the nucleus (blue) and phalloidin marks actin (green).",
+    1,
+    "As described for Fig 1.2."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "5",
+  "src": "new",
+  "q": "Scientists repeatedly observe new cells forming only when an existing cell divides, never from nonliving material. Which tenet does this support, and who proposed it?",
+  "opts": [
+   [
+    "Cells arise only from pre-existing cells; Schwann",
+    0,
+    "Schwann helped with the first two tenets, not the third."
+   ],
+   [
+    "Cells arise only from pre-existing cells; Virchow",
+    1,
+    "Virchow, a physician, added the third tenet."
+   ],
+   [
+    "Each cell is the structural and functional unit of life; Virchow",
+    0,
+    "The observation is about where cells come from, which is the third tenet."
+   ],
+   [
+    "All organisms are made of cells; Schleiden",
+    0,
+    "The observation is about cell origin, not what organisms are made of."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "5",
+  "src": "new",
+  "q": "An infectious agent leaves holes in brain tissue and stays infectious after a treatment that destroys all nucleic acids. It is most likely a:",
+  "opts": [
+   [
+    "Prion",
+    1,
+    "Prions are proteinaceous infectious particles with NO nucleic acids, and they leave holes in brain tissue."
+   ],
+   [
+    "Virus",
+    0,
+    "A virus depends on its nucleic acid genome, so destroying nucleic acids would stop it."
+   ],
+   [
+    "Viroid",
+    0,
+    "A viroid is a circular RNA, so it would be destroyed."
+   ],
+   [
+    "Bacterium",
+    0,
+    "Bacteria rely on DNA and would not survive this treatment as infectious agents."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "5",
+  "src": "new",
+  "q": "In the virus cross-section in Fig 1.3, the capsid is:",
+  "opts": [
+   [
+    "The outer lipid envelope",
+    0,
+    "The envelope is the outermost layer, outside the capsid."
+   ],
+   [
+    "The protein shell around the genome",
+    1,
+    "The capsid is the protein coat that encloses the viral nucleic acid."
+   ],
+   [
+    "The viral nucleic acid",
+    0,
+    "That is the genome, inside the capsid."
+   ],
+   [
+    "A cell wall made of chitin",
+    0,
+    "Viruses have no cell wall; chitin walls belong to fungi."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "5",
+  "src": "new",
+  "q": "Which group contains only agents that carry nucleic acid?",
+  "opts": [
+   [
+    "Viroids and prions",
+    0,
+    "Prions have no nucleic acid."
+   ],
+   [
+    "Viruses and prions",
+    0,
+    "Prions have no nucleic acid."
+   ],
+   [
+    "Viruses and viroids",
+    1,
+    "Viruses carry DNA or RNA in a protein coat; viroids are naked circular RNA."
+   ],
+   [
+    "Viruses, viroids and prions",
+    0,
+    "Prions are made of protein only."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "6",
+  "src": "new",
+  "q": "A mitochondrion inside an animal cell is part of the cell's:",
+  "opts": [
+   [
+    "Cytosol but not its cytoplasm",
+    0,
+    "The cytosol is the cytoplasm minus organelles, so it cannot include an organelle."
+   ],
+   [
+    "Cytoplasm and also its cytosol",
+    0,
+    "Organelles are excluded from the cytosol."
+   ],
+   [
+    "Cytoplasm but not its cytosol",
+    1,
+    "Cytoplasm is everything inside the membrane; cytosol is the fluid with organelles excluded."
+   ],
+   [
+    "Neither cytoplasm nor cytosol",
+    0,
+    "Everything inside the plasma membrane is cytoplasm, including organelles."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "6",
+  "src": "new",
+  "q": "Adenosine monophosphate (AMP) is made of:",
+  "opts": [
+   [
+    "Adenine and ribose only",
+    0,
+    "That is adenosine, with no phosphate."
+   ],
+   [
+    "Adenine, ribose and one phosphate group",
+    1,
+    "AMP = adenosine + one phosphate."
+   ],
+   [
+    "Adenine, ribose and two phosphate groups",
+    0,
+    "That is ADP."
+   ],
+   [
+    "Adenine, deoxyribose and one phosphate group",
+    0,
+    "The sugar in adenosine is ribose."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "6",
+  "src": "new",
+  "q": "Where is the high potential energy of ATP found?",
+  "opts": [
+   [
+    "In the bond joining adenine to ribose",
+    0,
+    "The notes place the high potential energy in the bonds between phosphates."
+   ],
+   [
+    "In the double ring of adenine",
+    0,
+    "The base is not where ATP's usable energy sits."
+   ],
+   [
+    "In the carbon atoms of ribose",
+    0,
+    "Ribose is the sugar backbone, not the high-energy part."
+   ],
+   [
+    "In the bonds linking the phosphate groups",
+    1,
+    "The bonds linking the phosphate groups have high potential energy."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "6",
+  "src": "new",
+  "q": "Glycolysis and the citric acid cycle are given in the notes as examples of which basic property of cells?",
+  "opts": [
+   [
+    "Engaging in mechanical activities",
+    0,
+    "The example for this is transporting materials into, out of and through the cell."
+   ],
+   [
+    "Carrying out a variety of chemical reactions",
+    1,
+    "Metabolic pathways such as glycolysis and the citric acid cycle are the notes' example."
+   ],
+   [
+    "Responding to stimuli",
+    0,
+    "The example for this is receptors."
+   ],
+   [
+    "Producing more of themselves",
+    0,
+    "This is about duplicating genetic material before division."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "7",
+  "src": "new",
+  "q": "According to the tree of life in Fig 1.7, eukaryotes are hypothesized to have descended from within:",
+  "opts": [
+   [
+    "The Bacteria",
+    0,
+    "The figure places the eukaryotic branch within the Archaea."
+   ],
+   [
+    "The plants",
+    0,
+    "Plants are one branch within the Eukarya, not their ancestor."
+   ],
+   [
+    "The Archaea",
+    1,
+    "Eukaryotes are hypothesized to have descended from within the Archaea."
+   ],
+   [
+    "The viruses",
+    0,
+    "Viruses are not on the tree of life as cells."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "7",
+  "src": "new",
+  "q": "Which statement about Bacteria and Archaea is correct?",
+  "opts": [
+   [
+    "Both are prokaryotes with a single circular chromosome.",
+    1,
+    "Both prokaryotic domains have a single circular chromosome and no nucleus."
+   ],
+   [
+    "Archaea have a membrane-bound nucleus; Bacteria do not.",
+    0,
+    "Neither has a nucleus; both are prokaryotes."
+   ],
+   [
+    "Bacteria have isoprenoid membranes and mostly live in extreme environments.",
+    0,
+    "These features are given for Archaea."
+   ],
+   [
+    "Archaea are eukaryotes because eukaryotes descended from them.",
+    0,
+    "Archaea are prokaryotes; ancestry does not make them eukaryotes."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "7",
+  "src": "new",
+  "q": "In the bacterial cell in Fig 1.8, where is the main chromosome found?",
+  "opts": [
+   [
+    "Inside a membrane-bound nucleus",
+    0,
+    "Bacteria have no nucleus."
+   ],
+   [
+    "Only in plasmids",
+    0,
+    "Plasmids are small extra circles of DNA, not the main chromosome."
+   ],
+   [
+    "Attached to the inner face of the cell wall",
+    0,
+    "The wall is outside the membrane; DNA is in the cytoplasm."
+   ],
+   [
+    "In the nucleoid region, folded into many loops",
+    1,
+    "The circular chromosome is folded into loops in the nucleoid."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "8",
+  "src": "new",
+  "q": "Which statement about fungi and plants is correct?",
+  "opts": [
+   [
+    "Both are autotrophs that use chloroplasts.",
+    0,
+    "Fungi are heterotrophs and have no chloroplasts."
+   ],
+   [
+    "Fungi lack cell walls, like animal cells.",
+    0,
+    "Fungi have cell walls containing chitin."
+   ],
+   [
+    "Both have cell walls, but fungal walls contain chitin and fungi are heterotrophs.",
+    1,
+    "Plant walls are polysaccharide; fungal walls contain chitin, and fungi absorb preformed organic molecules."
+   ],
+   [
+    "Plants are heterotrophs that absorb organic molecules from the soil.",
+    0,
+    "Plants are autotrophs; they make their own food."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "8",
+  "src": "new",
+  "q": "Potato blight and potato spindle tuber disease both damage potatoes. Which pairing of disease and cause is correct?",
+  "opts": [
+   [
+    "Blight: a viroid. Spindle tuber: a water mold (protist).",
+    0,
+    "This swaps the two causes."
+   ],
+   [
+    "Blight: a water mold (protist). Spindle tuber: a viroid.",
+    1,
+    "Potato blight is a water mold, a protist; spindle tuber is caused by a viroid (PSTV)."
+   ],
+   [
+    "Blight: a fungus with chitin walls. Spindle tuber: a virus.",
+    0,
+    "The notes list potato blight as a water mold and PSTV as a viroid."
+   ],
+   [
+    "Blight: a bacterium. Spindle tuber: a prion.",
+    0,
+    "Neither matches the notes; prions are proteins that affect brain tissue."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "9",
+  "src": "new",
+  "q": "Which list contains only parts of the endomembrane system?",
+  "opts": [
+   [
+    "Nuclear envelope, rough ER, Golgi apparatus, lysosomes",
+    1,
+    "All four are listed in the endomembrane system."
+   ],
+   [
+    "ER, Golgi apparatus, mitochondria, vesicles",
+    0,
+    "Mitochondria are non-endomembrane organelles."
+   ],
+   [
+    "Golgi apparatus, ribosomes, plasma membrane, vesicles",
+    0,
+    "Ribosomes are non-endomembrane structures."
+   ],
+   [
+    "Lysosomes, chloroplasts, ER, plasma membrane",
+    0,
+    "Chloroplasts are non-endomembrane organelles."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "9",
+  "src": "new",
+  "q": "Which organelle breaks down fatty acids and synthesizes cholesterol and some phospholipids?",
+  "opts": [
+   [
+    "Lysosome",
+    0,
+    "Lysosomes break down macromolecules in general; they do not synthesize cholesterol."
+   ],
+   [
+    "Peroxisome",
+    1,
+    "Peroxisomes break down specific molecules such as fatty acids and make cholesterol and some phospholipids."
+   ],
+   [
+    "Mitochondrion",
+    0,
+    "Mitochondria produce most of the cell's ATP."
+   ],
+   [
+    "Golgi apparatus",
+    0,
+    "The Golgi modifies and sorts proteins and lipids; it is not described as making cholesterol."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "9",
+  "src": "new",
+  "q": "In a eukaryotic cell, where is RNA synthesized?",
+  "opts": [
+   [
+    "On ribosomes",
+    0,
+    "Ribosomes use RNA to make protein; they do not make RNA."
+   ],
+   [
+    "In the rough ER",
+    0,
+    "The ER is involved in protein and lipid synthesis."
+   ],
+   [
+    "In the Golgi apparatus",
+    0,
+    "The Golgi modifies and sorts proteins and lipids."
+   ],
+   [
+    "In the nucleus",
+    1,
+    "The nucleus stores the genetic information and is the site of RNA synthesis."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "10",
+  "src": "new",
+  "q": "A researcher wants to follow the lineage and fate of every cell from embryo to adult. Which model organism fits best?",
+  "opts": [
+   [
+    "Drosophila melanogaster",
+    0,
+    "The fly is used for genetics and development, but the notes do not say every cell's fate is mapped."
+   ],
+   [
+    "Caenorhabditis elegans",
+    1,
+    "In C. elegans the location, lineage and fate of every cell in the embryo, larva and adult is known."
+   ],
+   [
+    "Arabidopsis thaliana",
+    0,
+    "Arabidopsis is the plant model, used because flowering plants are closely related."
+   ],
+   [
+    "Mus musculus",
+    0,
+    "The mouse is the model mammal, valued for its well understood genetics."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "10",
+  "src": "new",
+  "q": "Which pairing of model organism and its use is correct?",
+  "opts": [
+   [
+    "Arabidopsis thaliana: the first animal genome to be sequenced",
+    0,
+    "That is C. elegans; Arabidopsis is a plant."
+   ],
+   [
+    "Drosophila melanogaster: the minimal model eukaryote for the cell cycle",
+    0,
+    "That describes yeast, Saccharomyces cerevisiae."
+   ],
+   [
+    "Mus musculus: the model mammal, with well understood genetics",
+    1,
+    "As the notes describe the mouse."
+   ],
+   [
+    "Escherichia coli: genetics and development of flowering plants",
+    0,
+    "E. coli is used for DNA replication, transcription and translation."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "7",
+  "src": "new",
+  "q": "A single cell has ribosomes, a plasma membrane, a cell wall and plasmids, but no nucleus. It is most likely a:",
+  "opts": [
+   [
+    "Yeast cell",
+    0,
+    "Yeast is a eukaryote and has a nucleus."
+   ],
+   [
+    "Plant cell",
+    0,
+    "Plant cells have a nucleus."
+   ],
+   [
+    "Virus",
+    0,
+    "A virus is not a cell and has no ribosomes or membrane."
+   ],
+   [
+    "Bacterium",
+    1,
+    "No nucleus plus a cell wall and plasmids points to a bacterium."
+   ]
+  ]
+ }
+]

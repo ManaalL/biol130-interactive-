@@ -1,0 +1,199 @@
+[
+{"ch":1,"p":"129","src":"review","q":"Which statement correctly distinguishes a signalling molecule from a receptor?","opts":[
+ ["The receptor is released by the signalling cell and travels to find the signalling molecule on the target cell.",0,"Backwards: the signalling molecule is released and travels; the receptor belongs to the responding cell."],
+ ["The signalling molecule is the message released by the signalling cell; the receptor is the responding cell's protein that binds it.",1,"The ligand carries the information, and only a cell expressing the matching receptor can detect it."],
+ ["Any cell can detect a signalling molecule; the receptor only sets how strong the response will be.",0,"Receptors are specific, so a cell without the matching receptor does not detect the signal at all."],
+ ["Both are always proteins embedded in the plasma membrane of the responding cell.",0,"Signalling molecules include peptides, steroids and other small molecules, and some receptors are inside the cell."]]},
+
+{"ch":0,"p":"127","src":"review","q":"In pneumococcal bacteria, what changes as the population becomes dense enough to take up DNA?","opts":[
+ ["Cells start making the signalling peptide only once enough neighbours are present.",0,"The notes say the peptide is synthesized continuously, at low and high density."],
+ ["Cells start expressing the peptide receptor on their surface only when density is high.",0,"The cells already express the receptor on their surface; what changes is the peptide concentration."],
+ ["Peptide concentration passes its critical threshold, so it binds receptors and DNA-uptake genes turn on.",1,"At high density the peptide is high enough to bind receptors, and the signal is relayed to the nucleoid to turn on DNA-uptake genes."],
+ ["The peptide enters the nucleus and binds the DNA-uptake genes directly to switch them on.",0,"Bacteria have no nucleus; the signal is relayed by signal transduction to the nucleoid region."]]},
+
+{"ch":1,"p":"129","src":"review","q":"Which best describes signal transduction?","opts":[
+ ["Binding of the signalling molecule to the ligand-binding site, which turns the receptor on.",0,"That is receptor activation, the step before transduction."],
+ ["Removing phosphate groups from activated proteins so the cell can respond to new signals.",0,"That is part of signal termination."],
+ ["Release of the signalling molecule from the signalling cell into the extracellular space.",0,"Release happens before any of the four steps in the responding cell."],
+ ["Relay of the message through a series of proteins activated or inactivated in sequence, often by phosphorylation.",1,"The activated receptor passes the signal through a pathway of distinct proteins, and the signal is amplified along the way."]]},
+
+{"ch":2,"p":"130","src":"review","q":"Which statement about signalling distances is correct?","opts":[
+ ["Paracrine signals travel through the bloodstream to reach nearby organs.",0,"Paracrine signals move by diffusion to neighbouring cells, not through the blood."],
+ ["Endocrine hormones can reach cells anywhere in the body, but only cells with the matching receptor respond.",1,"Hormones travel in the bloodstream, and the target cell must express the appropriate receptor."],
+ ["In autocrine signalling the signal must travel to a neighbouring cell within about 20 cells.",0,"Autocrine signalling targets the same cell that secreted the signal; about 20 cells describes paracrine range."],
+ ["Contact-dependent signalling uses a small water-soluble molecule that diffuses between touching cells.",0,"In contact-dependent signalling the signal is not released; it is a transmembrane protein on the signalling cell."]]},
+
+{"ch":7,"p":"133","src":"review","q":"Why must the epinephrine signal in heart muscle be terminated once the job is done?","opts":[
+ ["As long as epinephrine stays bound, the pathway keeps running and the heart rate stays high.",1,"Termination lets the heart return to resting rate and lets the cell respond to new signals."],
+ ["Termination is what produces cAMP, so without it PKA could never be activated.",0,"Adenylyl cyclase makes cAMP during the response; termination degrades cAMP."],
+ ["Epinephrine is converted to GTP during termination, which re-arms the G protein.",0,"Epinephrine is not converted to GTP; the G protein hydrolyzes its own GTP to GDP."],
+ ["Termination increases the receptor's binding affinity so the next signal binds better.",0,"Termination does not change affinity; the ligand simply leaves and the receptor reverts to its inactive shape."]]},
+
+{"ch":5,"p":"133","src":"review","q":"In epinephrine signalling in heart muscle, which molecules are the first and second messengers?","opts":[
+ ["First messenger: the G protein. Second messenger: cAMP.",0,"The G protein is a relay protein at the membrane, not the first messenger, which is the ligand outside the cell."],
+ ["First messenger: epinephrine. Second messenger: adenylyl cyclase.",0,"Adenylyl cyclase is the enzyme that makes the second messenger, not the messenger itself."],
+ ["First messenger: cAMP. Second messenger: protein kinase A.",0,"cAMP is made inside the cell after the ligand binds, and PKA is an enzyme it activates."],
+ ["First messenger: epinephrine. Second messenger: cAMP.",1,"Epinephrine binds the receptor outside; cAMP is the small molecule made inside that carries the signal on."]]},
+
+{"ch":3,"p":"131","src":"review","q":"Cortisol is a steroid hormone. Where is its receptor, and why?","opts":[
+ ["On the cell surface, because steroid hormones are polar and cannot cross the membrane.",0,"Steroids are nonpolar, which is why they cross the membrane."],
+ ["Inside the cell (cytosol or nucleus), because the nonpolar hormone crosses the membrane's hydrophobic core.",1,"Nonpolar signals do not need a surface receptor; they bind receptors in the cytosol or nucleus."],
+ ["On the cell surface, because every hormone carried in the blood needs a surface receptor.",0,"Being carried in the blood does not decide receptor location; chemical nature does."],
+ ["Inside the cell, because cortisol enters through a ligand-gated ion channel in the membrane.",0,"Ligand-gated channels let ions through, not steroids; cortisol diffuses across the lipid bilayer."]]},
+
+{"ch":4,"p":"132","src":"review","q":"Which order of events is correct when epinephrine activates a GPCR in heart muscle?","opts":[
+ ["Epinephrine binds GPCR → GTP replaces GDP on α → α separates from β and γ → α activates adenylyl cyclase",1,"GTP binding switches the G protein on, which frees α to bind and activate its target."],
+ ["Epinephrine binds GPCR → α separates from β and γ → GTP replaces GDP on α → α activates adenylyl cyclase",0,"α separates because GTP has replaced GDP, so the exchange comes first."],
+ ["GTP replaces GDP on α → epinephrine binds GPCR → α activates adenylyl cyclase → α separates from β and γ",0,"The GPCR is inactive until a ligand binds, so binding must come first."],
+ ["Epinephrine binds GPCR → GTP replaces GDP on α → α activates adenylyl cyclase → α separates from β and γ",0,"α must separate from β and γ before it can bind its target protein."]]},
+
+{"ch":8,"p":"137","src":"review","q":"A drug prevents PDGF receptor kinases from forming dimers. PDGF is released at a paper cut. What happens in nearby skin cells?","opts":[
+ ["The receptors stay unphosphorylated, so Ras is not activated and cell-division genes are not turned on.",1,"Dimerization is needed for the receptors to phosphorylate each other, which starts the Ras and MAP kinase signal."],
+ ["The receptors phosphorylate themselves individually, so the pathway runs normally.",0,"Each member of the pair phosphorylates the other, so without a partner there is no phosphorylation."],
+ ["Ras is activated directly by PDGF instead, so cell division increases.",0,"Ras is a cytoplasmic protein activated by the phosphorylated receptors, not by PDGF itself."],
+ ["The cells switch to making cAMP, which activates the MAP kinase cascade.",0,"cAMP belongs to the GPCR pathway in the notes; the MAP kinase pathway starts from Ras."]]},
+
+{"ch":8,"p":"138","src":"review","q":"A channel opens when the voltage across the membrane changes, and K⁺ flows out of the cell. Which description fits?","opts":[
+ ["A ligand-gated channel allowing efflux",0,"Ligand-gated channels open when a signalling molecule binds, not when voltage changes."],
+ ["A voltage-gated channel allowing influx",0,"Influx is movement into the cell; here K⁺ leaves."],
+ ["A voltage-gated channel allowing efflux",1,"It responds to voltage, and ions leaving the cell is efflux."],
+ ["A mechanically gated channel allowing efflux",0,"Mechanically gated channels respond to force applied to the cell."]]},
+
+{"ch":9,"p":"129","src":"review","q":"A mutation changes the ligand-binding site of a GPCR so its normal ligand no longer fits. What is the most likely result?","opts":[
+ ["The receptor signals continuously, even without the ligand.",0,"That describes a stuck-on mutation; a receptor that cannot bind its ligand cannot be switched on."],
+ ["The cell does not respond to the signal, even when the ligand is present.",1,"Receptors are specific; without a fitting binding site there is no activation, so nothing downstream happens."],
+ ["cAMP builds up because cytosolic enzymes can no longer degrade it.",0,"The mutation is in the receptor, not in the enzymes that break down cAMP."],
+ ["The ligand enters the cell and binds an intracellular receptor instead.",0,"A polar ligand that uses a GPCR cannot cross the membrane."]]},
+
+{"ch":0,"p":"128","src":"new","q":"In the notes' multicellular example, which element is matched correctly?","opts":[
+ ["Signalling cell: a heart muscle cell that speeds up its contraction",0,"Heart muscle cells respond to epinephrine; they do not release it."],
+ ["Responding cell: the adrenal gland cells that make epinephrine",0,"Adrenal gland cells are the signalling cells that release epinephrine."],
+ ["Signalling molecule: an increased heart rate",0,"Increased heart rate is the response, not the molecule."],
+ ["Receptor protein: on cells of target organs such as the heart",1,"Epinephrine binds receptors on heart, lung, stomach and kidney cells."]]},
+
+{"ch":0,"p":"127","src":"new","q":"Which statement about cell communication is correct?","opts":[
+ ["Prokaryotes and eukaryotes both need a signalling cell, signalling molecule, receptor and responding cell.",1,"The notes say all communication between cells, prokaryotic or eukaryotic, uses these four elements."],
+ ["Bacteria have no receptors, so they detect signals only by taking up DNA directly.",0,"Pneumococcal bacteria express a receptor for the peptide; DNA uptake is the response."],
+ ["Only multicellular organisms relay a signal from the receptor by signal transduction.",0,"In bacteria the signal is relayed by signal transduction to the nucleoid."],
+ ["In a multicellular organism, signalling needs only a signalling molecule and a receptor.",0,"The notes say multicellular organisms need the same four elements."]]},
+
+{"ch":1,"p":"129","src":"new","q":"Which is NOT a cellular response, step 3 of signalling?","opts":[
+ ["Activating an enzyme in the cytosol",0,"Activating enzymes is a listed response."],
+ ["Turning on transcription of a gene",0,"Turning on genes is a listed response."],
+ ["The ligand binding the ligand-binding site",1,"Ligand binding is step 1, receptor activation, not the response."],
+ ["The cell dividing or changing shape",0,"Dividing and changing shape are listed responses."]]},
+
+{"ch":1,"p":"129","src":"new","q":"Which statement about receptors is correct?","opts":[
+ ["A receptor binds any signalling molecule that reaches the cell surface.",0,"Receptors are specific: each binds only its own ligand(s)."],
+ ["All receptors are cell-surface proteins, because signals cannot enter cells.",0,"Some receptors are inside the cell, and their ligands travel into the cell."],
+ ["Some receptors are inside the cell, and their ligand must travel into the cell to bind them.",1,"The notes list intracellular receptors alongside cell-surface receptors."],
+ ["Ligand binding leaves the receptor's shape unchanged; it only brings the ligand near the cytosol.",0,"Binding causes a conformational change that triggers reactions in the cytosol."]]},
+
+{"ch":2,"p":"130","src":"new","q":"A cell secretes a signalling molecule and also has receptors for that same molecule on its own surface. It responds to its own signal. This is:","opts":[
+ ["Paracrine signalling",0,"Paracrine signals act on nearby neighbouring cells."],
+ ["Autocrine signalling",1,"In autocrine signalling the secreting cell is also the target cell."],
+ ["Endocrine signalling",0,"Endocrine signals travel through the bloodstream to distant targets."],
+ ["Contact-dependent signalling",0,"Contact-dependent signalling needs a neighbouring cell to touch; the signal is a membrane protein."]]},
+
+{"ch":2,"p":"130","src":"new","q":"Which ordering runs from the longest to the shortest distance between signalling cell and target cell?","opts":[
+ ["Paracrine, endocrine, autocrine",0,"Endocrine is the long-distance type, so it comes first."],
+ ["Autocrine, paracrine, endocrine",0,"This is shortest to longest."],
+ ["Endocrine, autocrine, paracrine",0,"Autocrine is the cell signalling itself, which is shorter than paracrine."],
+ ["Endocrine, paracrine, autocrine",1,"Bloodstream to anywhere, then about 20 cells by diffusion, then the same cell."]]},
+
+{"ch":2,"p":"130","src":"new","q":"What distinguishes contact-dependent signalling from paracrine signalling?","opts":[
+ ["In contact-dependent signalling the signal stays in the cell membrane and is never released.",1,"A transmembrane protein on one cell is the signal, and it binds a transmembrane receptor on the adjacent cell."],
+ ["Contact-dependent signals diffuse farther than paracrine signals do.",0,"Contact-dependent signals do not diffuse at all; the cells must touch."],
+ ["Paracrine signalling needs the two cells to touch, while contact-dependent does not.",0,"Reversed: paracrine signals diffuse, contact-dependent needs touching."],
+ ["Contact-dependent signalling uses hormones carried to targets in the blood.",0,"That describes endocrine signalling."]]},
+
+{"ch":3,"p":"131","src":"new","q":"A polar signalling molecule binds the extracellular domain of a cell-surface receptor. How does the information reach the inside of the cell?","opts":[
+ ["The ligand diffuses through the hydrophobic core of the membrane after binding.",0,"Polar molecules cannot cross the hydrophobic core."],
+ ["The receptor carries the ligand into the nucleus to turn on genes.",0,"That describes some intracellular receptors, not cell-surface receptors."],
+ ["The receptor's shape change passes through the transmembrane domain to the cytoplasmic domain.",1,"The conformational change crosses the membrane and starts signal transduction inside."],
+ ["The receptor phosphorylates the ligand, which is then released into the cytosol.",0,"The ligand stays outside; it is the receptor that changes and relays the signal."]]},
+
+{"ch":4,"p":"132","src":"new","q":"Which statement about the G protein subunits is correct?","opts":[
+ ["β binds GTP and separates from α and γ when the receptor is activated.",0,"α is the subunit that binds GDP or GTP and separates."],
+ ["α binds GDP or GTP and separates when GTP-bound; β and γ stay together as a complex.",1,"The notes say β and γ stay bound to each other, and GTP-bound α dissociates."],
+ ["All three subunits separate from each other when the G protein is activated.",0,"β and γ remain bound together."],
+ ["α is bound to GDP while the G protein is active and transmitting the signal.",0,"GDP-bound means inactive; GTP-bound means active."]]},
+
+{"ch":4,"p":"132","src":"new","q":"A mutant G protein α subunit cannot release its GDP. Epinephrine binds the GPCR on a heart cell. What happens?","opts":[
+ ["The G protein stays on permanently, so the heart rate stays high.",0,"A stuck-on G protein would result from failing to convert GTP to GDP, not from failing to release GDP."],
+ ["α separates from β and γ, but it cannot bind adenylyl cyclase.",0,"α separates only after GTP replaces GDP, which cannot happen here."],
+ ["The G protein stays off, so α stays bound to β and γ and adenylyl cyclase stays inactive.",1,"Activation requires GDP to be replaced by GTP; without that the G protein remains inactive."],
+ ["cAMP is made normally, but protein kinase A cannot be activated.",0,"cAMP production needs active α to stimulate adenylyl cyclase, which does not happen."]]},
+
+{"ch":5,"p":"133","src":"new","q":"In the epinephrine pathway, which enzyme directly phosphorylates heart muscle proteins to increase the rate of contraction?","opts":[
+ ["Adenylyl cyclase",0,"Adenylyl cyclase makes cAMP from ATP; it does not phosphorylate heart proteins."],
+ ["The G protein α subunit",0,"α activates adenylyl cyclase; it is not a kinase."],
+ ["Phosphatase",0,"Phosphatases remove phosphate groups and switch proteins off."],
+ ["Protein kinase A",1,"cAMP activates PKA, and PKA phosphorylates proteins in the heart."]]},
+
+{"ch":5,"p":"133","src":"new","q":"Figure 9.12 shows an inactive protein phosphorylated by a kinase. What are the products?","opts":[
+ ["ADP and the active protein carrying a phosphate",1,"The kinase moves a phosphate from ATP to the protein, leaving ADP."],
+ ["ATP and the active protein carrying a phosphate",0,"ATP is the phosphate donor, so it is used up, not made."],
+ ["ADP, Pi and the inactive protein",0,"Pi is released in dephosphorylation by a phosphatase, which leaves the protein inactive."],
+ ["AMP and the inactive protein carrying a phosphate",0,"Phosphorylation by the kinase switches the protein on, and the figure shows ADP."]]},
+
+{"ch":5,"p":"133","src":"new","q":"A drug blocks protein kinase A in heart muscle. Epinephrine then binds its receptor. Which outcome is expected?","opts":[
+ ["The G protein is not activated, so no cAMP is made.",0,"The drug acts on PKA, which is downstream; the receptor and G protein still work."],
+ ["cAMP is made, but heart proteins are not phosphorylated, so heart rate does not increase.",1,"Everything up to cAMP works, but the step that phosphorylates heart proteins is blocked."],
+ ["Adenylyl cyclase phosphorylates the heart proteins instead, so heart rate still rises.",0,"Adenylyl cyclase is not a kinase for these proteins; it makes cAMP."],
+ ["cAMP is degraded immediately, so the G protein turns itself off faster.",0,"Blocking PKA does not change cAMP degradation or the G protein's own GTP hydrolysis."]]},
+
+{"ch":6,"p":"134","src":"new","q":"Figure 9.13 shows three amplification steps. Which describes amplification 2?","opts":[
+ ["Each activated receptor activates multiple G proteins.",0,"That is amplification 1."],
+ ["Each protein kinase A phosphorylates multiple protein targets.",0,"That is amplification 3."],
+ ["Each adenylyl cyclase makes large amounts of cAMP.",1,"The figure labels cAMP production by adenylyl cyclase as amplification 2."],
+ ["Each epinephrine molecule binds several receptors at once.",0,"This is not an amplification step; one ligand binds one receptor."]]},
+
+{"ch":7,"p":"135","src":"new","q":"A drug blocks the cytosolic enzymes that degrade cAMP in heart cells. After epinephrine leaves the receptor, what happens?","opts":[
+ ["The G protein cannot hydrolyze its GTP, so it stays on.",0,"The G protein turns itself off independently of cAMP breakdown."],
+ ["Adenylyl cyclase keeps making cAMP because the receptor stays active.",0,"Once epinephrine leaves, the receptor reverts and adenylyl cyclase is inactivated."],
+ ["Phosphatases stop working, so phosphorylated proteins can never be switched off.",0,"The drug acts on cAMP-degrading enzymes, not phosphatases."],
+ ["cAMP stays high and keeps activating PKA, so the response lasts longer.",1,"Degrading cAMP to AMP is what stops new PKA activation; without it the signal persists."]]},
+
+{"ch":7,"p":"135","src":"new","q":"Which statement about binding affinity is correct?","opts":[
+ ["It is the number of receptors a cell expresses on its surface.",0,"Affinity is about how tightly one receptor holds its ligand, not how many receptors there are."],
+ ["A receptor with higher affinity holds its ligand longer, so the ligand stays bound longer.",1,"The notes define binding affinity as how tightly the receptor holds the ligand, which sets how long it stays bound."],
+ ["A receptor with higher affinity releases its ligand faster, ending the signal sooner.",0,"Higher affinity means tighter binding, so the ligand stays longer."],
+ ["It is set by how quickly phosphatases dephosphorylate target proteins.",0,"Phosphatase activity is a separate part of termination, not the receptor's affinity."]]},
+
+{"ch":7,"p":"135","src":"new","q":"Heart cells are treated with a phosphatase inhibitor, then epinephrine is removed. Which part of termination fails?","opts":[
+ ["Proteins phosphorylated by PKA stay phosphorylated and active.",1,"Phosphatases remove phosphate groups to inactivate proteins; blocking them keeps the targets on."],
+ ["Epinephrine cannot leave its receptor on the heart cell.",0,"Leaving the receptor depends on binding affinity, not phosphatases."],
+ ["The G protein α subunit cannot convert its GTP to GDP.",0,"The α subunit hydrolyzes its own GTP; phosphatases are not involved."],
+ ["cAMP in the cytosol cannot be degraded to AMP.",0,"Separate cytosolic enzymes degrade cAMP."]]},
+
+{"ch":8,"p":"137","src":"new","q":"Which statement about Ras is correct?","opts":[
+ ["Ras is a receptor kinase that dimerizes when PDGF binds.",0,"The PDGF receptor kinase dimerizes; Ras is a cytoplasmic protein it activates."],
+ ["Ras is a second messenger made from ATP by adenylyl cyclase.",0,"That describes cAMP."],
+ ["Ras is a small G protein, active when GTP replaces its GDP.",1,"GTP-bound Ras triggers the kinase cascade, and swapping back to GDP ends the signal."],
+ ["Ras enters the nucleus and turns on genes for cell division.",0,"The last kinase of the cascade enters the nucleus, not Ras."]]},
+
+{"ch":8,"p":"137","src":"new","q":"Which order is correct for the PDGF wound-healing pathway?","opts":[
+ ["PDGF binds receptors → Ras gains GTP → receptors dimerize and phosphorylate each other → kinase cascade → kinase enters nucleus",0,"The receptors must dimerize and be phosphorylated before they can activate Ras."],
+ ["PDGF binds receptors → receptors dimerize and phosphorylate each other → Ras gains GTP → kinase cascade → kinase enters nucleus",1,"Ligand binding, dimerization, Ras activation, the MAP kinase cascade, then the last kinase changes gene expression."],
+ ["PDGF binds receptors → receptors dimerize and phosphorylate each other → kinase cascade → Ras gains GTP → kinase enters nucleus",0,"GTP-bound Ras is what triggers the cascade, so it comes before it."],
+ ["Receptors dimerize → PDGF binds receptors → Ras gains GTP → kinase enters nucleus → kinase cascade",0,"Dimerization follows ligand binding, and the cascade happens before the kinase enters the nucleus."]]},
+
+{"ch":8,"p":"136","src":"new","q":"Which is NOT an example of receptor kinase signalling given in the notes?","opts":[
+ ["Formation and elongation of limb buds",0,"Limb buds are a listed receptor kinase example."],
+ ["Insulin signalling that lets glucose move into the cytosol",0,"Insulin signalling is a listed receptor kinase example."],
+ ["Epinephrine increasing heart rate",1,"Epinephrine acts on heart muscle through a GPCR, not a receptor kinase."],
+ ["Wound healing triggered by PDGF",0,"Wound healing is the receptor kinase pathway examined in detail."]]},
+
+{"ch":8,"p":"136","src":"new","q":"In Figure 9.15, what do the phosphate groups attached to the dimerized receptor kinases provide?","opts":[
+ ["Binding sites for intracellular signalling proteins",1,"The phosphorylated receptor recruits cytoplasmic signalling proteins, which pass the signal on."],
+ ["The binding site for the signalling molecule",0,"The ligand binds the extracellular ligand-binding site before phosphorylation."],
+ ["The GTP that is loaded onto Ras",0,"Ras exchanges GDP for GTP; the receptor's phosphates are not GTP."],
+ ["Energy that opens the receptor as an ion channel",0,"Receptor kinases are not ion channels."]]},
+
+{"ch":9,"p":"137","src":"new","q":"Which feature is shared by the epinephrine GPCR pathway and the PDGF MAP kinase pathway?","opts":[
+ ["Both are started by a receptor that dimerizes and phosphorylates its partner.",0,"Only receptor kinases dimerize; a GPCR activates a G protein."],
+ ["Both rely on a protein switched on when GTP replaces GDP.",1,"The G protein α subunit and Ras are both active when GTP-bound."],
+ ["Both make cAMP as the second messenger.",0,"cAMP is in the epinephrine pathway; the MAP kinase pathway relays the signal through kinases."],
+ ["Both end with the last enzyme entering the nucleus to turn on cell-division genes.",0,"Only the MAP kinase pathway ends this way; PKA phosphorylates heart proteins."]]}
+]

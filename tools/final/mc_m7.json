@@ -1,0 +1,167 @@
+[
+{"ch":0,"p":"100","src":"review","q":"Which statement correctly matches a stage of cellular respiration with what happens in it?","opts":[
+ ["Glycolysis converts glucose into acetyl-CoA in the mitochondrial matrix",0,"Glycolysis makes pyruvate, not acetyl-CoA, and it happens in the cytosol."],
+ ["Pyruvate oxidation converts each pyruvate into acetyl-CoA and CO₂, producing NADH",1,"This is stage 2: pyruvate is oxidized to CO₂ and an acetyl group carried by coenzyme A, and NAD⁺ is reduced."],
+ ["The citric acid cycle makes most of the cell's ATP by substrate-level phosphorylation",0,"The citric acid cycle makes only 2 ATP per glucose; most ATP comes from oxidative phosphorylation."],
+ ["Oxidative phosphorylation releases the CO₂ that comes from the carbons of glucose",0,"CO₂ is released in pyruvate oxidation and the citric acid cycle; stage 4 uses electrons, not carbons."]]},
+{"ch":1,"p":"101","src":"review","q":"In a step of the citric acid cycle, NAD⁺ picks up electrons (with H⁺) from malate and becomes NADH. Which statement about this redox reaction is correct?","opts":[
+ ["NAD⁺ is oxidized and malate is reduced",0,"Gaining electrons is reduction, so NAD⁺ is reduced, not oxidized."],
+ ["Both NAD⁺ and malate are reduced",0,"In a redox reaction one molecule loses the electrons the other gains, so both cannot be reduced."],
+ ["NAD⁺ is reduced and malate is oxidized",1,"OIL RIG: malate loses electrons (oxidized) and NAD⁺ gains them (reduced) to form NADH."],
+ ["NAD⁺ is reduced, and the NADH formed has less potential energy than NAD⁺",0,"The reduced form of a carrier (NADH) has high potential energy; that is why it can drive ATP synthesis."]]},
+{"ch":0,"p":"101","src":"review","q":"Which ATP is made by oxidative phosphorylation rather than by substrate-level phosphorylation?","opts":[
+ ["ATP made in phase 3 of glycolysis",0,"Phase 3 ATP is made directly by enzymes acting on substrates, which is substrate-level phosphorylation."],
+ ["ATP made (via GTP) when succinyl-CoA becomes succinate",0,"This citric acid cycle ATP is made by substrate-level phosphorylation."],
+ ["ATP made in the cytosol by a muscle cell doing lactic acid fermentation",0,"Without O₂ the only ATP comes from glycolysis, by substrate-level phosphorylation."],
+ ["ATP made by ATP synthase as protons flow back into the matrix",1,"Oxidative phosphorylation uses the proton gradient built by the electron transport chain to drive ATP synthase."]]},
+{"ch":1,"p":"102","src":"review","q":"Why does breaking glucose down to CO₂ and H₂O release energy?","opts":[
+ ["Breaking any chemical bond releases energy, and glucose has many bonds",0,"Breaking bonds takes energy; the energy comes from electrons ending up at lower energy levels in the products."],
+ ["Electrons in the C–C and C–H bonds of glucose move to O₂, a lower energy level, so the products have less free energy",1,"Moving electrons from high to low energy releases free energy, which the cell captures in ATP and reduced carriers."],
+ ["O₂ donates high-energy electrons to glucose, which then splits into CO₂",0,"The direction is reversed: glucose is the electron donor and O₂ is the final electron acceptor."],
+ ["CO₂ and H₂O have more free energy than glucose and O₂, and the difference is stored in ATP",0,"The products have much less free energy; ΔG falls to about −700 kcal/mol on the notes' graph."]]},
+{"ch":7,"p":"111","src":"review","q":"Which statement correctly distinguishes aerobic respiration from fermentation?","opts":[
+ ["Fermentation happens in the mitochondria, while aerobic respiration finishes in the cytosol",0,"Fermentation happens in the cytosol after glycolysis; stages 2 to 4 of aerobic respiration are in the mitochondria."],
+ ["Fermentation makes about 32 ATP per glucose, just more slowly than aerobic respiration",0,"Fermentation gives only the 2 ATP from glycolysis per glucose."],
+ ["Both begin with glycolysis, but only aerobic respiration oxidizes glucose completely to CO₂ and H₂O",1,"Glycolysis is shared; with O₂ the pyruvate is fully oxidized, without O₂ it is only reduced to lactic acid or ethanol."],
+ ["Aerobic respiration uses pyruvate as the final electron acceptor, and fermentation uses O₂",0,"This is reversed: O₂ is the final acceptor in aerobic respiration, and pyruvate (or acetaldehyde) takes the electrons in fermentation."]]},
+{"ch":7,"p":"111","src":"review","q":"When O₂ is present, how is the NADH made in glycolysis turned back into NAD⁺?","opts":[
+ ["It reduces pyruvate to lactic acid",0,"That is how NAD⁺ is regenerated without O₂, in fermentation."],
+ ["Its electrons are passed to the electron transport chain and end up on O₂",1,"With O₂ available, NADH is oxidized back to NAD⁺ by giving its electrons to the electron transport chain."],
+ ["It is oxidized by ATP synthase as protons flow into the matrix",0,"ATP synthase uses the proton gradient; it does not take electrons from NADH."],
+ ["It gives its electrons to acetyl-CoA in the citric acid cycle",0,"The citric acid cycle produces NADH; it does not oxidize it."]]},
+{"ch":5,"p":"109","src":"review","q":"A poison blocks complex IV, so electrons can no longer be passed to O₂. Which result is expected?","opts":[
+ ["Proton pumping speeds up, because electrons pile up in complexes I and III",0,"Electrons back up and stop moving, so the complexes stop releasing the energy that pumps protons."],
+ ["ATP synthase keeps making ATP at the normal rate, since it does not use electrons",0,"ATP synthase depends on the proton gradient, which runs down once pumping stops."],
+ ["Glycolysis stops immediately, because each of its steps needs O₂",0,"Glycolysis does not consume O₂; it can keep running with fermentation."],
+ ["Electron flow and proton pumping stop, the gradient runs down, and ATP synthase stops making ATP",1,"With no final acceptor the chain stops, so the gradient that powers ATP synthase is lost."]]},
+{"ch":4,"p":"107","src":"review","q":"Follow the six carbons of one glucose molecule through aerobic respiration. Which is correct?","opts":[
+ ["2 leave as CO₂ in pyruvate oxidation and 4 leave as CO₂ in the citric acid cycle",1,"Each pyruvate loses 1 CO₂ (2 per glucose), and each turn of the cycle releases 2 CO₂ (4 per glucose)."],
+ ["All 6 leave as CO₂ in the citric acid cycle; pyruvate oxidation releases none",0,"Pyruvate oxidation releases one CO₂ per pyruvate before acetyl-CoA enters the cycle."],
+ ["2 leave in glycolysis, 2 in pyruvate oxidation and 2 in the citric acid cycle",0,"Glycolysis releases no CO₂: six-carbon glucose becomes two three-carbon pyruvate."],
+ ["They leave as H₂O when O₂ is reduced at the end of the electron transport chain",0,"The oxygen in that H₂O comes from O₂; glucose carbons leave as CO₂."]]},
+{"ch":5,"p":"109","src":"review","q":"Which order shows the path electrons from NADH take through the electron transport chain?","opts":[
+ ["Complex I, complex II, complex III, complex IV, O₂",0,"NADH electrons do not pass through complex II; complex II is where FADH₂ enters."],
+ ["Complex I, cytochrome c, complex III, coenzyme Q, complex IV, O₂",0,"CoQ comes before complex III, and cytochrome c comes after it."],
+ ["Complex I, coenzyme Q, complex III, cytochrome c, complex IV, O₂",1,"This is the order in Figure 7.12, ending with O₂ as the final electron acceptor."],
+ ["O₂, complex IV, cytochrome c, complex III, coenzyme Q, complex I",0,"This is backwards; electrons flow from NADH toward O₂, not from O₂."]]},
+{"ch":6,"p":"110","src":"review","q":"How many reduced electron carriers does the complete oxidation of one glucose produce?","opts":[
+ ["6 NADH and 2 FADH₂",0,"These are only the carriers from the citric acid cycle."],
+ ["8 NADH and 2 FADH₂",0,"This leaves out the 2 NADH from either glycolysis or pyruvate oxidation."],
+ ["10 NADH and 4 FADH₂",0,"Only the citric acid cycle makes FADH₂, one per turn, so 2 per glucose."],
+ ["10 NADH and 2 FADH₂",1,"2 NADH from glycolysis, 2 from pyruvate oxidation, and 6 NADH plus 2 FADH₂ from the citric acid cycle."]]},
+{"ch":3,"p":"106","src":"review","q":"Which pairing of a mitochondrial location with what happens there is correct?","opts":[
+ ["Intermembrane space: the citric acid cycle",0,"The citric acid cycle runs in the matrix; the intermembrane space is where protons are pumped to."],
+ ["Inner membrane: the electron transport chain and ATP synthase",1,"Both are embedded in the inner membrane, which is what lets them build and use the proton gradient."],
+ ["Outer membrane: proton pumping by complexes I, III and IV",0,"The complexes are in the inner membrane, not the outer one."],
+ ["Matrix: glycolysis",0,"Glycolysis happens in the cytosol, outside the mitochondrion."]]},
+{"ch":0,"p":"100","src":"new","q":"Which statement about the stages of cellular respiration is NOT correct?","opts":[
+ ["Stage 3 releases CO₂, a small amount of energy and electron carriers",0,"This is true: the citric acid cycle breaks down acetyl-CoA and releases all three."],
+ ["Stage 4 is where the electron carriers from stages 1 to 3 release their high-energy electrons",0,"This is true: oxidative phosphorylation uses NADH and FADH₂ from the earlier stages."],
+ ["Stage 1 completely oxidizes glucose to CO₂, releasing most of its energy",1,"Not correct, so this is the answer: glycolysis only partially breaks down glucose and releases a small amount of energy."],
+ ["Stage 2 converts pyruvate from glycolysis into acetyl-CoA and CO₂",0,"This is true: that is pyruvate oxidation."]]},
+{"ch":1,"p":"102","src":"new","q":"In aerobic cellular respiration, what is the original electron donor and what is the final electron acceptor?","opts":[
+ ["Original donor: NADH; final acceptor: O₂",0,"NADH is a carrier that passes electrons along; the electrons first came from glucose."],
+ ["Original donor: glucose; final acceptor: O₂",1,"Glucose is oxidized and gives up the electrons; O₂ accepts them at the end and forms H₂O."],
+ ["Original donor: O₂; final acceptor: glucose",0,"This is reversed: glucose is oxidized and O₂ is reduced."],
+ ["Original donor: glucose; final acceptor: NAD⁺",0,"NAD⁺ is an intermediate carrier, not the final acceptor."]]},
+{"ch":1,"p":"102","src":"new","q":"On the free-energy graph of cellular respiration (Figure 7.4), ΔG falls step by step from 0 to about −700 kcal/mol as glucose is broken down. What does this fall represent?","opts":[
+ ["Energy that has to be put in to break glucose down",0,"A falling ΔG means energy is released, not supplied."],
+ ["Energy that ends up stored in the products CO₂ and H₂O",0,"CO₂ and H₂O are at the bottom of the graph; they hold less free energy, not more."],
+ ["Energy released all at once as heat in a single step",0,"The graph falls in many steps because the energy of glucose is released slowly."],
+ ["Energy released and captured as ATP and reduced electron carriers",1,"The figure notes that the energy released is stored as ATP and reduced electron carriers."]]},
+{"ch":2,"p":"103","src":"new","q":"Which order correctly describes the three phases of glycolysis?","opts":[
+ ["Glucose is split in two; energy is consumed; ATP and NADH are produced",0,"Glucose must be phosphorylated (energy consumed) before it can be split."],
+ ["Energy is consumed (2 ATP); glucose is split in two; ATP and NADH are produced",1,"Phase 1 is preparatory, phase 2 is cleavage, phase 3 is payoff."],
+ ["ATP and NADH are produced; glucose is split in two; energy is consumed",0,"The payoff phase comes last; it takes energy to make energy."],
+ ["Energy is consumed (2 ATP); ATP and NADH are produced; glucose is split in two",0,"The split (phase 2) comes before the payoff phase, which happens to each three-carbon half."]]},
+{"ch":2,"p":"104","src":"new","q":"Why does phase 1 of glycolysis add two phosphate groups to glucose?","opts":[
+ ["To trap glucose inside the cell and destabilize it so it can be split",1,"The notes say phosphorylation traps the molecule in the cell and makes it ready for phase 2."],
+ ["To release energy that is captured as NADH",0,"Phase 1 consumes energy (2 ATP); NADH is made in phase 3."],
+ ["To stabilize glucose so it can be stored as glycogen",0,"Phosphorylation destabilizes glucose; storage as glycogen is a separate process."],
+ ["To produce the CO₂ released during glycolysis",0,"Glycolysis releases no CO₂."]]},
+{"ch":2,"p":"103","src":"new","q":"In Figure 7.5, steps 6 to 10 of glycolysis happen twice for each glucose. Why?","opts":[
+ ["Glucose is phosphorylated twice in phase 1, so it is processed twice",0,"The two phosphorylations are part of phase 1; they are not why phase 3 runs twice."],
+ ["Glycolysis runs once with O₂ and once without O₂",0,"Glycolysis is the same pathway whether or not O₂ is present."],
+ ["Phase 2 produces two glyceraldehyde 3-phosphate, and each one goes through phase 3",1,"Fructose 1,6-bisphosphate splits, DHAP is converted, and both G3P molecules go through steps 6 to 10."],
+ ["Two ATP were spent, so two rounds are needed to pay them back",0,"The doubling comes from the split into two three-carbon molecules, not from repaying ATP."]]},
+{"ch":2,"p":"103","src":"new","q":"In which step of glycolysis is NAD⁺ reduced to NADH?","opts":[
+ ["Glucose to glucose 6-phosphate",0,"This step uses ATP to add a phosphate; no NADH is made."],
+ ["Phosphoenolpyruvate to pyruvate",0,"This last step makes ATP, not NADH."],
+ ["Splitting fructose 1,6-bisphosphate into two three-carbon sugars",0,"This is the cleavage step; no electron carrier is reduced."],
+ ["Glyceraldehyde 3-phosphate to 1,3-bisphosphoglycerate",1,"In step 6, Pi is added and NAD⁺ becomes NADH + H⁺."]]},
+{"ch":3,"p":"106","src":"new","q":"What is the job of coenzyme A in pyruvate oxidation?","opts":[
+ ["It accepts electrons from pyruvate and becomes reduced",0,"NAD⁺ is the carrier that accepts electrons and becomes NADH."],
+ ["It carries the acetyl group to the citric acid cycle",1,"The acetyl group is transferred to coenzyme A, forming acetyl-CoA, which delivers it to the cycle."],
+ ["It is the enzyme complex that removes CO₂ from pyruvate",0,"The pyruvate dehydrogenase complex catalyzes the reactions; coenzyme A is a carrier."],
+ ["It transports pyruvate from the cytosol into the matrix",0,"Coenzyme A picks up the acetyl group after pyruvate is in the matrix and oxidized."]]},
+{"ch":4,"p":"107","src":"new","q":"In the citric acid cycle (Figure 7.10), which step releases CO₂?","opts":[
+ ["Acetyl-CoA joining oxaloacetate to form citrate",0,"Carbons are added here (2C + 4C = 6C), not lost."],
+ ["Succinate to fumarate",0,"This step makes FADH₂; both are four-carbon molecules."],
+ ["Isocitrate (6C) to α-ketoglutarate (5C)",1,"A carbon is lost as CO₂ and NADH is made; the other CO₂ comes at α-ketoglutarate to succinyl-CoA."],
+ ["Malate to oxaloacetate",0,"This step makes NADH; both molecules have four carbons."]]},
+{"ch":4,"p":"107","src":"new","q":"Which match of a citric acid cycle step and its product is correct?","opts":[
+ ["Succinyl-CoA to succinate: NADH and CO₂",0,"This step makes GTP, then ATP, by substrate-level phosphorylation."],
+ ["Citrate to isocitrate: GTP",0,"No energy carrier is made in this rearrangement; GTP comes from succinyl-CoA."],
+ ["Fumarate to malate: FADH₂",0,"FADH₂ is made in the step before, succinate to fumarate."],
+ ["Succinate to fumarate: FADH₂",1,"This is the one step of the cycle that reduces FAD to FADH₂."]]},
+{"ch":4,"p":"107","src":"new","q":"A cell keeps drawing oxaloacetate out of the citric acid cycle to make other molecules, faster than the cycle can replace it. What happens to the cycle?","opts":[
+ ["It slows down, because acetyl-CoA needs oxaloacetate to form citrate",1,"Oxaloacetate is the first reactant; without it, acetyl-CoA cannot enter the cycle."],
+ ["It speeds up, because there is less product to slow the cycle",0,"Oxaloacetate is needed as a reactant, so removing it limits the cycle."],
+ ["Nothing changes, because acetyl-CoA can enter the cycle on its own as citrate",0,"Citrate forms only when acetyl-CoA combines with oxaloacetate."],
+ ["It switches to making lactic acid instead",0,"Lactic acid is made from pyruvate in fermentation, not from the citric acid cycle."]]},
+{"ch":5,"p":"109","src":"new","q":"While the electron transport chain is running, how does the intermembrane space compare with the mitochondrial matrix?","opts":[
+ ["Higher H⁺ concentration and lower pH",1,"Complexes I, III and IV pump H⁺ into the intermembrane space, so it has more H⁺, which means lower pH."],
+ ["Higher H⁺ concentration and higher pH",0,"More H⁺ means a lower pH, not a higher one."],
+ ["Lower H⁺ concentration and lower pH",0,"Protons are pumped into the intermembrane space, so its H⁺ is higher."],
+ ["Lower H⁺ concentration and higher pH",0,"This describes the matrix, which protons are pumped out of."]]},
+{"ch":5,"p":"109","src":"new","q":"A drug makes the inner mitochondrial membrane leaky, so protons can flow back into the matrix without passing through ATP synthase. What is the most likely result?","opts":[
+ ["Electron transport stops because O₂ can no longer be reduced",0,"The drug affects protons, not O₂; electrons can still reach O₂."],
+ ["Electrons keep flowing to O₂, but ATP synthase makes much less ATP",1,"The proton gradient leaks away instead of driving ATP synthase, so electron transport is no longer coupled to ATP synthesis."],
+ ["ATP synthesis increases because protons move faster",0,"Protons that bypass ATP synthase do not turn it, so less ATP is made."],
+ ["NADH can no longer give its electrons to complex I",0,"The leak does not stop NADH from donating electrons."]]},
+{"ch":5,"p":"109","src":"new","q":"Where do NADH and FADH₂ hand their electrons to the electron transport chain?","opts":[
+ ["NADH to complex II; FADH₂ to complex I",0,"This is reversed."],
+ ["Both to complex IV",0,"Complex IV is the last complex, which passes electrons to O₂."],
+ ["NADH to complex I; FADH₂ to complex II",1,"Figure 7.12 shows NADH entering at complex I and FADH₂ at complex II; both then pass electrons to CoQ."],
+ ["Both to cytochrome c",0,"Cytochrome c carries electrons from complex III to complex IV."]]},
+{"ch":5,"p":"110","src":"new","q":"Which sequence shows the energy conversions in oxidative phosphorylation, in order?","opts":[
+ ["Electrons in NADH, proton gradient, rotation of ATP synthase, ATP",1,"Electron flow pumps protons, the gradient turns the Fo channel, and F1 uses the rotation to make ATP."],
+ ["Electrons in NADH, rotation of ATP synthase, proton gradient, ATP",0,"The gradient must exist first; proton flow through Fo is what causes the rotation."],
+ ["Proton gradient, electrons in NADH, ATP, rotation of ATP synthase",0,"The gradient is built from electron flow, and ATP is made after rotation, not before."],
+ ["ATP, rotation of ATP synthase, proton gradient, electrons in NADH",0,"This is backwards; ATP is the end product."]]},
+{"ch":6,"p":"110","src":"new","q":"Of the about 32 ATP made per glucose, how many come from oxidative phosphorylation?","opts":[
+ ["4",0,"4 is the ATP made by substrate-level phosphorylation: 2 net from glycolysis and 2 from the citric acid cycle."],
+ ["30",0,"This counts only the 2 ATP from glycolysis as non-oxidative and forgets the 2 from the citric acid cycle."],
+ ["28",1,"32 total minus 2 from glycolysis and 2 from the citric acid cycle leaves 28 from oxidative phosphorylation."],
+ ["32",0,"Not all of it: 4 ATP are made by substrate-level phosphorylation."]]},
+{"ch":6,"p":"110","src":"new","q":"Which stage makes no ATP of its own but produces 2 NADH per glucose?","opts":[
+ ["Glycolysis",0,"Glycolysis makes a net 2 ATP as well as 2 NADH."],
+ ["The citric acid cycle",0,"The citric acid cycle makes 2 ATP per glucose, along with 6 NADH and 2 FADH₂."],
+ ["Oxidative phosphorylation",0,"Oxidative phosphorylation makes about 28 ATP and uses up NADH rather than producing it."],
+ ["Pyruvate oxidation",1,"Per glucose it makes 2 NADH, 2 CO₂ and 2 acetyl-CoA, but 0 ATP."]]},
+{"ch":7,"p":"111","src":"new","q":"Which overall equation describes ethanol fermentation?","opts":[
+ ["Glucose + 2 ADP + 2 Pi → 2 ethanol + 2 ATP + 2 H₂O",0,"This leaves out the CO₂ released when pyruvate becomes acetaldehyde."],
+ ["Glucose + 2 ADP + 2 Pi → 2 ethanol + 2 CO₂ + 2 ATP + 2 H₂O",1,"Each pyruvate releases one CO₂, and only the 2 ATP from glycolysis are made."],
+ ["Glucose + 2 ADP + 2 Pi → 2 lactic acid + 2 CO₂ + 2 ATP + 2 H₂O",0,"Lactic acid fermentation makes lactic acid and releases no CO₂."],
+ ["Glucose + 32 ADP + 32 Pi → 2 ethanol + 6 CO₂ + 32 ATP",0,"About 32 ATP needs complete aerobic oxidation; fermentation makes only 2."]]},
+{"ch":7,"p":"111","src":"new","q":"Yeast in bread dough, without O₂, make the dough rise by producing a gas. Where does the gas come from?","opts":[
+ ["The citric acid cycle releases CO₂ from acetyl-CoA",0,"Without O₂, pyruvate does not go on to the citric acid cycle."],
+ ["Glycolysis releases CO₂ when glucose is split",0,"Glycolysis releases no CO₂."],
+ ["Pyruvate releases CO₂ as it is converted to acetaldehyde",1,"In ethanol fermentation (plants and fungi), pyruvate gives off CO₂ to form acetaldehyde, which is then reduced to ethanol."],
+ ["Lactic acid fermentation releases CO₂ as pyruvate is reduced",0,"Fungi such as yeast do ethanol fermentation, and lactic acid fermentation releases no CO₂."]]},
+{"ch":8,"p":"113","src":"new","q":"Which match of a fuel molecule with where it enters cellular respiration is correct (Figure 7.19)?","opts":[
+ ["Fatty acids: enter glycolysis before pyruvate",0,"Fatty acids are broken down to acetyl-CoA, which enters the citric acid cycle."],
+ ["Amino acids: only as acetyl-CoA",0,"Amino acids can enter at pyruvate, at acetyl-CoA or in the citric acid cycle."],
+ ["Glycerol from triacylglycerols: enters glycolysis",1,"Triacylglycerols split into fatty acids and glycerol, and glycerol enters glycolysis before pyruvate."],
+ ["Other dietary carbohydrates: enter directly at the electron transport chain",0,"Other carbohydrates enter glycolysis; only electron carriers feed the electron transport chain."]]},
+{"ch":8,"p":"113","src":"new","q":"Why are lipids an excellent energy source, and how is their energy turned into ATP?","opts":[
+ ["They are rich in C–C and C–H bonds; β-oxidation makes NADH and FADH₂ that feed the electron transport chain",1,"β-oxidation produces no ATP directly; the ATP comes from oxidative phosphorylation using its carriers."],
+ ["They contain stored ATP, which is released directly by β-oxidation",0,"Lipids do not contain ATP, and the notes say β-oxidation does not produce ATP directly."],
+ ["They are rich in C–C and C–H bonds; β-oxidation makes most of the ATP by substrate-level phosphorylation",0,"β-oxidation makes no ATP directly; its NADH and FADH₂ go to the electron transport chain."],
+ ["They are converted to glucose first, so they give the same ATP as glucose",0,"Fatty acids are shortened to acetyl-CoA, which enters the citric acid cycle directly."]]},
+{"ch":9,"p":"111","src":"new","q":"A mature red blood cell has no mitochondria. Which pathway can it use to make ATP?","opts":[
+ ["The citric acid cycle followed by oxidative phosphorylation",0,"Both happen in the mitochondria, which this cell lacks."],
+ ["Glycolysis, with lactic acid fermentation to regenerate NAD⁺",1,"Glycolysis runs in the cytosol, and fermentation keeps NAD⁺ available so it can continue, giving 2 ATP per glucose."],
+ ["Oxidative phosphorylation using ATP synthase in the plasma membrane",0,"The electron transport chain and ATP synthase are in the inner mitochondrial membrane."],
+ ["β-oxidation of fatty acids, which makes ATP directly",0,"β-oxidation makes no ATP directly; its carriers need the electron transport chain."]]}
+]

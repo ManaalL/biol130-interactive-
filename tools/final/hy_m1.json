@@ -1,0 +1,378 @@
+{
+ "facts": [
+  {
+   "t": "A cell is the fundamental (basic) unit of life.",
+   "p": "4",
+   "ch": 0
+  },
+  {
+   "t": "Hooke, 1665: named \"cells\" in cork; saw empty walls of dead cells.",
+   "p": "4",
+   "ch": 0
+  },
+  {
+   "t": "Leeuwenhoek, 1673–1700: early light microscopist, improved lenses, saw living \"animalcules\" in pond water.",
+   "p": "4",
+   "ch": 0
+  },
+  {
+   "t": "Three ways to see cells: light, electron and fluorescence microscopy.",
+   "p": "4",
+   "ch": 0
+  },
+  {
+   "t": "Schleiden (botanist) and Schwann (zoologist) proposed tenets 1 and 2; Virchow (physician) proposed tenet 3.",
+   "p": "5",
+   "ch": 1
+  },
+  {
+   "t": "Exceptions to the cell theory: viruses, viroids, prions.",
+   "p": "5",
+   "ch": 2
+  },
+  {
+   "t": "Virus: nucleic acid in a protein coat; inert outside a cell; needs a host cell to reproduce.",
+   "p": "5",
+   "ch": 2
+  },
+  {
+   "t": "Viroid: small circular RNA, no protein coat. Prion: protein only, NO nucleic acids.",
+   "p": "5",
+   "ch": 2
+  },
+  {
+   "t": "Prion: misfolded PrPˢᶜ converts normal PrPᶜ into PrPˢᶜ, which accumulates and leaves holes in brain tissue.",
+   "p": "5",
+   "ch": 2
+  },
+  {
+   "t": "Cytoplasm = everything inside the plasma membrane. Cytosol = cytoplasm minus organelles (water, ions, molecules).",
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "t": "Central dogma: DNA → RNA (transcription) → protein (translation).",
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "t": "A gene is the DNA code for a functional product, such as a protein.",
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "t": "ATP = adenine + ribose + three phosphates; the bonds linking the phosphates have high potential energy.",
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "t": "Loss of self-regulation leads to uncontrolled growth.",
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "t": "Prokaryotes = Bacteria and Archaea: no nucleus, no membrane-bound organelles, single circular chromosome, binary fission.",
+   "p": "7",
+   "ch": 4
+  },
+  {
+   "t": "Bacteria: often plasmids, cell wall around the membrane, DNA in a nucleoid. Archaea: isoprenoid membrane, often extreme environments.",
+   "p": "7",
+   "ch": 4
+  },
+  {
+   "t": "Eukaryotes are hypothesized to have descended from within the Archaea.",
+   "p": "7",
+   "ch": 4
+  },
+  {
+   "t": "Fungal cell walls contain chitin; fungi are heterotrophs that absorb preformed organic molecules.",
+   "p": "8",
+   "ch": 5
+  },
+  {
+   "t": "Plants: polysaccharide cell wall, large vacuole (turgor pressure), chloroplasts, plasmodesmata; autotrophs.",
+   "p": "9",
+   "ch": 5
+  },
+  {
+   "t": "Animals: multicellular, no cell wall, heterotrophs, distinct mode of early development.",
+   "p": "9",
+   "ch": 5
+  },
+  {
+   "t": "Nucleus: stores genetic information and is the site of RNA synthesis.",
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "t": "Mitochondria make most of the ATP. Lysosomes digest proteins, nucleic acids, lipids and carbohydrates.",
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "t": "Peroxisomes break down fatty acids and make cholesterol and some phospholipids.",
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "t": "C. elegans: first animal genome sequenced; fate of every cell known. Yeast: minimal model eukaryote (cell cycle).",
+   "p": "10",
+   "ch": 7
+  }
+ ],
+ "lists": [
+  {
+   "title": "Three tenets of the cell theory",
+   "items": [
+    "All living organisms are made of one (unicellular) or more (multicellular) cells",
+    "Each cell is the structural and functional unit of life",
+    "Cells arise only from pre-existing cells (Virchow)"
+   ],
+   "p": "5",
+   "ch": 1
+  },
+  {
+   "title": "Eight basic properties of all cells",
+   "items": [
+    "Complex and organized, enclosed by a plasma membrane",
+    "Genetic program (DNA, central dogma)",
+    "Produce more of themselves",
+    "Acquire and use energy",
+    "Carry out chemical reactions (metabolism)",
+    "Mechanical activities (transport)",
+    "Respond to stimuli (receptors)",
+    "Self-regulation"
+   ],
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "title": "Adenosine to ATP",
+   "items": [
+    "Adenosine = adenine + ribose",
+    "AMP = adenosine + 1 phosphate",
+    "ADP = adenosine + 2 phosphates",
+    "ATP = adenosine + 3 phosphates"
+   ],
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "title": "Endomembrane system",
+   "items": [
+    "Nuclear envelope",
+    "ER (rough and smooth)",
+    "Golgi apparatus",
+    "Lysosomes",
+    "Vesicles",
+    "Plasma membrane"
+   ],
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "title": "Non-endomembrane structures",
+   "items": [
+    "Mitochondria",
+    "Chloroplasts",
+    "Peroxisomes",
+    "Ribosomes",
+    "Nucleolus",
+    "Cytoskeleton",
+    "Centrosomes",
+    "Cilia and flagella"
+   ],
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "title": "Model organisms and what they're used for",
+   "items": [
+    "E. coli: DNA replication, transcription, translation",
+    "S. cerevisiae (yeast): cell cycle, minimal model eukaryote",
+    "Arabidopsis thaliana: flowering plants",
+    "Drosophila melanogaster: genetics, development",
+    "C. elegans: first animal genome; every cell's fate known",
+    "Mus musculus: model mammal"
+   ],
+   "p": "10",
+   "ch": 7
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Hooke",
+   "b": "Leeuwenhoek",
+   "diff": "Hooke (1665) named cells after seeing empty walls of dead cork cells. Leeuwenhoek (1673–1700) improved lenses and saw living animalcules in pond water.",
+   "qs": [
+    {
+     "q": "Saw living, moving organisms in pond water.",
+     "ans": "b"
+    },
+    {
+     "q": "Was really looking at the remains of dead cells.",
+     "ans": "a"
+    },
+    {
+     "q": "Improved the magnifying power of microscope lenses.",
+     "ans": "b"
+    }
+   ],
+   "p": "4",
+   "ch": 0
+  },
+  {
+   "a": "Schleiden and Schwann",
+   "b": "Virchow",
+   "diff": "Schleiden (plants) and Schwann (animals) gave tenets 1 and 2: organisms are made of cells, and the cell is the unit of life. Virchow, a physician, gave tenet 3: cells come only from pre-existing cells.",
+   "qs": [
+    {
+     "q": "Proposed that cells arise only from pre-existing cells.",
+     "ans": "b"
+    },
+    {
+     "q": "Proposed that all organisms are composed of cells.",
+     "ans": "a"
+    }
+   ],
+   "p": "5",
+   "ch": 1
+  },
+  {
+   "a": "Viroid",
+   "b": "Prion",
+   "diff": "A viroid is a small circular RNA with no protein coat. A prion is a misfolded protein with no nucleic acid at all.",
+   "qs": [
+    {
+     "q": "Destroyed by a treatment that breaks down RNA.",
+     "ans": "a"
+    },
+    {
+     "q": "Converts normal PrPᶜ into a misfolded form.",
+     "ans": "b"
+    },
+    {
+     "q": "Causes potato spindle tuber disease.",
+     "ans": "a"
+    }
+   ],
+   "p": "5",
+   "ch": 2
+  },
+  {
+   "a": "Cytoplasm",
+   "b": "Cytosol",
+   "diff": "Cytoplasm is all the contents inside the plasma membrane, organelles included. Cytosol is only the fluid: cytoplasm minus the organelles.",
+   "qs": [
+    {
+     "q": "Includes the mitochondria and the ER.",
+     "ans": "a"
+    },
+    {
+     "q": "The jelly-like fluid of water, ions and dissolved molecules.",
+     "ans": "b"
+    }
+   ],
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "a": "Transcription",
+   "b": "Translation",
+   "diff": "Transcription copies DNA into RNA. Translation uses RNA to make protein.",
+   "qs": [
+    {
+     "q": "Produces a protein.",
+     "ans": "b"
+    },
+    {
+     "q": "Uses DNA as the template.",
+     "ans": "a"
+    }
+   ],
+   "p": "6",
+   "ch": 3
+  },
+  {
+   "a": "Bacteria",
+   "b": "Archaea",
+   "diff": "Both are prokaryotes with one circular chromosome. The notes give Bacteria plasmids and a cell wall; Archaea an isoprenoid membrane and extreme habitats, and eukaryotes arose from within Archaea.",
+   "qs": [
+    {
+     "q": "Has an isoprenoid cell membrane.",
+     "ans": "b"
+    },
+    {
+     "q": "E. coli and Streptococcus belong here.",
+     "ans": "a"
+    },
+    {
+     "q": "The domain eukaryotes are thought to have descended from.",
+     "ans": "b"
+    }
+   ],
+   "p": "7",
+   "ch": 4
+  },
+  {
+   "a": "Autotroph",
+   "b": "Heterotroph",
+   "diff": "An autotroph makes its own food (plants, using chloroplasts). A heterotroph depends on preformed organic molecules for carbon and energy (fungi, animals).",
+   "qs": [
+    {
+     "q": "A mushroom.",
+     "ans": "b"
+    },
+    {
+     "q": "Uses sunlight to synthesize sugars.",
+     "ans": "a"
+    }
+   ],
+   "p": "8",
+   "ch": 5
+  },
+  {
+   "a": "Lysosome",
+   "b": "Peroxisome",
+   "diff": "Lysosomes hold enzymes that break down all the macromolecules. Peroxisomes break down specific molecules such as fatty acids and also make cholesterol and some phospholipids.",
+   "qs": [
+    {
+     "q": "Synthesizes cholesterol.",
+     "ans": "b"
+    },
+    {
+     "q": "Breaks down nucleic acids and carbohydrates.",
+     "ans": "a"
+    },
+    {
+     "q": "Part of the endomembrane system.",
+     "ans": "a"
+    }
+   ],
+   "p": "9",
+   "ch": 6
+  },
+  {
+   "a": "Endomembrane system",
+   "b": "Non-endomembrane structure",
+   "diff": "The endomembrane system builds, modifies and transports materials: nuclear envelope, ER, Golgi, lysosomes, vesicles, plasma membrane. Everything else (mitochondria, chloroplasts, peroxisomes, ribosomes, nucleolus, cytoskeleton) is outside it.",
+   "qs": [
+    {
+     "q": "Mitochondrion",
+     "ans": "b"
+    },
+    {
+     "q": "Golgi apparatus",
+     "ans": "a"
+    },
+    {
+     "q": "Ribosome",
+     "ans": "b"
+    }
+   ],
+   "p": "9",
+   "ch": 6
+  }
+ ]
+}

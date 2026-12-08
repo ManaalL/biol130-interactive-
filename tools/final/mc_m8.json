@@ -1,0 +1,157 @@
+[
+{"ch":0,"p":"117","src":"review","q":"A plant doing photosynthesis in bright light is suddenly moved into darkness. What happens?","opts":[
+ ["The Calvin cycle stops at once, because it is a light-dependent reaction",0,"The Calvin cycle is the light-independent stage; it slows only as its supply of ATP and NADPH runs out."],
+ ["The light reactions stop making ATP and NADPH, so the Calvin cycle slows once its supply runs out",1,"The Calvin cycle needs the ATP and NADPH made by the light reactions to reduce CO₂."],
+ ["O₂ release increases, because water splitting does not need light",0,"Water is split at PSII only after light excites its reaction center, so O₂ release stops."],
+ ["The Calvin cycle speeds up, because it no longer competes with the light reactions for ATP",0,"The light reactions make ATP for the Calvin cycle; they do not compete with it."]]},
+{"ch":1,"p":"118","src":"review","q":"Which description of a chloroplast structure is correct?","opts":[
+ ["The stroma is the fluid-filled space inside each thylakoid",0,"That space is the lumen; the stroma surrounds the thylakoids."],
+ ["Grana are the two membranes that surround the chloroplast",0,"Grana are orderly stacks of thylakoids; the chloroplast has an outer and an inner membrane."],
+ ["The thylakoid lumen is the fluid-filled space inside the thylakoid membrane",1,"The lumen is enclosed by the thylakoid membrane, which is why H⁺ can build up in it."],
+ ["Thylakoids sit in the narrow space between the outer and inner membranes",0,"Thylakoids are in the centre of the chloroplast, surrounded by stroma."]]},
+{"ch":3,"p":"120","src":"review","q":"Which is NOT a result of splitting water at photosystem II?","opts":[
+ ["Refilling the PSII reaction center with electrons",0,"This is a result: the reaction center must get an electron back before it can use more light."],
+ ["Adding protons to the thylakoid lumen",0,"This is a result: the protons from water add to the proton gradient."],
+ ["Releasing O₂ as a by-product",0,"This is a result: O₂ from water is released."],
+ ["Supplying the carbon atoms used to build carbohydrates",1,"Not a result, so this is the answer: the carbon in carbohydrates comes from CO₂, fixed in the Calvin cycle."]]},
+{"ch":2,"p":"119","src":"review","q":"A mutant plant cannot make carotenoids but has normal chlorophyll. Which effect is expected?","opts":[
+ ["It absorbs less light where chlorophyll absorbs poorly, and is less protected from damage",1,"Accessory pigments widen the range of light absorbed and protect photosynthetic components."],
+ ["It can no longer absorb red or blue light at all",0,"Chlorophyll absorbs red and blue light, and the mutant still has normal chlorophyll."],
+ ["It can no longer split water at photosystem II",0,"Water is split at the PSII reaction center, which runs on chlorophyll, not carotenoids."],
+ ["Its antenna chlorophylls pass electrons to the reaction center instead of energy",0,"Antenna chlorophylls pass energy whether or not carotenoids are present."]]},
+{"ch":2,"p":"118","src":"review","q":"An excited pigment molecule can return to its ground state in three ways. Which one do photosynthetic pigments use to drive photosynthesis?","opts":[
+ ["Releasing the energy as heat",0,"Heat is lost energy; it cannot drive chemical reactions."],
+ ["Re-emitting the energy as light of a longer wavelength",0,"That is fluorescence, which also loses the energy from the system."],
+ ["Transferring the energy to another molecule",1,"Photosynthetic pigments pass energy to neighbouring pigments until it reaches the reaction center."],
+ ["Absorbing a second photon of shorter wavelength",0,"Absorbing a photon raises a pigment to the excited state; it is not a way back to the ground state."]]},
+{"ch":5,"p":"122","src":"review","q":"After photosystem I, which carriers pass electrons on to make NADPH?","opts":[
+ ["Plastocyanin, then plastoquinone",0,"These carry electrons between PSII and PSI, before photosystem I."],
+ ["Ferredoxin, then NADP⁺ reductase",1,"PSI passes electrons to ferredoxin, and NADP⁺ reductase uses them to make NADPH on the stroma side."],
+ ["The cytochrome b6f complex, then ATP synthase",0,"Cytochrome b6f sits between PSII and PSI, and ATP synthase uses protons, not electrons."],
+ ["Plastoquinone, then ferredoxin",0,"Plastoquinone carries electrons from PSII to cytochrome b6f, not after PSI."]]},
+{"ch":6,"p":"123","src":"review","q":"Which order shows the three main steps of the Calvin cycle?","opts":[
+ ["Reduction, carboxylation, regeneration",0,"CO₂ must first be fixed (carboxylation) before the product can be reduced."],
+ ["Carboxylation, regeneration, reduction",0,"Regeneration of RuBP uses the triose phosphates made in reduction, so it comes last."],
+ ["Regeneration, reduction, carboxylation",0,"This runs the cycle backwards: reduction comes after carboxylation, not before it."],
+ ["Carboxylation, reduction, regeneration",1,"CO₂ is fixed onto RuBP, PGA is reduced to triose phosphate, and RuBP is rebuilt."]]},
+{"ch":6,"p":"123","src":"review","q":"Which statement about how ATP and NADPH are used in the Calvin cycle is correct?","opts":[
+ ["ATP is used in both reduction and regeneration; NADPH is used only in reduction",1,"ATP phosphorylates PGA and powers RuBP regeneration; NADPH supplies the electrons in reduction."],
+ ["NADPH is used to regenerate RuBP; ATP is used only in carboxylation",0,"Regeneration uses ATP, and carboxylation by rubisco does not use ATP."],
+ ["Rubisco uses ATP to attach CO₂ to RuBP",0,"Carboxylation needs no ATP; ATP is used in reduction and regeneration."],
+ ["The Calvin cycle produces ATP and NADPH for the light reactions",0,"It is the other way round: the light reactions make ATP and NADPH and the Calvin cycle uses them."]]},
+{"ch":6,"p":"123","src":"review","q":"A chemical inhibits rubisco in a leaf. What is the first step of carbohydrate synthesis to fail?","opts":[
+ ["Splitting water at photosystem II",0,"Water splitting is part of the light reactions, which do not use rubisco."],
+ ["Reducing NADP⁺ to NADPH at photosystem I",0,"This is also a light reaction; rubisco works in the stroma in the Calvin cycle."],
+ ["Attaching CO₂ to RuBP, so no PGA is made",1,"Rubisco catalyzes carboxylation, the step that brings CO₂ into an organic molecule."],
+ ["Exporting triose phosphate, while PGA keeps being made",0,"PGA is made by rubisco's reaction, so it would stop being made too."]]},
+{"ch":5,"p":"122","src":"review","q":"Which statement correctly compares the photosynthetic electron transport chain with the one in mitochondria?","opts":[
+ ["Both pump H⁺ into the stroma",0,"The photosynthetic chain pumps H⁺ into the thylakoid lumen; the mitochondrial chain pumps into the intermembrane space."],
+ ["Photosynthetic electrons come from water and end on NADP⁺; mitochondrial electrons come from NADH and FADH₂ and end on O₂",1,"This matches the donor and final acceptor of each chain."],
+ ["The photosynthetic chain is in the inner chloroplast membrane; the mitochondrial chain is in the outer membrane",0,"The photosynthetic chain is in the thylakoid membrane, and the mitochondrial one is in the inner membrane."],
+ ["Chloroplast ATP is exported to the whole cell, while mitochondrial ATP stays in the mitochondrion",0,"This is reversed: chloroplast ATP stays in the chloroplast, which is why plants need mitochondria."]]},
+{"ch":0,"p":"117","src":"review","q":"Why is photosynthesis essential even for organisms that cannot do it?","opts":[
+ ["It produces the CO₂ that animals need for cellular respiration",0,"Photosynthesis uses CO₂; cellular respiration produces it."],
+ ["It turns light energy into chemical energy in carbohydrates, and the biomass of photosynthetic organisms supports food webs",1,"The notes call it a major entry point of energy into biological systems."],
+ ["Chloroplasts export ATP that animal cells take up and use",0,"Chloroplast ATP stays in the chloroplast; it is not passed to other organisms."],
+ ["It uses the O₂ released by animals to split water",0,"Water splitting releases O₂; it does not use it."]]},
+{"ch":0,"p":"117","src":"new","q":"In Figure 8.1 (efficiency of photosynthesis), which accounts for the largest share of the sun's energy that is NOT turned into carbohydrate?","opts":[
+ ["Light reflected or transmitted by the leaf",0,"This is 8% of the sun's output."],
+ ["Energy converted into heat",0,"This is 8%."],
+ ["Light outside the visible range",1,"60% of the sun's output is outside the visible range and unavailable for photosynthesis."],
+ ["Losses during carbohydrate synthesis, including photorespiration",0,"This is 20%, large but smaller than the 60% outside the visible range."]]},
+{"ch":0,"p":"117","src":"new","q":"Where does the O₂ released by photosynthesis come from?","opts":[
+ ["CO₂, broken apart in the Calvin cycle",0,"CO₂ is reduced to carbohydrate; its oxygen is not released as O₂."],
+ ["The reduction of NADP⁺ to NADPH",0,"Reducing NADP⁺ uses electrons; it does not release O₂."],
+ ["The breakdown of glucose in the chloroplast",0,"Breaking down glucose is cellular respiration, which uses O₂."],
+ ["Water, which is split (oxidized) at photosystem II",1,"Oxidizing water gives electrons, protons and O₂ as a by-product."]]},
+{"ch":1,"p":"118","src":"new","q":"Moving from outside a chloroplast to the inside of a thylakoid, which order of structures is correct?","opts":[
+ ["Outer membrane, inner membrane, stroma, thylakoid membrane, lumen",1,"The two envelope membranes enclose the stroma, which surrounds the thylakoids, whose membrane encloses the lumen."],
+ ["Outer membrane, stroma, inner membrane, lumen, thylakoid membrane",0,"The stroma is inside the inner membrane, and the lumen is inside the thylakoid membrane."],
+ ["Outer membrane, inner membrane, lumen, thylakoid membrane, stroma",0,"The stroma surrounds the thylakoids, so it comes before the thylakoid membrane."],
+ ["Thylakoid membrane, inner membrane, outer membrane, stroma, lumen",0,"The thylakoids are in the centre, not on the outside."]]},
+{"ch":2,"p":"119","src":"new","q":"Which statement about visible light (Figure 8.4) is correct?","opts":[
+ ["Visible light makes up most of the electromagnetic spectrum",0,"Visible light is only a small part of the spectrum."],
+ ["Visible light runs from about 400 nm to 700 nm, and the longer wavelengths carry more energy",0,"Longer wavelengths have lower energy; the spectrum runs from high-energy gamma rays to low-energy radio waves."],
+ ["Visible light runs from about 400 nm to 700 nm, and the shorter wavelengths carry more energy",1,"Shorter wavelengths (blue end) are higher energy, longer (red end) are lower energy."],
+ ["Red light near 700 nm carries more energy than blue light near 400 nm",0,"Blue light has the shorter wavelength, so it carries more energy."]]},
+{"ch":2,"p":"119","src":"new","q":"An absorption graph is drawn for a green leaf across the visible spectrum. Which pattern does it show?","opts":[
+ ["High absorption in the blue and red, with a dip in the green",1,"Chlorophyll absorbs blue and red well and is poor at absorbing green."],
+ ["High absorption in the green, low in the blue and red",0,"Green is the region absorbed least, which is why leaves look green."],
+ ["The same absorption at every visible wavelength",0,"If it were even, the leaf would not look green."],
+ ["Absorption only outside the visible range, in the infrared",0,"Leaves absorb efficiently across most of the visible spectrum."]]},
+{"ch":2,"p":"119","src":"new","q":"What makes one type of chlorophyll different from another?","opts":[
+ ["The atom at the centre of the porphyrin ring",0,"All chlorophylls have magnesium at the centre of the ring."],
+ ["Whether or not it has a phytol side chain",0,"The phytol chain anchors chlorophyll in the thylakoid membrane; the notes do not use it to tell types apart."],
+ ["Whether it sits in the stroma or the thylakoid membrane",0,"Chlorophyll is in the thylakoid membrane."],
+ ["The side groups attached to the porphyrin ring",1,"The notes say different side groups on the ring give the different types of chlorophyll."]]},
+{"ch":3,"p":"120","src":"new","q":"Which sequence describes what happens after a photon is absorbed by an antenna chlorophyll?","opts":[
+ ["An electron is excited; the antenna chlorophyll passes that electron to its neighbours; the electron reaches the reaction center; the reaction center gives it to water",0,"Antenna chlorophylls pass energy, not electrons, and water donates electrons rather than accepting them."],
+ ["An electron is excited; the energy passes from chlorophyll to chlorophyll; it reaches the reaction-center pair; the reaction center gives an excited electron to an electron acceptor",1,"This is the path in Figure 8.6: energy transfer, then electron transfer at the reaction center."],
+ ["The reaction center gives an electron to an acceptor; energy passes from chlorophyll to chlorophyll; an electron is excited; water is split",0,"The reaction center can only transfer an electron after energy reaches it."],
+ ["An electron is excited; the chlorophyll releases the energy as fluorescence; the reaction center absorbs the fluorescence; water is split",0,"Energy is transferred directly between neighbouring chlorophylls, not by fluorescence."]]},
+{"ch":3,"p":"120","src":"new","q":"Figure 8.6 shows (a) oxidation and (b) reduction of the reaction center. What happens in (b)?","opts":[
+ ["The reaction center passes its excited electron to an electron acceptor",0,"That is step (a), the oxidation of the reaction center."],
+ ["An antenna chlorophyll passes energy to the reaction center",0,"This happens before (a); it is energy transfer, not reduction."],
+ ["The reaction center gains an electron from an electron donor",1,"Gaining an electron is reduction; for PSII the donor is water."],
+ ["The reaction center re-emits light as fluorescence",0,"Fluorescence is not part of the reaction center's redox cycle."]]},
+{"ch":4,"p":"121","src":"new","q":"Which statement about the reaction centers of the two photosystems is correct?","opts":[
+ ["P680 belongs to photosystem I and receives electrons from water",0,"P680 is the reaction center of photosystem II."],
+ ["P700 of photosystem I receives electrons from water; P680 of photosystem II reduces NADP⁺",0,"This swaps their roles."],
+ ["P680 of photosystem II receives electrons from water; P700 of photosystem I passes electrons on to reduce NADP⁺",1,"This matches the notes' description of PSII and PSI."],
+ ["Both P680 and P700 receive electrons directly from water",0,"Only PSII gets electrons from water; PSI gets them from the electron transport chain."]]},
+{"ch":4,"p":"121","src":"new","q":"Which order shows the carriers electrons pass through between photosystem II and photosystem I?","opts":[
+ ["Plastocyanin, cytochrome b6f complex, plastoquinone",0,"This is reversed; plastoquinone takes electrons from PSII and plastocyanin delivers them to PSI."],
+ ["Plastoquinone, cytochrome b6f complex, plastocyanin",1,"Plastoquinone carries electrons to cytochrome b6f, and plastocyanin carries them through the lumen to PSI."],
+ ["Ferredoxin, cytochrome b6f complex, plastocyanin",0,"Ferredoxin comes after PSI, on the way to NADP⁺."],
+ ["Plastoquinone, plastocyanin, cytochrome b6f complex",0,"Cytochrome b6f sits between the two carriers."]]},
+{"ch":4,"p":"121","src":"new","q":"Which step depends directly on the light absorbed by photosystem I?","opts":[
+ ["Raising the electrons' energy high enough to reduce NADP⁺",1,"Electron energy drops along the chain; the second input of light at PSI raises it enough to reduce NADP⁺."],
+ ["Splitting water to release O₂",0,"Water is split at photosystem II."],
+ ["Passing energy between the antenna chlorophylls of photosystem II",0,"This uses light absorbed by PSII's own antenna."],
+ ["Plastoquinone carrying electrons from PSII to cytochrome b6f",0,"This happens before PSI, using energy from PSII's light input."]]},
+{"ch":5,"p":"122","src":"new","q":"During the light reactions, how does the thylakoid lumen compare with the stroma?","opts":[
+ ["Lower H⁺ concentration; less acidic",0,"H⁺ is moved into the lumen, so it has more H⁺."],
+ ["Higher H⁺ concentration; more acidic",1,"H⁺ is moved from the stroma into the lumen, so the lumen is more acidic."],
+ ["Higher H⁺ concentration; less acidic",0,"More H⁺ means more acidic."],
+ ["The same H⁺ concentration, because H⁺ crosses freely",0,"A proton gradient builds up because H⁺ is pumped in and must return through ATP synthase."]]},
+{"ch":5,"p":"122","src":"new","q":"A chemical makes the thylakoid membrane leaky to H⁺ but does not affect the photosystems. What is the most likely effect?","opts":[
+ ["Electron flow continues, but ATP synthesis falls because the proton gradient leaks away",1,"ATP synthase is driven by H⁺ flowing through it; a leak lets the gradient run down without making ATP."],
+ ["ATP synthesis increases, because H⁺ leaves the lumen faster",0,"H⁺ that leaks out does not pass through ATP synthase, so it makes no ATP."],
+ ["Water splitting stops, because H⁺ can no longer be released into the lumen",0,"The leak removes H⁺ from the lumen; it does not block PSII from splitting water."],
+ ["Electrons start flowing backwards from photosystem I to photosystem II",0,"The leak affects protons, not the direction of electron flow."]]},
+{"ch":5,"p":"122","src":"new","q":"What is the making of ATP from the proton gradient across the thylakoid membrane called?","opts":[
+ ["Oxidative phosphorylation",0,"That is ATP synthesis driven by the mitochondrial electron transport chain."],
+ ["Substrate-level phosphorylation",0,"That makes ATP directly in an enzyme/substrate reaction, with no proton gradient."],
+ ["Photophosphorylation",1,"In the chloroplast, the light-driven proton gradient powers ATP synthase; this is photophosphorylation (chemiosmosis)."],
+ ["Carboxylation",0,"Carboxylation is the first step of the Calvin cycle, adding CO₂ to RuBP."]]},
+{"ch":6,"p":"123","src":"new","q":"In Figure 8.9, in what form does carbohydrate leave the Calvin cycle?","opts":[
+ ["As 6-carbon glucose",0,"The figure shows carbohydrate exiting as 3-carbon compounds."],
+ ["As 5-carbon RuBP",0,"RuBP is regenerated and stays in the cycle."],
+ ["As the unstable 6-carbon intermediate made by rubisco",0,"That intermediate immediately breaks into two PGA."],
+ ["As 3-carbon triose phosphates",1,"Carbohydrates exit as 3-carbon compounds after the reduction step."]]},
+{"ch":6,"p":"123","src":"new","q":"If the regeneration step of the Calvin cycle were blocked, what would happen?","opts":[
+ ["Triose phosphate would keep being exported at the normal rate indefinitely",0,"Without new RuBP, CO₂ fixation stops, so triose phosphate production stops too."],
+ ["Rubisco would attach CO₂ to PGA instead of RuBP",0,"Rubisco adds CO₂ to RuBP; it cannot use PGA instead."],
+ ["Carboxylation would stop once RuBP ran out, because CO₂ would have nothing to be added to",1,"RuBP is the CO₂ acceptor, and it must be rebuilt from triose phosphates to keep the cycle going."],
+ ["The light reactions would immediately stop releasing O₂",0,"The light reactions do not depend directly on RuBP."]]},
+{"ch":6,"p":"123","src":"new","q":"Which statement about what can leave the chloroplast is correct?","opts":[
+ ["Both triose phosphate and ATP are exported to the rest of the cell",0,"ATP made in the chloroplast stays in the chloroplast."],
+ ["Triose phosphate can be exported, but ATP made in the chloroplast stays inside",1,"Triose phosphate can be exported; chloroplast ATP is kept for carbon fixation, so plants also need mitochondria."],
+ ["ATP is exported to the cytosol, but triose phosphate must stay inside",0,"This is reversed."],
+ ["Neither can leave, so the cell relies only on starch",0,"Triose phosphate can be exported out of the chloroplast."]]},
+{"ch":7,"p":"124","src":"new","q":"In Figure 8.10, Hypothesis 2 for how two photosystems evolved proposes:","opts":[
+ ["A cell with PSII and a cell with PSI exchanged genetic material",0,"That is Hypothesis 1, horizontal gene transfer."],
+ ["A eukaryotic cell engulfed a cyanobacterium that had both photosystems",0,"That is endosymbiosis, which explains the chloroplast, not the origin of two photosystems."],
+ ["A mitochondrion developed thylakoid membranes",0,"Neither hypothesis involves mitochondria."],
+ ["A photosystem gene was duplicated, and the two copies diverged into PSI and PSII",1,"This is the duplication and divergence hypothesis."]]},
+{"ch":7,"p":"124","src":"new","q":"Which order of events in the evolution of photosynthesis matches the notes?","opts":[
+ ["A eukaryote engulfs a cyanobacterium; bacteria evolve two photosystems; the engulfed cell becomes a chloroplast; bacteria with a single photosystem appear",0,"Single-photosystem bacteria came first, and endosymbiosis came after cyanobacteria had both photosystems."],
+ ["Bacteria with a single photosystem; cyanobacteria with two photosystems use water as electron donor; a eukaryote engulfs a cyanobacterium; it becomes the chloroplast",1,"This follows the notes: one photosystem, then two in cyanobacteria, then endosymbiosis."],
+ ["Cyanobacteria with two photosystems; bacteria with a single photosystem; a eukaryote engulfs a cyanobacterium; it becomes the chloroplast",0,"Early photosynthetic bacteria had a single photosystem before two evolved."],
+ ["Bacteria with a single photosystem; a eukaryote engulfs one of them; the chloroplast develops a second photosystem; it starts using water",0,"The engulfed cyanobacterium already had both photosystems and used water."]]},
+{"ch":8,"p":"125","src":"new","q":"Which order follows the energy from one photon to stored starch?","opts":[
+ ["Electron flow makes ATP and NADPH; photon absorbed; energy reaches the reaction center; Calvin cycle makes triose phosphate; starch",0,"Light must be absorbed and reach the reaction center before electrons can flow."],
+ ["Photon absorbed; Calvin cycle makes triose phosphate; energy reaches the reaction center; electron flow makes ATP and NADPH; starch",0,"The Calvin cycle needs the ATP and NADPH from electron flow first."],
+ ["Photon absorbed by antenna chlorophyll; energy reaches the reaction center; electron flow makes ATP and NADPH; Calvin cycle makes triose phosphate; excess stored as starch",1,"Light capture comes first, then the Calvin cycle uses its products, and the excess is stored."],
+ ["Photon absorbed; energy reaches the reaction center; Calvin cycle makes ATP and NADPH; electron flow makes triose phosphate; starch",0,"Electron flow makes ATP and NADPH, and the Calvin cycle makes triose phosphate, not the other way round."]]}
+]

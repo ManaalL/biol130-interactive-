@@ -1,0 +1,76 @@
+{"facts":[
+ {"t":"Cell signalling = transferring information from outside the cell to obtain a response inside the cell.","p":"127","ch":0},
+ {"t":"Pneumococcus makes its peptide signal all the time. Low density: below threshold, DNA-uptake genes off. High density: peptide binds receptors, genes on (quorum sensing).","p":"127","ch":0},
+ {"t":"Epinephrine (adrenaline) is released by the adrenal glands and binds receptors on heart, lungs, stomach and kidneys.","p":"128","ch":0},
+ {"t":"Receptors are specific. The ligand-binding site works like an enzyme's active site, and binding causes a conformational change.","p":"129","ch":1},
+ {"t":"Same signal, different response: epinephrine makes heart muscle contract faster and harder but relaxes airway smooth muscle. Response depends on the cell's proteins and pathways.","p":"129","ch":1},
+ {"t":"Paracrine signals are small and water soluble, move by diffusion, and act within about 20 cells.","p":"130","ch":2},
+ {"t":"Paracrine and autocrine signalling are especially important in embryonic development.","p":"130","ch":2},
+ {"t":"Contact-dependent (juxtacrine): the signal is not released. A transmembrane protein on one cell binds a transmembrane receptor on the adjacent cell.","p":"130","ch":2},
+ {"t":"Nonpolar signals (steroids: estrogen, testosterone, cortisol) cross the membrane and bind receptors in the cytosol or nucleus, often turning genes on or off.","p":"131","ch":3},
+ {"t":"Polar signals cannot cross the membrane. They bind cell-surface receptors with extracellular, transmembrane and cytoplasmic domains.","p":"131","ch":3},
+ {"t":"Three groups of cell-surface receptor: GPCRs (the largest group), receptor kinases, ion channels.","p":"131","ch":3},
+ {"t":"G protein = α, β, γ. α binds GDP or GTP. β and γ stay together. GTP-bound = on, GDP-bound = off.","p":"132","ch":4},
+ {"t":"A GPCR is inactive until its ligand binds. Activation swaps GDP for GTP on α, and α separates from βγ to activate its target.","p":"132","ch":4},
+ {"t":"Adenylyl cyclase is a membrane enzyme that converts ATP into cAMP. cAMP (second messenger) activates protein kinase A (PKA).","p":"133","ch":5},
+ {"t":"As long as epinephrine is bound to the receptor, heart rate stays high.","p":"133","ch":5},
+ {"t":"Kinase: adds a phosphate from ATP (leaves ADP), switches the protein on. Phosphatase: removes the phosphate as Pi, switches it off.","p":"133","ch":5},
+ {"t":"A small amount of ligand gives a large response because the signal is amplified at three places.","p":"134","ch":6},
+ {"t":"Binding affinity = how tightly a receptor holds its ligand, which sets how long the ligand stays bound.","p":"135","ch":7},
+ {"t":"The G protein turns itself off: α hydrolyzes its own GTP to GDP and rejoins β and γ.","p":"135","ch":7},
+ {"t":"Cytosolic enzymes degrade cAMP to AMP (textbook name: phosphodiesterases).","p":"135","ch":7},
+ {"t":"Receptor kinase: ligand binds, receptors dimerize, each phosphorylates the other. The phosphates are binding sites for cytoplasmic signalling proteins.","p":"136","ch":8},
+ {"t":"Receptor kinase examples: limb bud formation and elongation, insulin signalling (glucose into the cytosol), wound healing.","p":"136","ch":8},
+ {"t":"Platelets release PDGF. Ras is a small G protein. The MAP kinase pathway ends when GDP replaces GTP on Ras.","p":"137","ch":8},
+ {"t":"Influx = ions flow into the cell. Efflux = ions flow out. Closed gate = inactive channel, open gate = active channel.","p":"138","ch":8}
+],
+"lists":[
+ {"title":"Four essential elements of cell communication","items":["Signalling cell","Signalling molecule","Receptor molecule","Responding cell"],"p":"127","ch":0},
+ {"title":"Four steps of cell signalling, in order","items":["Receptor activation: signal binds","Signal transduction: signal relayed into the cell","Cellular response: specific to the target cell","Signal termination: response stopped"],"p":"128","ch":1},
+ {"title":"Signalling by distance, longest to shortest","items":["Endocrine: hormones through the bloodstream, anywhere in the body","Paracrine: diffusion to neighbours, about 20 cells","Autocrine: the cell signals itself","Contact-dependent: cells must touch, signal not released"],"p":"130","ch":2},
+ {"title":"Epinephrine pathway in heart muscle, in order","items":["Epinephrine binds GPCR","GTP replaces GDP on α; α separates from βγ","α activates adenylyl cyclase","Adenylyl cyclase: ATP to cAMP","cAMP activates PKA","PKA phosphorylates heart proteins: heart rate up"],"p":"133","ch":5},
+ {"title":"Three amplification points (epinephrine)","items":["1. Each receptor activates multiple G proteins","2. Each adenylyl cyclase makes large amounts of cAMP","3. Each PKA phosphorylates multiple targets"],"p":"134","ch":6},
+ {"title":"Termination of the epinephrine signal","items":["Epinephrine leaves the receptor; receptor goes inactive","G protein hydrolyzes GTP to GDP; α rejoins βγ","Adenylyl cyclase inactivated; no more cAMP","cAMP degraded to AMP; no more PKA activated","Phosphatases dephosphorylate target proteins"],"p":"135","ch":7},
+ {"title":"PDGF / MAP kinase pathway, in order","items":["PDGF released by platelets binds PDGF receptor kinases","Receptors dimerize and phosphorylate each other","Ras swaps GDP for GTP","Kinase 1 → kinase 2 → kinase 3","Kinase 3 enters the nucleus; cell-division genes on","Ends when GDP replaces GTP on Ras"],"p":"137","ch":8},
+ {"title":"Three types of gated ion channel","items":["Ligand-gated: binding of a signalling molecule","Voltage-gated: change in voltage","Mechanically gated: force applied to the cell"],"p":"138","ch":8}
+],
+"pairs":[
+ {"a":"Paracrine","b":"Autocrine","diff":"Paracrine signals act on nearby neighbouring cells. Autocrine signals act back on the same cell that released them.","qs":[
+  {"q":"A cell releases a growth signal and divides in response to its own signal.","ans":"b"},
+  {"q":"A small signal diffuses to cells a few cell-widths away.","ans":"a"},
+  {"q":"The target cell is a different cell within about 20 cells.","ans":"a"}],"p":"130","ch":2},
+ {"a":"Endocrine","b":"Paracrine","diff":"Endocrine signals (hormones) travel in the bloodstream and can reach the whole body. Paracrine signals diffuse only a short distance.","qs":[
+  {"q":"Epinephrine from the adrenal glands reaches the heart.","ans":"a"},
+  {"q":"The signal moves by diffusion and is typically small and water soluble.","ans":"b"},
+  {"q":"The signal is made by endocrine cells and called a hormone.","ans":"a"}],"p":"130","ch":2},
+ {"a":"Intracellular receptor","b":"Cell-surface receptor","diff":"Nonpolar ligands cross the membrane and bind receptors in the cytosol or nucleus. Polar ligands cannot cross and bind transmembrane receptors.","qs":[
+  {"q":"Receptor for testosterone.","ans":"a"},
+  {"q":"Receptor for epinephrine on heart muscle.","ans":"b"},
+  {"q":"Has extracellular, transmembrane and cytoplasmic domains.","ans":"b"}],"p":"131","ch":3},
+ {"a":"G protein bound to GTP","b":"G protein bound to GDP","diff":"GTP-bound means active: α separates from βγ and activates its target. GDP-bound means inactive: all three subunits are joined.","qs":[
+  {"q":"α, β and γ are joined together.","ans":"b"},
+  {"q":"α binds and activates adenylyl cyclase.","ans":"a"},
+  {"q":"The state right after the α subunit hydrolyzes its GTP.","ans":"b"}],"p":"132","ch":4},
+ {"a":"Kinase","b":"Phosphatase","diff":"A kinase adds a phosphate (from ATP) and usually switches a protein on. A phosphatase removes the phosphate and switches it off.","qs":[
+  {"q":"PKA acting on heart muscle proteins.","ans":"a"},
+  {"q":"Releases Pi and leaves the protein inactive.","ans":"b"},
+  {"q":"Its action helps terminate the signal.","ans":"b"}],"p":"133","ch":5},
+ {"a":"Adenylyl cyclase","b":"Protein kinase A","diff":"Adenylyl cyclase is the membrane enzyme that makes cAMP from ATP. PKA is activated by cAMP and phosphorylates target proteins.","qs":[
+  {"q":"Activated directly by the GTP-bound α subunit.","ans":"a"},
+  {"q":"Activated by cAMP.","ans":"b"},
+  {"q":"Phosphorylates multiple protein targets (amplification 3).","ans":"b"}],"p":"133","ch":5},
+ {"a":"First messenger","b":"Second messenger","diff":"The first messenger is the ligand that binds the receptor outside the cell. The second messenger is a small molecule made inside that carries the signal on.","qs":[
+  {"q":"Epinephrine","ans":"a"},
+  {"q":"cAMP","ans":"b"}],"p":"133","ch":5},
+ {"a":"GPCR","b":"Receptor kinase","diff":"A GPCR activates a G protein (GDP swapped for GTP). A receptor kinase dimerizes and the two members phosphorylate each other.","qs":[
+  {"q":"PDGF receptor in wound healing.","ans":"b"},
+  {"q":"Epinephrine receptor on heart muscle.","ans":"a"},
+  {"q":"Insulin receptor.","ans":"b"},
+  {"q":"The largest group of cell-surface receptors.","ans":"a"}],"p":"136","ch":8},
+ {"a":"Ras","b":"Kinase 3 of the MAP kinase cascade","diff":"Ras is the small G protein at the start, switched on by GTP. Kinase 3 is the last kinase, which enters the nucleus to change gene expression.","qs":[
+  {"q":"Enters the nucleus and acts on transcription factors.","ans":"b"},
+  {"q":"Swapping its GTP back to GDP ends the pathway.","ans":"a"}],"p":"137","ch":8},
+ {"a":"Influx","b":"Efflux","diff":"Influx is ions moving into the cell. Efflux is ions moving out of the cell.","qs":[
+  {"q":"Na⁺ enters a cell through an open channel.","ans":"a"},
+  {"q":"K⁺ leaves a cell through an open channel.","ans":"b"}],"p":"138","ch":8}
+]}

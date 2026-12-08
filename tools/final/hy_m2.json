@@ -1,0 +1,422 @@
+{
+ "facts": [
+  {
+   "t": "Main elements of life: C, H, O, N, P.",
+   "p": "13",
+   "ch": 0
+  },
+  {
+   "t": "Nucleus = protons (+) and neutrons (neutral). Electrons (−) move in orbitals; max 2 electrons per orbital.",
+   "p": "13",
+   "ch": 0
+  },
+  {
+   "t": "Valence electrons (outermost orbitals) set how many bonds an atom can make.",
+   "p": "13",
+   "ch": 0
+  },
+  {
+   "t": "Covalent bonds share valence electrons: the strong bonds in biological systems.",
+   "p": "14",
+   "ch": 1
+  },
+  {
+   "t": "Unequal sharing = polar covalent (e.g. water: O is δ⁻, each H is δ⁺, bent shape). Equal sharing = nonpolar covalent.",
+   "p": "14",
+   "ch": 1
+  },
+  {
+   "t": "Ionic bond: a big electronegativity difference lets one atom steal an electron (NaCl: Na⁺ and Cl⁻).",
+   "p": "15",
+   "ch": 1
+  },
+  {
+   "t": "Cation = + (extra proton relative to electrons). Anion = − (extra electron relative to protons).",
+   "p": "15",
+   "ch": 1
+  },
+  {
+   "t": "NaCl dissolves: water O (δ⁻) faces Na⁺; water H (δ⁺) faces Cl⁻.",
+   "p": "15",
+   "ch": 2
+  },
+  {
+   "t": "Hydrogen bond: weak bond between an electronegative atom (O or N) and an H already covalently bonded to another atom.",
+   "p": "16",
+   "ch": 2
+  },
+  {
+   "t": "Water is the most abundant molecule in organisms and the universal solvent, because it is polar.",
+   "p": "16",
+   "ch": 2
+  },
+  {
+   "t": "pH = H⁺ concentration, 0 to 14. Pure water 7; below 7 acidic; above 7 basic. Blood is just above 7.",
+   "p": "17",
+   "ch": 3
+  },
+  {
+   "t": "Dry mass of the body: carbon 52%, oxygen 21.5%, nitrogen 8.5%, hydrogen 7.5%.",
+   "p": "18",
+   "ch": 4
+  },
+  {
+   "t": "Carbon forms four covalent bonds and builds chains and rings; in methane the bonds point to a tetrahedron's corners.",
+   "p": "18",
+   "ch": 4
+  },
+  {
+   "t": "Functional groups with N, O, P or S are polar. Methyl (–CH₃) is the nonpolar one.",
+   "p": "20",
+   "ch": 4
+  },
+  {
+   "t": "Amino is basic and + at cell pH; carboxyl is acidic and −; phosphate is −; sulfhydryl forms S–S bonds (cysteine).",
+   "p": "20",
+   "ch": 4
+  },
+  {
+   "t": "Condensation = making the chain (releases H₂O, needs energy). Hydrolysis = breaking the chain (adds H₂O, releases energy).",
+   "p": "19",
+   "ch": 5
+  },
+  {
+   "t": "Amino acid: α carbon bonded to carboxyl, amino, H and an R group; the R group makes each one different.",
+   "p": "21",
+   "ch": 6
+  },
+  {
+   "t": "Zwitterion at pH 7.4: amino group +, carboxyl group −. Peptide bond joins carboxyl C to amino N, releasing H₂O.",
+   "p": "22",
+   "ch": 6
+  },
+  {
+   "t": "Nucleotide = base + 5-carbon sugar + phosphate(s). Nucleoside = base + sugar only.",
+   "p": "23",
+   "ch": 7
+  },
+  {
+   "t": "Purines (double ring): A, G. Pyrimidines (single ring): C, T, U.",
+   "p": "23",
+   "ch": 7
+  },
+  {
+   "t": "DNA: deoxyribose (H on 2′), bases A G C T. RNA: ribose (OH on 2′), bases A G C U.",
+   "p": "24",
+   "ch": 7
+  },
+  {
+   "t": "Phosphodiester bond: phosphate to 3′-OH of the next sugar; chains are built 5′ → 3′, new nucleotides go on the 3′ end.",
+   "p": "25",
+   "ch": 7
+  },
+  {
+   "t": "Six-carbon sugars are all C₆H₁₂O₆ isomers. Glucose C1 bonds to the O on C5 to make the ring.",
+   "p": "27",
+   "ch": 8
+  },
+  {
+   "t": "Glycosidic bond: from C1 of one sugar to an –OH on another; releases H₂O. Sucrose = glucose + fructose.",
+   "p": "27",
+   "ch": 8
+  },
+  {
+   "t": "Lipids are NOT polymers; they're grouped because they are hydrophobic.",
+   "p": "29",
+   "ch": 9
+  }
+ ],
+ "lists": [
+  {
+   "title": "Four biological molecules: monomer and bond",
+   "items": [
+    "Proteins: amino acids, peptide bonds",
+    "Nucleic acids: nucleotides, phosphodiester bonds",
+    "Carbohydrates: monosaccharides, glycosidic bonds",
+    "Lipids: not polymers (glycerol + fatty acids in triacylglycerol)"
+   ],
+   "p": "19",
+   "ch": 5
+  },
+  {
+   "title": "Functional groups (Table 2.1)",
+   "items": [
+    "Amino –NH₂: polar, base, +",
+    "Amide –C(=O)NH–: polar",
+    "Carboxyl –COOH: polar, acid, −",
+    "Carbonyl >C=O: polar",
+    "Hydroxyl –OH: polar",
+    "Sulfhydryl –SH: polar, S–S bonds",
+    "Methyl –CH₃: nonpolar",
+    "Phosphate –OPO₃H₂: polar, −"
+   ],
+   "p": "20",
+   "ch": 4
+  },
+  {
+   "title": "Six protein functions",
+   "items": [
+    "Enzymes (catalysts)",
+    "Transport",
+    "Cell signalling and regulation",
+    "Movement",
+    "Support",
+    "Defense (antibodies, complement)"
+   ],
+   "p": "21",
+   "ch": 6
+  },
+  {
+   "title": "Four nucleotide functions",
+   "items": [
+    "Monomers of DNA and RNA",
+    "Signal molecules (cAMP)",
+    "Energy transfer (ATP → ADP + Pᵢ + energy)",
+    "Coenzymes/cofactors (NAD)"
+   ],
+   "p": "24",
+   "ch": 7
+  },
+  {
+   "title": "Carbohydrates by size",
+   "items": [
+    "Monosaccharide: one (glucose, galactose, fructose)",
+    "Disaccharide: two (sucrose)",
+    "Oligosaccharide: a few (on glycoproteins, glycolipids)",
+    "Polysaccharide: many (starch, glycogen, cellulose)"
+   ],
+   "p": "27",
+   "ch": 8
+  },
+  {
+   "title": "Three kinds of lipid and their jobs",
+   "items": [
+    "Triacylglycerol: energy storage (fats, oils)",
+    "Steroids: cholesterol in animal membranes, precursor of steroid hormones",
+    "Phospholipids: major component of membranes"
+   ],
+   "p": "29",
+   "ch": 9
+  },
+  {
+   "title": "pH examples, acidic to basic",
+   "items": [
+    "Battery acid 0",
+    "Stomach fluid 1–2",
+    "Lemon juice 2",
+    "Black coffee 5",
+    "Pure water 7",
+    "Human blood just above 7",
+    "Seawater 8",
+    "Ammonia 11",
+    "Bleach 12–13"
+   ],
+   "p": "17",
+   "ch": 3
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Polar covalent",
+   "b": "Nonpolar covalent",
+   "diff": "Polar covalent bonds share electrons unequally because one atom is more electronegative. Nonpolar covalent bonds share them equally between atoms of the same or nearly the same electronegativity.",
+   "qs": [
+    {
+     "q": "The O–H bonds in water.",
+     "ans": "a"
+    },
+    {
+     "q": "The H–H bond in hydrogen gas.",
+     "ans": "b"
+    },
+    {
+     "q": "One atom ends up with a slight negative charge (δ⁻).",
+     "ans": "a"
+    }
+   ],
+   "p": "14",
+   "ch": 1
+  },
+  {
+   "a": "Cation",
+   "b": "Anion",
+   "diff": "A cation is positive: it has an extra proton relative to its electrons. An anion is negative: it has an extra electron relative to its protons.",
+   "qs": [
+    {
+     "q": "Na⁺",
+     "ans": "a"
+    },
+    {
+     "q": "Cl⁻",
+     "ans": "b"
+    },
+    {
+     "q": "Surrounded by water hydrogens (δ⁺) when salt dissolves.",
+     "ans": "b"
+    }
+   ],
+   "p": "15",
+   "ch": 1
+  },
+  {
+   "a": "Hydrophilic",
+   "b": "Hydrophobic",
+   "diff": "Hydrophilic (water loving) molecules are polar or charged and attracted to water. Hydrophobic (water fearing) molecules are nonpolar, are not attracted to water, and clump together in it.",
+   "qs": [
+    {
+     "q": "The fatty acid tails of a phospholipid.",
+     "ans": "b"
+    },
+    {
+     "q": "A molecule with many –OH groups.",
+     "ans": "a"
+    },
+    {
+     "q": "Gets excluded from water and clumps.",
+     "ans": "b"
+    }
+   ],
+   "p": "16",
+   "ch": 2
+  },
+  {
+   "a": "Condensation",
+   "b": "Hydrolysis",
+   "diff": "Condensation makes the chain: it joins monomers, releases water and needs energy. Hydrolysis breaks the chain: it inserts water across a bond and releases energy.",
+   "qs": [
+    {
+     "q": "Forming a peptide bond.",
+     "ans": "a"
+    },
+    {
+     "q": "Splitting sucrose into glucose and fructose.",
+     "ans": "b"
+    },
+    {
+     "q": "Releases energy.",
+     "ans": "b"
+    }
+   ],
+   "p": "19",
+   "ch": 5
+  },
+  {
+   "a": "Purine",
+   "b": "Pyrimidine",
+   "diff": "Purines have a double ring: adenine and guanine. Pyrimidines have a single ring: cytosine, thymine and uracil.",
+   "qs": [
+    {
+     "q": "Guanine",
+     "ans": "a"
+    },
+    {
+     "q": "Uracil",
+     "ans": "b"
+    },
+    {
+     "q": "Single ring.",
+     "ans": "b"
+    }
+   ],
+   "p": "23",
+   "ch": 7
+  },
+  {
+   "a": "Nucleotide",
+   "b": "Nucleoside",
+   "diff": "A nucleotide has three parts: base, sugar and phosphate. A nucleoside has just base and sugar, no phosphate.",
+   "qs": [
+    {
+     "q": "Adenosine (adenine + ribose).",
+     "ans": "b"
+    },
+    {
+     "q": "ATP",
+     "ans": "a"
+    },
+    {
+     "q": "The monomer of DNA.",
+     "ans": "a"
+    }
+   ],
+   "p": "24",
+   "ch": 7
+  },
+  {
+   "a": "DNA",
+   "b": "RNA",
+   "diff": "DNA has deoxyribose (only H on the 2′ carbon) and uses thymine. RNA has ribose (OH on the 2′ carbon) and uses uracil.",
+   "qs": [
+    {
+     "q": "Contains uracil.",
+     "ans": "b"
+    },
+    {
+     "q": "The genetic material of all cellular organisms.",
+     "ans": "a"
+    },
+    {
+     "q": "Has an OH on the 2′ carbon of its sugar.",
+     "ans": "b"
+    }
+   ],
+   "p": "23",
+   "ch": 7
+  },
+  {
+   "a": "Glycosidic bond",
+   "b": "Phosphodiester bond",
+   "diff": "A glycosidic bond links two sugars (C1 of one to an –OH of another). A phosphodiester bond links nucleotides through a phosphate to the 3′-OH of the next sugar.",
+   "qs": [
+    {
+     "q": "Holds sucrose together.",
+     "ans": "a"
+    },
+    {
+     "q": "Forms the backbone of a DNA strand.",
+     "ans": "b"
+    }
+   ],
+   "p": "27",
+   "ch": 8
+  },
+  {
+   "a": "Saturated fatty acid",
+   "b": "Unsaturated fatty acid",
+   "diff": "Saturated fatty acids have no C=C double bonds and a straight chain. Unsaturated ones have one or more C=C double bonds that kink the chain.",
+   "qs": [
+    {
+     "q": "Palmitic acid, 16 carbons, no double bonds.",
+     "ans": "a"
+    },
+    {
+     "q": "Palmitoleic acid, with one C=C.",
+     "ans": "b"
+    },
+    {
+     "q": "The kinked tail of phosphatidylcholine.",
+     "ans": "b"
+    }
+   ],
+   "p": "29",
+   "ch": 9
+  },
+  {
+   "a": "Starch and glycogen",
+   "b": "Cellulose",
+   "diff": "Starch (plants) and glycogen (attached to a central protein) are branched glucose polymers for long-term energy storage. Cellulose is the structural polysaccharide in plants.",
+   "qs": [
+    {
+     "q": "Stored in potatoes, wheat and corn.",
+     "ans": "a"
+    },
+    {
+     "q": "Gives plants structural support.",
+     "ans": "b"
+    }
+   ],
+   "p": "27",
+   "ch": 8
+  }
+ ]
+}

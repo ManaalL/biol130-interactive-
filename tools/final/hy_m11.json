@@ -1,0 +1,432 @@
+{
+ "facts": [
+  {
+   "t": "Two requirements of division: each daughter gets ALL the parent's genetic material, and the parent is big enough that each daughter gets adequate cytoplasm.",
+   "p": "159",
+   "ch": 0
+  },
+  {
+   "t": "Prokaryotes divide by binary fission; eukaryotes by mitotic cell division (mitosis + cytokinesis) as part of the cell cycle.",
+   "p": "159",
+   "ch": 0
+  },
+  {
+   "t": "Binary fission: circular DNA is attached to the inner membrane; the attachment sites separate as the cell elongates; constriction at about twice original size.",
+   "p": "160",
+   "ch": 0
+  },
+  {
+   "t": "Interphase = G₁ + S + G₂, about 10–14 hours. M phase = mitosis + cytokinesis.",
+   "p": "162",
+   "ch": 1
+  },
+  {
+   "t": "G₀: cells not actively dividing, no preparation for division (e.g. liver cells). Branches off G₁.",
+   "p": "162",
+   "ch": 1
+  },
+  {
+   "t": "Semiconservative: each new DNA molecule = one old parental (template) strand + one new daughter strand.",
+   "p": "163",
+   "ch": 2
+  },
+  {
+   "t": "Topoisomerase II works upstream of the fork and relieves supercoiling caused by unwinding.",
+   "p": "164",
+   "ch": 3
+  },
+  {
+   "t": "DNA polymerase needs dATP, dTTP, dGTP, dCTP, a DNA template, and a primer with a 3′-OH. It works only 5′ to 3′.",
+   "p": "165",
+   "ch": 3
+  },
+  {
+   "t": "Adding a nucleotide: the 3′-OH of the growing strand attacks the incoming nucleotide's high-energy phosphate bond; pyrophosphate is released.",
+   "p": "165",
+   "ch": 3
+  },
+  {
+   "t": "Leading strand: 3′ end toward the fork, continuous. Lagging strand: 3′ end away from the fork, Okazaki fragments.",
+   "p": "166",
+   "ch": 4
+  },
+  {
+   "t": "Primase (an RNA polymerase) lays the RNA primer; a different DNA polymerase replaces it with DNA; DNA ligase seals the backbone.",
+   "p": "167",
+   "ch": 4
+  },
+  {
+   "t": "Trombone model: the lagging strand template loops so both strands are made at the same time.",
+   "p": "167",
+   "ch": 4
+  },
+  {
+   "t": "Proofreading: DNA polymerase detects mispairing in hydrogen bond formation, cleaves out the wrong nucleotide, inserts the right one.",
+   "p": "168",
+   "ch": 4
+  },
+  {
+   "t": "Circular DNA (most bacteria, mitochondria, chloroplasts): one origin, two forks that meet and fuse on the opposite side.",
+   "p": "169",
+   "ch": 5
+  },
+  {
+   "t": "Linear eukaryotic DNA: many origins, each a replication bubble with two forks; ligase seals where bubbles meet.",
+   "p": "170",
+   "ch": 5
+  },
+  {
+   "t": "End problem: the last lagging-strand primer sits about 100 nucleotides from the 3′ end, so one strand shortens every round.",
+   "p": "170",
+   "ch": 6
+  },
+  {
+   "t": "Human telomere: 5′-TTAGGG-3′ repeated 1500–3000 times at each end.",
+   "p": "171",
+   "ch": 6
+  },
+  {
+   "t": "Telomerase: ribonucleoprotein with its own RNA template, reverse transcriptase (RNA → DNA). Active in stem and germ cells, inactive in adult somatic cells.",
+   "p": "171",
+   "ch": 6
+  },
+  {
+   "t": "Hayflick limit: adult somatic cells divide about 50 times before telomeres are too short.",
+   "p": "171",
+   "ch": 6
+  },
+  {
+   "t": "Nucleosome fiber (10 nm) = DNA wrapped around histones H2A, H2B, H3, H4. Fully condensed chromatid = 1400 nm.",
+   "p": "172",
+   "ch": 7
+  },
+  {
+   "t": "Sister chromatids are made in S phase and held together at the centromere. Chromosomes are visible only in cells about to divide.",
+   "p": "172",
+   "ch": 7
+  },
+  {
+   "t": "Centrosomes are the microtubule-organizing centres of animal cells; plant cells build spindles without centrosomes.",
+   "p": "173",
+   "ch": 8
+  },
+  {
+   "t": "Mitosis is an equational division: two nuclei, each with the same chromosome number as the parent.",
+   "p": "174",
+   "ch": 8
+  },
+  {
+   "t": "CDKs are always present but active only bound to a cyclin; cyclin levels rise and fall, peaking just before mitosis.",
+   "p": "176",
+   "ch": 9
+  },
+  {
+   "t": "p53, the guardian of the genome: DNA damage → kinase phosphorylates p53 → inhibitor of G₁/S cyclin-CDK → arrest for repair. Unrepaired → more Bax, less Bcl-2 → Bax/Bax dimers → apoptosis.",
+   "p": "178",
+   "ch": 9
+  }
+ ],
+ "lists": [
+  {
+   "title": "Eukaryotic cell cycle phases, in order",
+   "items": [
+    "G₁: growth, more protein, regulatory proteins made",
+    "S: DNA replicated",
+    "G₂: prepares for M phase",
+    "M: mitosis then cytokinesis",
+    "G₀: off G₁, not dividing (e.g. liver)"
+   ],
+   "p": "162",
+   "ch": 1
+  },
+  {
+   "title": "Making one Okazaki fragment, in order",
+   "items": [
+    "Primase lays an RNA primer",
+    "DNA polymerase extends the primer until it hits the fragment ahead",
+    "A different DNA polymerase replaces the primer with DNA",
+    "DNA ligase seals the backbone"
+   ],
+   "p": "167",
+   "ch": 4
+  },
+  {
+   "title": "Six levels of DNA packing (Figure 11.17)",
+   "items": [
+    "DNA molecule, 2 nm",
+    "Nucleosome fiber, 10 nm",
+    "Chromatin fiber, 30 nm",
+    "Coiled chromatin fiber, 300 nm",
+    "Coiled coil, 700 nm",
+    "Condensed chromatid, 1400 nm"
+   ],
+   "p": "172",
+   "ch": 7
+  },
+  {
+   "title": "Five stages of mitosis and their hallmarks",
+   "items": [
+    "Prophase: chromosomes visible, spindle forms, centrosomes move to poles",
+    "Prometaphase: nuclear membrane breaks down, microtubules attach at kinetochores",
+    "Metaphase: chromosomes at the metaphase plate",
+    "Anaphase: centromeres divide, chromatids pulled to opposite poles",
+    "Telophase: spindle breaks down, nuclear envelopes re-form, chromosomes decondense"
+   ],
+   "p": "173",
+   "ch": 8
+  },
+  {
+   "title": "Cytokinesis: animal vs plant",
+   "items": [
+    "Animal: contractile ring of actin at the equator pinches the cell",
+    "Plant: phragmoplast of overlapping microtubules guides wall vesicles to the middle",
+    "Plant: vesicles fuse into a cell plate, which fuses with the old wall"
+   ],
+   "p": "175",
+   "ch": 8
+  },
+  {
+   "title": "Cyclin-CDK complexes by phase",
+   "items": [
+    "G₁: cyclin D and E–CDKs prepare for DNA synthesis (e.g. DNA polymerase expressed)",
+    "S: cyclin A–CDK starts DNA synthesis and stops re-replication",
+    "G₂ into M: cyclin B–CDK starts mitosis (envelope breakdown, spindle)"
+   ],
+   "p": "177",
+   "ch": 9
+  },
+  {
+   "title": "Three cell cycle checkpoints",
+   "items": [
+    "DNA damage checkpoint: in G₁, before S. Is the DNA damaged?",
+    "DNA replication checkpoint: end of G₂. Is all DNA replicated?",
+    "Spindle assembly checkpoint: before anaphase. Are all chromosomes attached?"
+   ],
+   "p": "177",
+   "ch": 9
+  },
+  {
+   "title": "Multiple mutation model (Figure 11.29)",
+   "items": [
+    "First tumour suppressor inactivated",
+    "Oncogene activated: benign",
+    "Second tumour suppressor inactivated: malignant",
+    "Third tumour suppressor inactivated: metastatic"
+   ],
+   "p": "180",
+   "ch": 10
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Leading strand",
+   "b": "Lagging strand",
+   "diff": "The leading strand has its 3′ end toward the fork and is made continuously. The lagging strand has its 3′ end away from the fork and is made in Okazaki fragments.",
+   "qs": [
+    {
+     "q": "Made in short pieces called Okazaki fragments.",
+     "ans": "b"
+    },
+    {
+     "q": "Its 3′ end points toward the replication fork.",
+     "ans": "a"
+    },
+    {
+     "q": "Needs a new RNA primer at intervals as the fork opens.",
+     "ans": "b"
+    }
+   ],
+   "p": "166",
+   "ch": 4
+  },
+  {
+   "a": "Helicase",
+   "b": "Topoisomerase II",
+   "diff": "Helicase unwinds the double helix at the fork. Topoisomerase II works ahead of the fork and relieves the supercoiling that unwinding causes.",
+   "qs": [
+    {
+     "q": "Blocked: the DNA ahead of the fork becomes overwound.",
+     "ans": "b"
+    },
+    {
+     "q": "Blocked: no single-stranded template is exposed for DNA polymerase.",
+     "ans": "a"
+    }
+   ],
+   "p": "164",
+   "ch": 3
+  },
+  {
+   "a": "Primase",
+   "b": "DNA ligase",
+   "diff": "Primase starts each fragment by making a short RNA primer. Ligase finishes by sealing the sugar-phosphate backbone between fragments.",
+   "qs": [
+    {
+     "q": "Makes a short piece of RNA complementary to the template.",
+     "ans": "a"
+    },
+    {
+     "q": "Seals the gap where two replication bubbles meet.",
+     "ans": "b"
+    },
+    {
+     "q": "Acts last on each Okazaki fragment.",
+     "ans": "b"
+    }
+   ],
+   "p": "167",
+   "ch": 4
+  },
+  {
+   "a": "Bacterial (circular) replication",
+   "b": "Eukaryotic (linear) replication",
+   "diff": "Circular DNA has one origin and two forks that meet on the far side. Linear DNA has many origins making replication bubbles, and its ends shorten each round.",
+   "qs": [
+    {
+     "q": "Many origins, each opening a replication bubble.",
+     "ans": "b"
+    },
+    {
+     "q": "The two forks meet and fuse on the opposite side.",
+     "ans": "a"
+    },
+    {
+     "q": "Needs telomeres to protect against shortening.",
+     "ans": "b"
+    },
+    {
+     "q": "How mitochondrial DNA is replicated.",
+     "ans": "a"
+    }
+   ],
+   "p": "169",
+   "ch": 5
+  },
+  {
+   "a": "Telomere",
+   "b": "Telomerase",
+   "diff": "A telomere is the DNA at a chromosome end (5′-TTAGGG-3′ repeats). Telomerase is the enzyme that extends it using its own RNA template.",
+   "qs": [
+    {
+     "q": "Has reverse transcriptase activity.",
+     "ans": "b"
+    },
+    {
+     "q": "5′-TTAGGG-3′ repeated 1500–3000 times in humans.",
+     "ans": "a"
+    },
+    {
+     "q": "Inactive in adult somatic cells.",
+     "ans": "b"
+    }
+   ],
+   "p": "171",
+   "ch": 6
+  },
+  {
+   "a": "Sister chromatids",
+   "b": "Homologous chromosomes",
+   "diff": "Sister chromatids are identical copies of one chromosome, made in S phase and joined at the centromere. Homologous chromosomes are two different chromosomes, one from each parent, carrying the same genes.",
+   "qs": [
+    {
+     "q": "Joined at the centromere after S phase.",
+     "ans": "a"
+    },
+    {
+     "q": "One inherited from each parent.",
+     "ans": "b"
+    },
+    {
+     "q": "Pulled apart to opposite poles in anaphase of mitosis.",
+     "ans": "a"
+    }
+   ],
+   "p": "172",
+   "ch": 7
+  },
+  {
+   "a": "Mitosis",
+   "b": "Cytokinesis",
+   "diff": "Mitosis divides the nucleus by separating the replicated chromosomes. Cytokinesis divides the cytoplasm into two daughter cells.",
+   "qs": [
+    {
+     "q": "A contractile ring pinches the cell in two.",
+     "ans": "b"
+    },
+    {
+     "q": "Sister chromatids move to opposite poles.",
+     "ans": "a"
+    },
+    {
+     "q": "A cell plate forms in a plant cell.",
+     "ans": "b"
+    }
+   ],
+   "p": "173",
+   "ch": 8
+  },
+  {
+   "a": "Cyclin",
+   "b": "CDK",
+   "diff": "Cyclins are regulatory subunits whose levels rise and fall and which are degraded after use. CDKs are always present kinases, active only when bound to a cyclin.",
+   "qs": [
+    {
+     "q": "Always present in the cell.",
+     "ans": "b"
+    },
+    {
+     "q": "Its level peaks just before mitosis, then drops sharply.",
+     "ans": "a"
+    },
+    {
+     "q": "Phosphorylates target proteins that drive the cycle.",
+     "ans": "b"
+    }
+   ],
+   "p": "176",
+   "ch": 9
+  },
+  {
+   "a": "Bax",
+   "b": "Bcl-2",
+   "diff": "Bax is pro-apoptotic; Bax/Bax dimers trigger apoptosis. Bcl-2 is anti-apoptotic; phosphorylated p53 represses its gene.",
+   "qs": [
+    {
+     "q": "Phosphorylated p53 stimulates transcription of its gene.",
+     "ans": "a"
+    },
+    {
+     "q": "Inhibits cell death.",
+     "ans": "b"
+    },
+    {
+     "q": "Dimers of it with itself activate apoptosis.",
+     "ans": "a"
+    }
+   ],
+   "p": "179",
+   "ch": 10
+  },
+  {
+   "a": "Proto-oncogene",
+   "b": "Tumour suppressor gene",
+   "diff": "Proto-oncogenes are normal genes that promote division and can mutate into oncogenes. Tumour suppressor genes, such as p53, inhibit division.",
+   "qs": [
+    {
+     "q": "p53 is an example.",
+     "ans": "b"
+    },
+    {
+     "q": "A mutation can turn it into an oncogene.",
+     "ans": "a"
+    },
+    {
+     "q": "Losing both copies removes a brake on division.",
+     "ans": "b"
+    }
+   ],
+   "p": "180",
+   "ch": 10
+  }
+ ]
+}
