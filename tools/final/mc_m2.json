@@ -16,7 +16,7 @@
     "Inside one water molecule, O and H are joined by polar covalent bonds; hydrogen bonds are between molecules."
    ],
    [
-    "Covalent bonds share valence electrons and are the strong bonds in biological systems; hydrogen bonds are weak.",
+    "Covalent bonds share valence electrons and are strong; hydrogen bonds are weak attractions.",
     1,
     "Matches the notes on covalent (strong) and hydrogen (weak) bonds."
    ],
@@ -62,12 +62,12 @@
   "q": "When chlorine takes an electron from sodium, which statement is correct?",
   "opts": [
    [
-    "Na⁺ is a cation with one more proton than electrons; Cl⁻ is an anion with one more electron than protons.",
+    "Na⁺ is a cation (extra proton relative to electrons); Cl⁻ is an anion (extra electron).",
     1,
     "A cation has an extra proton relative to its electrons; an anion has an extra electron."
    ],
    [
-    "Na⁺ is an anion and Cl⁻ is a cation.",
+    "Na⁺ is an anion because it lost an electron, and Cl⁻ is a cation.",
     0,
     "Positive ions are cations and negative ions are anions."
    ],
@@ -118,22 +118,22 @@
   "q": "Oil droplets in water clump together and exclude water. What best explains this?",
   "opts": [
    [
-    "The oil molecules form hydrogen bonds with each other.",
+    "The nonpolar oil molecules form hydrogen bonds with one another.",
     0,
     "Nonpolar oil molecules cannot form hydrogen bonds."
    ],
    [
-    "Water molecules hydrogen-bond to each other and cannot attract nonpolar molecules, so the nonpolar molecules are pushed together.",
+    "Water molecules hydrogen-bond to each other and push the nonpolar oil molecules together.",
     1,
     "Nonpolar molecules are hydrophobic; water excludes them and they clump."
    ],
    [
-    "The oil molecules form ionic bonds with each other.",
+    "The oil molecules form ionic bonds with each other through their charges.",
     0,
     "Oil is nonpolar and carries no charges for ionic bonding."
    ],
    [
-    "Water gives the oil molecules a negative charge so they repel the water.",
+    "Water gives the oil molecules a negative charge, so they repel the water.",
     0,
     "Water does not charge nonpolar molecules; they simply cannot interact with it."
    ]
@@ -258,7 +258,7 @@
   "q": "Why do phospholipids arrange into bilayers in water?",
   "opts": [
    [
-    "They are polymers of fatty acids that link end to end into sheets.",
+    "They are polymers of fatty acids that link end to end into flat sheets.",
     0,
     "Lipids are not polymers."
    ],
@@ -273,7 +273,7 @@
     "Hydrophilic heads contact water; hydrophobic tails are shielded inside the bilayer."
    ],
    [
-    "Their heads are nonpolar, so they cluster together away from water.",
+    "Their phosphate heads are nonpolar, so they cluster together away from water.",
     0,
     "The phosphate head is polar and hydrophilic."
    ]
@@ -286,7 +286,7 @@
   "q": "A phosphodiester bond in a DNA strand links:",
   "opts": [
    [
-    "The base of one nucleotide to the base of the next",
+    "The nitrogenous base of one nucleotide to the base of the next one",
     0,
     "Bases are not joined along the backbone; the sugar and phosphate form it."
    ],
@@ -296,12 +296,12 @@
     "This 3′–O–P–O–5′ linkage forms the backbone and sets the strand's direction."
    ],
    [
-    "The 2′-OH of one sugar to the phosphate of the next",
+    "The 2′-OH of one sugar to the phosphate group of the next nucleotide",
     0,
     "The link uses the 3′-OH; DNA has no 2′-OH at all."
    ],
    [
-    "The 1′ carbon of one sugar to the 4′ carbon of the next",
+    "The 1′ carbon of one sugar to the 4′ carbon of the next sugar",
     0,
     "The 1′ carbon holds the base; sugars connect through a phosphate."
    ]
@@ -375,7 +375,7 @@
     "Oxygen is the more electronegative atom."
    ],
    [
-    "Oxygen carries a slight negative charge and each hydrogen a slight positive charge, in a bent shape.",
+    "Oxygen is slightly negative and each hydrogen slightly positive, giving a bent shape.",
     1,
     "Unequal sharing makes O δ⁻ and each H δ⁺, giving an angular shape."
    ],
@@ -426,12 +426,12 @@
   "q": "Water is called the universal solvent because:",
   "opts": [
    [
-    "It is nonpolar, so it mixes easily with oils and fats.",
+    "It is nonpolar, so it mixes easily with oils, fats and other lipids.",
     0,
     "Water is polar and does not mix with oils."
    ],
    [
-    "It forms covalent bonds with every molecule dissolved in it.",
+    "It forms new covalent bonds with every molecule dissolved in it.",
     0,
     "Dissolving involves attractions between charges, not new covalent bonds."
    ],
@@ -441,7 +441,7 @@
     "The notes link water's polarity to its role as the universal solvent."
    ],
    [
-    "It carries an overall negative charge that attracts all cations.",
+    "It carries an overall negative charge that attracts every cation.",
     0,
     "Water is neutral overall; it has partial charges on O and H."
    ]
@@ -772,7 +772,7 @@
     "Both are six-carbon sugars with the same formula."
    ],
    [
-    "They differ in configuration at carbon 4, which makes them functionally different.",
+    "They are isomers that differ in configuration at carbon 4.",
     1,
     "They are isomers; galactose differs from glucose at carbon 4."
    ],

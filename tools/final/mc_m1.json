@@ -6,7 +6,7 @@
   "q": "Which statement correctly contrasts what Hooke and Leeuwenhoek observed?",
   "opts": [
    [
-    "Hooke described the chambers of cork as \"cells\"; Leeuwenhoek saw living \"animalcules\" in pond water.",
+    "Hooke saw empty walls of dead cork cells; Leeuwenhoek saw living animalcules in pond water.",
     1,
     "Hooke (1665) saw the empty walls of dead cork cells; Leeuwenhoek (1673–1700) saw living organisms in pond water."
    ],
@@ -174,7 +174,7 @@
   "q": "Which statement correctly compares prokaryotic and eukaryotic cells?",
   "opts": [
    [
-    "Prokaryotes have a nucleus but lack a plasma membrane.",
+    "Prokaryotes have a membrane-bound nucleus but lack a plasma membrane around the cytoplasm.",
     0,
     "Prokaryotes have a plasma membrane but no nucleus."
    ],
@@ -184,7 +184,7 @@
     "Ribosomes and a membrane are shared; the nucleus and membrane-bound organelles are eukaryotic."
    ],
    [
-    "Eukaryotes keep a single circular chromosome in a nucleoid region.",
+    "Eukaryotes keep their DNA as a single circular chromosome folded in a nucleoid region.",
     0,
     "The circular chromosome in a nucleoid is the prokaryotic arrangement."
    ],
@@ -235,17 +235,17 @@
     "Rough ER ribosomes make it, the ER passes it in vesicles to the Golgi, which sorts it out to the membrane."
    ],
    [
-    "Golgi apparatus → rough ER → ribosome → vesicle → plasma membrane",
+    "Golgi apparatus → vesicle → rough ER → ribosome → vesicle → plasma membrane",
     0,
     "Proteins are made on ribosomes first; the Golgi comes after the ER."
    ],
    [
-    "Ribosome → Golgi apparatus → ER → lysosome → plasma membrane",
+    "Ribosome → Golgi apparatus → vesicle → ER → lysosome → plasma membrane",
     0,
     "The ER comes before the Golgi, and a secreted protein is not routed through a lysosome."
    ],
    [
-    "Nucleus → smooth ER → mitochondrion → plasma membrane",
+    "Nucleus → smooth ER → vesicle → mitochondrion → plasma membrane",
     0,
     "Proteins are not made in the nucleus, and mitochondria are not on the secretory route."
    ]
@@ -286,22 +286,22 @@
   "q": "Why can research on a model organism such as yeast tell us about human cells?",
   "opts": [
    [
-    "Yeast is a prokaryote, so its cells are simpler versions of human cells.",
+    "Yeast is a prokaryote, so its cells are smaller, simpler versions of human cells.",
     0,
     "Yeast is a eukaryote (a fungus)."
    ],
    [
-    "All cells share basic properties, so processes studied in a simpler species often work the same way in humans.",
+    "All cells share basic properties, so processes found in a simpler species often apply to humans.",
     1,
     "Model organisms are non-human species used to understand biology because cells share core features."
    ],
    [
-    "Model organisms are human cell lines grown in the lab.",
+    "Model organisms are human cell lines grown in the lab instead of whole species.",
     0,
     "Model organisms are non-human species."
    ],
    [
-    "Model organisms are chosen because their cells have no walls, just like human cells.",
+    "They are chosen because their cells have no cell walls, just like human cells.",
     0,
     "Yeast, E. coli and Arabidopsis all have cell walls."
    ]
@@ -678,12 +678,12 @@
   "q": "Which statement about fungi and plants is correct?",
   "opts": [
    [
-    "Both are autotrophs that use chloroplasts.",
+    "Both are autotrophs that use chloroplasts to make sugars from sunlight.",
     0,
     "Fungi are heterotrophs and have no chloroplasts."
    ],
    [
-    "Fungi lack cell walls, like animal cells.",
+    "Fungi lack cell walls entirely, just like animal cells do.",
     0,
     "Fungi have cell walls containing chitin."
    ],
