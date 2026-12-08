@@ -6,7 +6,7 @@
 ["It joins the amino groups of two adjacent amino acids, which leaves a free carboxyl group at each end of the chain.",0,"A peptide bond links a carboxyl group to an amino group, so the chain has one N-terminus and one C-terminus."]]},
 
 {"ch":3,"p":"73","src":"review","q":"In an α helix, the hydrogen bonds that stabilize the structure form between:","opts":[
-["The R groups of amino acids that sit four positions apart on the spiral",0,"R groups are not involved in secondary structure; the H-bonds are between backbone groups."],
+["The R groups of amino acids that sit four positions apart on the same turn of the spiral",0,"R groups are not involved in secondary structure; the H-bonds are between backbone groups."],
 ["The carbonyl (C=O) of one amino acid and the amide (N–H) of the amino acid four positions along",1,"The notes say each C=O in the helix bonds to the N–H of the 4th amino acid neighbour."],
 ["The carbonyl of one amino acid and the amide of the very next amino acid in the chain",0,"Neighbouring amino acids are joined by the peptide bond itself; the helix H-bond reaches four positions along."],
 ["The –SH groups of two cysteines, which form a disulfide cross-bridge on every turn",0,"Disulfide bonds are covalent links between R groups and belong to tertiary structure, not the helix."]]},
