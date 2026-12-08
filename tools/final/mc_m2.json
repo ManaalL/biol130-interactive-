@@ -62,9 +62,9 @@
   "q": "When chlorine takes an electron from sodium, which statement is correct?",
   "opts": [
    [
-    "Na⁺ is a cation (extra proton relative to electrons); Cl⁻ is an anion (extra electron).",
+    "Na⁺ becomes a cation and Cl⁻ becomes an anion after the transfer.",
     1,
-    "A cation has an extra proton relative to its electrons; an anion has an extra electron."
+    "A cation has an extra proton relative to its electrons; an anion has an extra electron relative to its protons."
    ],
    [
     "Na⁺ is an anion because it lost an electron, and Cl⁻ is a cation.",
@@ -123,7 +123,7 @@
     "Nonpolar oil molecules cannot form hydrogen bonds."
    ],
    [
-    "Water molecules hydrogen-bond to each other and push the nonpolar oil molecules together.",
+    "Water molecules hydrogen-bond to each other and exclude the nonpolar oil.",
     1,
     "Nonpolar molecules are hydrophobic; water excludes them and they clump."
    ],
@@ -268,9 +268,9 @@
     "The tails are nonpolar and hydrophobic."
    ],
    [
-    "They are amphipathic: polar heads face the water and nonpolar tails face each other inside.",
+    "Their polar heads face the water and their nonpolar tails face each other.",
     1,
-    "Hydrophilic heads contact water; hydrophobic tails are shielded inside the bilayer."
+    "They are amphipathic: hydrophilic heads contact water and hydrophobic tails are shielded inside the bilayer."
    ],
    [
     "Their phosphate heads are nonpolar, so they cluster together away from water.",
@@ -515,9 +515,9 @@
     "Sulfhydryl is found in cysteine and proteins."
    ],
    [
-    "Amino: carbohydrates and ATP",
+    "Amino: fatty acids and triacylglycerols",
     0,
-    "Amino groups are found in amino acids and proteins."
+    "Amino groups are found in amino acids and proteins, not in fatty acids."
    ],
    [
     "Phosphate: phospholipids, nucleic acids and ATP",
@@ -912,7 +912,7 @@
     "Thymine is a pyrimidine, with a single ring."
    ],
    [
-    "A deoxyribonucleotide containing a purine (A or G)",
+    "A deoxyribonucleotide containing a purine",
     1,
     "Deoxyribose plus a double-ring base means a DNA nucleotide with adenine or guanine."
    ],

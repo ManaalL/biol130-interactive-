@@ -81,7 +81,7 @@
 ["Cyanobacteria",0,"Cyanobacteria are photoautotrophs: energy from sunlight, carbon from CO₂."],
 ["Heliobacteria",0,"Heliobacteria are photoheterotrophs."],
 ["Animals",0,"Animals are chemoheterotrophs: they get both energy and carbon from organic compounds."],
-["Sulfur-oxidizing bacteria",1,"Figure 6.1 lists sulfur-oxidizing and hydrogen bacteria as chemoautotrophs."]]},
+["Hydrogen bacteria",1,"Figure 6.1 lists hydrogen bacteria and sulfur-oxidizing bacteria as chemoautotrophs."]]},
 
 {"ch":1,"p":"91","src":"new","q":"Which best describes a metabolic pathway?","opts":[
 ["A single reaction that converts a macromolecule directly into ATP",0,"A pathway is a series of linked reactions, not one reaction."],

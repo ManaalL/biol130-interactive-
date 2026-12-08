@@ -1,48 +1,401 @@
-{"facts":[
- {"t":"Cell membrane = lipids (mainly phospholipids, plus cholesterol), proteins and carbohydrates.","p":"33","ch":2},
- {"t":"Phospholipids are amphipathic: polar head (glycerol + phosphate + polar group) and two nonpolar fatty acid tails.","p":"33","ch":2},
- {"t":"Bulky head + 1 tail forms a micelle. Smaller head + 2 tails forms a bilayer. In water, bilayers close into liposomes.","p":"34","ch":3},
- {"t":"Membranes are self-healing because water excludes nonpolar tails, so phospholipids rearrange on their own.","p":"34","ch":3},
- {"t":"Fluidity: longer tails = less fluid. Fewer C=C double bonds (saturated) = less fluid. Cholesterol buffers fluidity depending on temperature.","p":"35","ch":3},
- {"t":"Lipids move laterally easily but rarely flip-flop between layers, so the two layers can differ in composition.","p":"35","ch":3},
- {"t":"Integral proteins: permanent, can span the bilayer (transmembrane). Peripheral: temporary, noncovalent, on either face.","p":"36","ch":2},
- {"t":"Membrane protein jobs: transporters, receptors, enzymes, anchors.","p":"36","ch":3},
- {"t":"All membrane carbohydrates face outward, as glycoproteins or glycolipids.","p":"36","ch":3},
- {"t":"Cytoplasm = everything inside the cell minus the nucleus. Cytosol = inside the plasma membrane but outside the organelles.","p":"37","ch":0},
- {"t":"Nuclear envelope is a double membrane; its outer membrane is continuous with the ER. Small molecules diffuse through pores; large proteins and RNA need active transport.","p":"38","ch":0},
- {"t":"Rough ER has ribosomes (protein synthesis). Smooth ER has none and makes fatty acids and phospholipids.","p":"38","ch":0},
- {"t":"Golgi is NOT attached to the ER. It modifies, sorts, and adds carbohydrates (glycosylation). Made of cisternae.","p":"39","ch":0},
- {"t":"Lysosome enzymes: made in RER, sorted in Golgi. Proton pump keeps lysosome pH around 5 (cytosol around 7).","p":"40","ch":0},
- {"t":"Mitochondria and chloroplasts are NOT part of the endomembrane system. Both are semi-autonomous with their own circular DNA.","p":"41","ch":1},
- {"t":"Mitochondrion: outer membrane (porins), intermembrane space, inner membrane (cristae, ETC, ATP synthase), matrix (citric acid cycle, ribosomes, DNA).","p":"41","ch":1},
- {"t":"Chloroplast: chlorophyll sits in the thylakoid membrane. Thylakoid stacks = grana. Fluid around thylakoids = stroma.","p":"41","ch":1},
- {"t":"Chloroplasts came from engulfed cyanobacteria; mitochondria from engulfed proteobacteria.","p":"42","ch":1},
- {"t":"Cross the bilayer on their own: gases (O₂, CO₂), nonpolar molecules, small uncharged polar molecules (H₂O). Macromolecules cannot.","p":"43","ch":5},
- {"t":"Diffusion stops having NET movement at equilibrium, but random motion continues both ways.","p":"43","ch":5},
- {"t":"Water moves toward the side with MORE solute (less water).","p":"45","ch":4},
- {"t":"Na⁺/K⁺-ATPase: animal cells only, 3 Na⁺ out and 2 K⁺ in per ATP, both against gradients. It is an antiporter.","p":"46","ch":6},
- {"t":"Electrochemical gradient = chemical (concentration) + electrical (charge). Inside of the cell is negative relative to outside.","p":"47","ch":6},
- {"t":"Primary active = uses ATP directly. Secondary active (co-transport) = uses an electrochemical gradient made by a primary pump.","p":"47","ch":7},
- {"t":"Phagocyte killing: lysozyme (bacterial walls), acidic lysosome pH, oxidases making H₂O₂. Professional phagocytes: macrophages and neutrophils.","p":"49","ch":8}
-],
-"lists":[
- {"title":"Seven functions of membranes","items":["Compartmentalization","Selectively permeable barrier","Transporting solutes","Scaffold for biochemical activities","Responding to external signals (signal transduction)","Intercellular interaction","Energy transduction"],"p":"33","ch":3},
- {"title":"Endomembrane system members","items":["Plasma membrane","Nuclear envelope","Endoplasmic reticulum","Golgi apparatus","Lysosomes","Vesicles moving between them"],"p":"37","ch":0},
- {"title":"Path of a secreted protein","items":["Made on ribosomes on the rough ER, threaded into the ER","Vesicle buds from the ER","Golgi modifies, adds carbohydrates, sorts","Vesicle leaves the Golgi","Fuses with the plasma membrane (exocytosis)"],"p":"39","ch":0},
- {"title":"Na⁺/K⁺-ATPase cycle, in order","items":["3 Na⁺ bind inside","ATP hydrolyzed, pump phosphorylated","Pump changes shape","Na⁺ released outside","2 K⁺ bind outside","Phosphate removed","Pump snaps back","K⁺ released inside"],"p":"46","ch":6},
- {"title":"Glucose from gut to blood","items":["Na⁺/K⁺ pump builds the Na⁺ gradient (primary)","Apical membrane: Na⁺ moving in drives glucose in by symport (secondary)","Glucose diffuses through the cytoplasm","Basal membrane: glucose leaves by facilitated diffusion into the blood"],"p":"48","ch":7},
- {"title":"Tonicity outcomes (outside solution vs cell)","items":["Hypertonic: water out. Animal cell crenation. Plant cell plasmolysis.","Isotonic: no net change. Both normal.","Hypotonic: water in. Animal cell lysis (hemolysis in RBCs). Plant cell turgid."],"p":"45","ch":4},
- {"title":"Receptor-mediated endocytosis, in order","items":["Ligand binds receptors in a coated pit","Clathrin on the cytoplasmic side pulls in a coated vesicle","Early endosomes (near the edge of the cell)","Late endosomes (interior; also get material from the Golgi)"],"p":"49","ch":8}
-],
-"pairs":[
- {"a":"Cytoplasm","b":"Cytosol","diff":"Cytoplasm is everything inside the cell except the nucleus, organelles included. Cytosol is only the fluid region outside the organelles.","qs":[{"q":"Includes the mitochondria and the Golgi.","ans":"a"},{"q":"The region inside the plasma membrane but outside all organelles.","ans":"b"}],"p":"37","ch":0},
- {"a":"Integral membrane protein","b":"Peripheral membrane protein","diff":"Integral proteins are permanently in the membrane and can span it. Peripheral proteins are only temporarily attached to the surface by noncovalent bonds.","qs":[{"q":"A channel protein that spans the whole bilayer.","ans":"a"},{"q":"Washes off with a salt solution, leaving the bilayer intact.","ans":"b"},{"q":"Attached to the cytoplasmic face only by noncovalent bonds.","ans":"b"}],"p":"36","ch":2},
- {"a":"Micelle","b":"Liposome","diff":"A micelle is a single-layer sphere with no inner space, from bulky-headed one-tailed lipids. A liposome is a closed bilayer enclosing an inner space.","qs":[{"q":"Could act as a model cell, holding water inside.","ans":"b"},{"q":"Formed by lipids with a large head and one tail.","ans":"a"}],"p":"34","ch":3},
- {"a":"Channel protein","b":"Carrier protein","diff":"A channel surrounds an aqueous pore that can be gated open or closed. A carrier binds its molecule and changes conformation to release it on the other side.","qs":[{"q":"The molecule binds, triggering a shape change.","ans":"b"},{"q":"Exists in an open or a closed conformation and forms a pore.","ans":"a"}],"p":"43","ch":5},
- {"a":"Crenation","b":"Plasmolysis","diff":"Both happen in a hypertonic solution. Crenation is an animal cell shriveling; plasmolysis is a plant cell's membrane pulling away from its wall.","qs":[{"q":"A red blood cell in concentrated salt water.","ans":"a"},{"q":"An onion cell in concentrated salt water.","ans":"b"}],"p":"45","ch":4},
- {"a":"Lysis (hemolysis)","b":"Turgor (turgid)","diff":"Both happen in a hypotonic solution. Animal cells swell and burst (lysis); plant cells swell against their wall and become firm (turgid).","qs":[{"q":"A red blood cell in distilled water.","ans":"a"},{"q":"A wilted lettuce leaf placed in tap water firms up.","ans":"b"}],"p":"45","ch":4},
- {"a":"Primary active transport","b":"Secondary active transport","diff":"Primary uses ATP directly. Secondary uses an ion moving down an electrochemical gradient that a primary pump built.","qs":[{"q":"The Na⁺/K⁺-ATPase.","ans":"a"},{"q":"The Na⁺/glucose symporter in an intestinal cell.","ans":"b"},{"q":"A protein that hydrolyzes ATP to pump H⁺ into a lysosome.","ans":"a"}],"p":"47","ch":7},
- {"a":"Symporter","b":"Antiporter","diff":"A symporter moves two solutes in the same direction. An antiporter moves two solutes in opposite directions.","qs":[{"q":"Na⁺ and glucose both move into the cell.","ans":"a"},{"q":"Na⁺ moves in while H⁺ moves out.","ans":"b"},{"q":"The Na⁺/K⁺ pump.","ans":"b"}],"p":"48","ch":7},
- {"a":"Phagocytosis","b":"Pinocytosis","diff":"Phagocytosis engulfs a large recognized particle into a phagosome that fuses with a lysosome. Pinocytosis takes in fluid with no recognition, in small vesicles that need not reach a lysosome.","qs":[{"q":"A neutrophil engulfs a bacterium.","ans":"a"},{"q":"A cell takes up whatever is dissolved in a droplet of extracellular fluid.","ans":"b"}],"p":"49","ch":8},
- {"a":"Chloroplast origin","b":"Mitochondrion origin","diff":"Chloroplasts came from cyanobacteria (photosynthetic). Mitochondria came from proteobacteria (aerobic respiration).","qs":[{"q":"Descends from a photosynthetic bacterium.","ans":"a"},{"q":"Descends from a proteobacterium engulfed by an archaeal host.","ans":"b"}],"p":"42","ch":1}
-]}
+{
+ "facts": [
+  {
+   "t": "Cell membrane = lipids (mainly phospholipids, plus cholesterol), proteins and carbohydrates.",
+   "p": "33",
+   "ch": 2
+  },
+  {
+   "t": "Phospholipids are amphipathic: polar head (glycerol + phosphate + polar group) and two nonpolar fatty acid tails.",
+   "p": "33",
+   "ch": 2
+  },
+  {
+   "t": "Bulky head + 1 tail forms a micelle. Smaller head + 2 tails forms a bilayer. In water, bilayers close into liposomes.",
+   "p": "34",
+   "ch": 3
+  },
+  {
+   "t": "Membranes are self-healing because water excludes nonpolar tails, so phospholipids rearrange on their own.",
+   "p": "34",
+   "ch": 3
+  },
+  {
+   "t": "Fluidity: longer tails = less fluid. Fewer C=C double bonds (saturated) = less fluid. Cholesterol buffers fluidity depending on temperature.",
+   "p": "35",
+   "ch": 3
+  },
+  {
+   "t": "Lipids move laterally easily but rarely flip-flop between layers, so the two layers can differ in composition.",
+   "p": "35",
+   "ch": 3
+  },
+  {
+   "t": "Integral proteins: permanent, can span the bilayer (transmembrane). Peripheral: temporary, noncovalent, on either face.",
+   "p": "36",
+   "ch": 2
+  },
+  {
+   "t": "Membrane protein jobs: transporters, receptors, enzymes, anchors.",
+   "p": "36",
+   "ch": 3
+  },
+  {
+   "t": "All membrane carbohydrates face outward, as glycoproteins or glycolipids.",
+   "p": "36",
+   "ch": 3
+  },
+  {
+   "t": "Cytoplasm = everything inside the cell minus the nucleus. Cytosol = inside the plasma membrane but outside the organelles.",
+   "p": "37",
+   "ch": 0
+  },
+  {
+   "t": "Nuclear envelope is a double membrane; its outer membrane is continuous with the ER. Small molecules diffuse through pores; large proteins and RNA need active transport.",
+   "p": "38",
+   "ch": 0
+  },
+  {
+   "t": "Rough ER has ribosomes (protein synthesis). Smooth ER has none and makes fatty acids and phospholipids.",
+   "p": "38",
+   "ch": 0
+  },
+  {
+   "t": "Golgi is NOT attached to the ER. It modifies, sorts, and adds carbohydrates (glycosylation). Made of cisternae.",
+   "p": "39",
+   "ch": 0
+  },
+  {
+   "t": "Lysosome enzymes: made in RER, sorted in Golgi. Proton pump keeps lysosome pH around 5 (cytosol around 7).",
+   "p": "40",
+   "ch": 0
+  },
+  {
+   "t": "Mitochondria and chloroplasts are NOT part of the endomembrane system. Both are semi-autonomous with their own circular DNA.",
+   "p": "41",
+   "ch": 1
+  },
+  {
+   "t": "Mitochondrion: outer membrane (porins), intermembrane space, inner membrane (cristae, ETC, ATP synthase), matrix (citric acid cycle, ribosomes, DNA).",
+   "p": "41",
+   "ch": 1
+  },
+  {
+   "t": "Chloroplast: chlorophyll sits in the thylakoid membrane. Thylakoid stacks = grana. Fluid around thylakoids = stroma.",
+   "p": "41",
+   "ch": 1
+  },
+  {
+   "t": "Chloroplasts came from engulfed cyanobacteria; mitochondria from engulfed proteobacteria.",
+   "p": "42",
+   "ch": 1
+  },
+  {
+   "t": "Cross the bilayer on their own: gases (O₂, CO₂), nonpolar molecules, small uncharged polar molecules (H₂O). Macromolecules cannot.",
+   "p": "43",
+   "ch": 5
+  },
+  {
+   "t": "Diffusion stops having NET movement at equilibrium, but random motion continues both ways.",
+   "p": "43",
+   "ch": 5
+  },
+  {
+   "t": "Water moves toward the side with MORE solute (less water).",
+   "p": "45",
+   "ch": 4
+  },
+  {
+   "t": "Na⁺/K⁺-ATPase: animal cells only, 3 Na⁺ out and 2 K⁺ in per ATP, both against gradients. It is an antiporter.",
+   "p": "46",
+   "ch": 6
+  },
+  {
+   "t": "Electrochemical gradient = chemical (concentration) + electrical (charge). Inside of the cell is negative relative to outside.",
+   "p": "47",
+   "ch": 6
+  },
+  {
+   "t": "Primary active = uses ATP directly. Secondary active (co-transport) = uses an electrochemical gradient made by a primary pump.",
+   "p": "47",
+   "ch": 7
+  },
+  {
+   "t": "Phagocyte killing: lysozyme (bacterial walls), acidic lysosome pH, oxidases making H₂O₂. Professional phagocytes: macrophages and neutrophils.",
+   "p": "49",
+   "ch": 8
+  }
+ ],
+ "lists": [
+  {
+   "title": "Seven functions of membranes",
+   "items": [
+    "Compartmentalization",
+    "Selectively permeable barrier",
+    "Transporting solutes",
+    "Scaffold for biochemical activities",
+    "Responding to external signals (signal transduction)",
+    "Intercellular interaction",
+    "Energy transduction"
+   ],
+   "p": "33",
+   "ch": 3
+  },
+  {
+   "title": "Endomembrane system members",
+   "items": [
+    "Plasma membrane",
+    "Nuclear envelope",
+    "Endoplasmic reticulum",
+    "Golgi apparatus",
+    "Lysosomes",
+    "Vesicles moving between them"
+   ],
+   "p": "37",
+   "ch": 0
+  },
+  {
+   "title": "Path of a secreted protein",
+   "items": [
+    "Made on ribosomes on the rough ER, threaded into the ER",
+    "Vesicle buds from the ER",
+    "Golgi modifies, adds carbohydrates, sorts",
+    "Vesicle leaves the Golgi",
+    "Fuses with the plasma membrane (exocytosis)"
+   ],
+   "p": "39",
+   "ch": 0
+  },
+  {
+   "title": "Na⁺/K⁺-ATPase cycle, in order",
+   "items": [
+    "3 Na⁺ bind inside",
+    "ATP hydrolyzed, pump phosphorylated",
+    "Pump changes shape",
+    "Na⁺ released outside",
+    "2 K⁺ bind outside",
+    "Phosphate removed",
+    "Pump snaps back",
+    "K⁺ released inside"
+   ],
+   "p": "46",
+   "ch": 6
+  },
+  {
+   "title": "Glucose from gut to blood",
+   "items": [
+    "Na⁺/K⁺ pump builds the Na⁺ gradient (primary)",
+    "Apical membrane: Na⁺ moving in drives glucose in by symport (secondary)",
+    "Glucose diffuses through the cytoplasm",
+    "Basal membrane: glucose leaves by facilitated diffusion into the blood"
+   ],
+   "p": "48",
+   "ch": 7
+  },
+  {
+   "title": "Tonicity outcomes (outside solution vs cell)",
+   "items": [
+    "Hypertonic: water out. Animal cell crenation. Plant cell plasmolysis.",
+    "Isotonic: no net change. Both normal.",
+    "Hypotonic: water in. Animal cell lysis (hemolysis in RBCs). Plant cell turgid."
+   ],
+   "p": "45",
+   "ch": 4
+  },
+  {
+   "title": "Receptor-mediated endocytosis, in order",
+   "items": [
+    "Ligand binds receptors in a coated pit",
+    "Clathrin on the cytoplasmic side pulls in a coated vesicle",
+    "Early endosomes (near the edge of the cell)",
+    "Late endosomes (interior; also get material from the Golgi)"
+   ],
+   "p": "49",
+   "ch": 8
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Cytoplasm",
+   "b": "Cytosol",
+   "diff": "Cytoplasm is everything inside the cell except the nucleus, organelles included. Cytosol is only the fluid region outside the organelles.",
+   "qs": [
+    {
+     "q": "Includes the mitochondria and the Golgi.",
+     "ans": "a"
+    },
+    {
+     "q": "The region inside the plasma membrane but outside all organelles.",
+     "ans": "b"
+    }
+   ],
+   "p": "37",
+   "ch": 0
+  },
+  {
+   "a": "Integral membrane protein",
+   "b": "Peripheral membrane protein",
+   "diff": "Integral proteins are permanently in the membrane and can span it. Peripheral proteins are only temporarily attached to the surface by noncovalent bonds.",
+   "qs": [
+    {
+     "q": "A channel protein that spans the whole bilayer.",
+     "ans": "a"
+    },
+    {
+     "q": "Temporarily associated with an integral protein.",
+     "ans": "b"
+    },
+    {
+     "q": "Attached to the cytoplasmic face only by noncovalent bonds.",
+     "ans": "b"
+    }
+   ],
+   "p": "36",
+   "ch": 2
+  },
+  {
+   "a": "Micelle",
+   "b": "Liposome",
+   "diff": "A micelle is a single-layer sphere with no inner space, from bulky-headed one-tailed lipids. A liposome is a closed bilayer enclosing an inner space.",
+   "qs": [
+    {
+     "q": "Could act as a model cell, holding water inside.",
+     "ans": "b"
+    },
+    {
+     "q": "Formed by lipids with a large head and one tail.",
+     "ans": "a"
+    }
+   ],
+   "p": "34",
+   "ch": 3
+  },
+  {
+   "a": "Channel protein",
+   "b": "Carrier protein",
+   "diff": "A channel surrounds an aqueous pore that can be gated open or closed. A carrier binds its molecule and changes conformation to release it on the other side.",
+   "qs": [
+    {
+     "q": "The molecule binds, triggering a shape change.",
+     "ans": "b"
+    },
+    {
+     "q": "Exists in an open or a closed conformation and forms a pore.",
+     "ans": "a"
+    }
+   ],
+   "p": "43",
+   "ch": 5
+  },
+  {
+   "a": "Crenation",
+   "b": "Plasmolysis",
+   "diff": "Both happen in a hypertonic solution. Crenation is an animal cell shriveling; plasmolysis is a plant cell's membrane pulling away from its wall.",
+   "qs": [
+    {
+     "q": "A red blood cell in concentrated salt water.",
+     "ans": "a"
+    },
+    {
+     "q": "An onion cell in concentrated salt water.",
+     "ans": "b"
+    }
+   ],
+   "p": "45",
+   "ch": 4
+  },
+  {
+   "a": "Lysis (hemolysis)",
+   "b": "Turgor (turgid)",
+   "diff": "Both happen in a hypotonic solution. Animal cells swell and burst (lysis); plant cells swell against their wall and become firm (turgid).",
+   "qs": [
+    {
+     "q": "A red blood cell in distilled water.",
+     "ans": "a"
+    },
+    {
+     "q": "A wilted lettuce leaf placed in tap water firms up.",
+     "ans": "b"
+    }
+   ],
+   "p": "45",
+   "ch": 4
+  },
+  {
+   "a": "Primary active transport",
+   "b": "Secondary active transport",
+   "diff": "Primary uses ATP directly. Secondary uses an ion moving down an electrochemical gradient that a primary pump built.",
+   "qs": [
+    {
+     "q": "The Na⁺/K⁺-ATPase.",
+     "ans": "a"
+    },
+    {
+     "q": "The Na⁺/glucose symporter in an intestinal cell.",
+     "ans": "b"
+    },
+    {
+     "q": "A protein that hydrolyzes ATP to pump H⁺ into a lysosome.",
+     "ans": "a"
+    }
+   ],
+   "p": "47",
+   "ch": 7
+  },
+  {
+   "a": "Symporter",
+   "b": "Antiporter",
+   "diff": "A symporter moves two solutes in the same direction. An antiporter moves two solutes in opposite directions.",
+   "qs": [
+    {
+     "q": "Na⁺ and glucose both move into the cell.",
+     "ans": "a"
+    },
+    {
+     "q": "Na⁺ moves in while H⁺ moves out.",
+     "ans": "b"
+    },
+    {
+     "q": "The Na⁺/K⁺ pump.",
+     "ans": "b"
+    }
+   ],
+   "p": "48",
+   "ch": 7
+  },
+  {
+   "a": "Phagocytosis",
+   "b": "Pinocytosis",
+   "diff": "Phagocytosis engulfs a large recognized particle into a phagosome that fuses with a lysosome. Pinocytosis takes in fluid with no recognition, in small vesicles that need not reach a lysosome.",
+   "qs": [
+    {
+     "q": "A neutrophil engulfs a bacterium.",
+     "ans": "a"
+    },
+    {
+     "q": "A cell takes up whatever is dissolved in a droplet of extracellular fluid.",
+     "ans": "b"
+    }
+   ],
+   "p": "49",
+   "ch": 8
+  },
+  {
+   "a": "Chloroplast origin",
+   "b": "Mitochondrion origin",
+   "diff": "Chloroplasts came from cyanobacteria (photosynthetic). Mitochondria came from proteobacteria (aerobic respiration).",
+   "qs": [
+    {
+     "q": "Descends from a photosynthetic bacterium.",
+     "ans": "a"
+    },
+    {
+     "q": "Descends from a bacterium capable of aerobic respiration.",
+     "ans": "b"
+    }
+   ],
+   "p": "42",
+   "ch": 1
+  }
+ ]
+}

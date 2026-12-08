@@ -105,9 +105,9 @@
     "A virus has no ribosomes or metabolism, so it needs a host cell's machinery."
    ],
    [
-    "An outer envelope",
+    "Proteins on its outer surface",
     0,
-    "Many viruses have an envelope; this is not what separates them from cells."
+    "Viruses also have surface proteins, in the capsid or the envelope."
    ]
   ]
  },
@@ -291,7 +291,7 @@
     "Yeast is a eukaryote (a fungus)."
    ],
    [
-    "All cells share basic properties, so processes found in a simpler species often apply to humans.",
+    "All cells share basic properties, so findings in yeast often apply to humans.",
     1,
     "Model organisms are non-human species used to understand biology because cells share core features."
    ],
@@ -571,7 +571,7 @@
     "The example for this is transporting materials into, out of and through the cell."
    ],
    [
-    "Carrying out a variety of chemical reactions",
+    "Carrying out chemical reactions",
     1,
     "Metabolic pathways such as glycolysis and the citric acid cycle are the notes' example."
    ],
@@ -688,9 +688,9 @@
     "Fungi have cell walls containing chitin."
    ],
    [
-    "Both have cell walls, but fungal walls contain chitin and fungi are heterotrophs.",
+    "Both have cell walls, but fungal walls contain chitin.",
     1,
-    "Plant walls are polysaccharide; fungal walls contain chitin, and fungi absorb preformed organic molecules."
+    "Plant walls are polysaccharide; fungal walls contain chitin, a modified polysaccharide."
    ],
    [
     "Plants are heterotrophs that absorb organic molecules from the soil.",

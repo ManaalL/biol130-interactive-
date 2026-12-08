@@ -2,7 +2,7 @@
 {"t":"Every amino acid has an amino group, a carboxyl group, an H and an R group, all bonded to the α carbon. Only the R group differs.","p":"69","ch":0},
 {"t":"At physiological pH the amino group is –NH₃⁺ and the carboxyl group is –COO⁻.","p":"69","ch":0},
 {"t":"Hydrophobic R groups are buried in the interior (held together by weak van der Waals forces); hydrophilic R groups sit on the outer surface.","p":"70","ch":0},
-{"t":"Basic R groups are positive (Lys, Arg, His). Acidic R groups are negative (Asp, Glu).","p":"70","ch":0},
+{"t":"Basic R groups tend to be positive (Lys, Arg, His). Acidic R groups tend to be negative (Asp, Glu).","p":"70","ch":0},
 {"t":"Glycine: R group is H, α carbon not asymmetric, makes the backbone more flexible.","p":"71","ch":1},
 {"t":"Proline: R group links back to the amino group, restricts C–N rotation, limits folding around it.","p":"71","ch":1},
 {"t":"Cysteine: R group has –SH. Two cysteines form a covalent S–S disulfide cross-bridge, within one protein or between proteins.","p":"71","ch":1},

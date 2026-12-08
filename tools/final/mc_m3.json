@@ -1,193 +1,898 @@
 [
-{"ch":3,"p":"33","src":"review","q":"A secretory vesicle fuses with the plasma membrane and no hole is left behind. Which property of membranes best explains this?","opts":[
- ["Phospholipids are covalently bonded to each other, so the vesicle is stitched into the membrane",0,"Lipids in a bilayer are not covalently linked to one another; they are held by hydrophobic interactions."],
- ["Carbohydrates on the outer face glue the vesicle membrane onto the plasma membrane",0,"Membrane carbohydrates face outward and are not what keeps the sheet continuous."],
- ["The bilayer is held by hydrophobic interactions, so lipids rearrange and the two bilayers merge",1,"Because the lipids are mobile and water excludes their tails, two bilayers can become one continuous sheet that reseals itself."],
- ["Lipid flip-flop between the two layers quickly fills in the gap where the vesicle joined",0,"Flip-flop is rare; the notes say lipids rarely move between layers."]]},
-
-{"ch":3,"p":"34","src":"review","q":"Why do phospholipids form a bilayer in water without any energy input from the cell?","opts":[
- ["Their fatty acid tails hydrogen-bond with water, which spreads the lipids into two layers",0,"The tails are nonpolar and cannot hydrogen-bond with water; that is why they hide from it."],
- ["Cytosolic enzymes assemble them, using ATP to bury the tails in the middle of the sheet",0,"Bilayer formation is spontaneous; no enzyme or ATP is needed."],
- ["Their phosphate heads are hydrophobic, so they cluster together in the middle of the sheet",0,"The heads are the hydrophilic part and face the water, not the middle."],
- ["They are amphipathic: polar heads face water while nonpolar tails are pushed together away from it",1,"The amphipathic structure plus water's tendency to exclude nonpolar tails makes the bilayer form on its own."]]},
-
-{"ch":3,"p":"35","src":"review","q":"Which membrane would be the LEAST fluid at the same temperature?","opts":[
- ["One with short fatty acid tails that have several C=C double bonds",0,"Short tails and kinks from double bonds both increase fluidity, so this is the most fluid."],
- ["One with long, saturated fatty acid tails",1,"Longer tails and no double bonds (straight tails that pack tightly) both decrease fluidity."],
- ["One with long fatty acid tails that have several C=C double bonds",0,"The double bonds add kinks that loosen packing and raise fluidity."],
- ["One with short, saturated fatty acid tails",0,"Saturated tails lower fluidity, but shorter tails raise it compared with long ones."]]},
-
-{"ch":2,"p":"36","src":"review","q":"Which statement about membrane proteins and carbohydrates is correct?","opts":[
- ["Peripheral proteins span the whole bilayer and are permanently held in it",0,"That describes integral (transmembrane) proteins; peripheral proteins are only temporarily associated."],
- ["Integral proteins attach temporarily to the bilayer surface by noncovalent bonds",0,"That describes peripheral proteins; integral proteins are permanently associated with the membrane."],
- ["Membrane carbohydrates all face outward and are covalently linked to proteins or lipids",1,"The notes say all membrane carbohydrates face the extracellular space, forming glycoproteins or glycolipids."],
- ["Membrane carbohydrates face the cytosol, where they attach to the cytoskeleton",0,"Membrane carbohydrates face outward, to the extracellular space, not the cytosol."]]},
-
-{"ch":5,"p":"43–46","src":"review","q":"Which feature separates active transport from passive transport?","opts":[
- ["It can use a membrane protein to carry a substance across the membrane",0,"Facilitated diffusion is passive and also uses channel or carrier proteins."],
- ["It moves a substance against its concentration gradient, using an energy source",1,"Only active transport moves substances from low to high concentration, powered by ATP or an existing gradient."],
- ["It moves a substance from high concentration to low concentration",0,"Moving down the gradient is what passive transport does."],
- ["It stops once the concentration is the same on both sides",0,"That describes diffusion, where net movement stops when the gradient is gone."]]},
-
-{"ch":4,"p":"45","src":"review","q":"A plant cell is placed in distilled water. What happens to it?","opts":[
- ["Water enters, and the cell bursts because the solution is hypotonic",0,"Bursting (lysis) happens to animal cells; the plant cell wall resists swelling."],
- ["Water leaves, and the plasma membrane pulls away from the cell wall",0,"That is plasmolysis, which happens in a hypertonic solution, not in pure water."],
- ["Water moves in and out equally, so the cell does not change",0,"That is an isotonic solution; distilled water has less solute than the cell."],
- ["Water enters, and the swollen vacuole pushes on the wall, making the cell turgid",1,"Distilled water is hypotonic to the cell, so water moves in and builds turgor pressure against the wall."]]},
-
-{"ch":6,"p":"46","src":"review","q":"In the Na⁺/K⁺-ATPase cycle, what directly causes the pump to change shape and release Na⁺ outside the cell?","opts":[
- ["Phosphorylation of the pump by the phosphate from ATP hydrolysis",1,"After 3 Na⁺ bind inside, ATP is hydrolyzed, the phosphate attaches to the pump, and that shape change releases Na⁺ outside."],
- ["Binding of K⁺ ions to the pump on the outside of the membrane",0,"K⁺ binds after Na⁺ has already been released outside."],
- ["Removal of the phosphate group from the pump",0,"Dephosphorylation makes the pump snap back and release K⁺ inside, later in the cycle."],
- ["Na⁺ flowing into the cell down its electrochemical gradient",0,"The pump moves Na⁺ out, against its gradient; Na⁺ flowing in is what drives secondary transport."]]},
-
-{"ch":7,"p":"47–48","src":"review","q":"What is the key difference between primary and secondary active transport?","opts":[
- ["Primary moves one solute; secondary always moves two solutes in the same direction",0,"Secondary transport can be antiport (opposite directions), and the Na⁺/K⁺ pump moves two ions."],
- ["Primary moves substances down their gradient; secondary moves them against it",0,"Both are active transport, so both move a substance against its gradient."],
- ["Primary uses ATP directly; secondary uses an electrochemical gradient built by a primary pump",1,"This is the key box in the notes: primary = chemical energy of ATP, secondary = an electrochemical gradient."],
- ["Primary needs a carrier protein; secondary happens directly through the lipid bilayer",0,"Secondary transport also uses carrier proteins (symporters and antiporters)."]]},
-
-{"ch":0,"p":"40","src":"review","q":"Where are lysosomal enzymes made, and what keeps the inside of a lysosome at about pH 5?","opts":[
- ["Made by free ribosomes in the cytosol; the enzymes release H⁺ as they digest",0,"Lysosomal enzymes are made in the RER, and the acidity comes from a membrane proton pump."],
- ["Made in the smooth ER; the Na⁺/K⁺ pump in the lysosome membrane acidifies it",0,"The smooth ER makes lipids, and the Na⁺/K⁺ pump does not move protons."],
- ["Made in the rough ER and sorted in the Golgi; a proton pump in the membrane acidifies it",1,"The notes say lysosomal enzymes are made in the RER, sorted in the Golgi, and a proton pump keeps the pH near 5."],
- ["Made inside the lysosome; acidic material taken in by endocytosis lowers the pH",0,"Lysosomes do not make their own enzymes, and the pH is maintained by a proton pump."]]},
-
-{"ch":8,"p":"49–50","src":"review","q":"A cell takes in droplets of extracellular fluid in small vesicles, with no receptor binding, and the vesicles do not need to fuse with a lysosome. Which process is this?","opts":[
- ["Phagocytosis",0,"Phagocytosis engulfs a large particle that binds the surface, and the phagosome fuses with a lysosome."],
- ["Receptor-mediated endocytosis",0,"This uses receptors with binding specificity concentrated in clathrin-coated pits."],
- ["Exocytosis",0,"Exocytosis releases vesicle contents out of the cell; it does not bring fluid in."],
- ["Pinocytosis",1,"Pinocytosis (cell drinking) takes up fluid without recognition, in small vesicles that need not merge with a lysosome."]]},
-
-{"ch":1,"p":"42","src":"review","q":"According to the endosymbiotic theory in your notes, which bacteria gave rise to chloroplasts and mitochondria?","opts":[
- ["Chloroplasts from proteobacteria; mitochondria from cyanobacteria",0,"This swaps them: chloroplasts resemble photosynthetic cyanobacteria."],
- ["Chloroplasts from cyanobacteria; mitochondria from proteobacteria",1,"Chloroplasts resemble cyanobacteria (photosynthetic) and mitochondria resemble proteobacteria (aerobic respiration)."],
- ["Both from cyanobacteria, engulfed together in a single event",0,"Mitochondria came from proteobacteria, not cyanobacteria."],
- ["Both from archaea whose own membranes folded inward",0,"Infolding of the host membrane built the endomembrane system, not these organelles; they came from engulfed bacteria."]]},
-
-{"ch":0,"p":"38","src":"new","q":"Which of these would need active transport to pass through a nuclear pore?","opts":[
- ["A K⁺ ion moving into the nucleus",0,"Small ions can passively diffuse through nuclear pores."],
- ["A water molecule moving out of the nucleus",0,"Small molecules like water pass through the pores passively."],
- ["An mRNA molecule moving out of the nucleus",1,"Fig 3.11: large proteins and RNA need active transport through the pore."],
- ["A small sugar molecule moving into the nucleus",0,"Small molecules diffuse through the pores without active transport."]]},
-
-{"ch":0,"p":"39","src":"new","q":"Which order shows the path of a protein that will be secreted from the cell?","opts":[
- ["Golgi → vesicle → rough ER → vesicle → plasma membrane",0,"The protein is made at the rough ER first, then goes to the Golgi, not the other way."],
- ["Rough ER → vesicle → Golgi → vesicle → plasma membrane (exocytosis)",1,"Proteins made on RER ribosomes bud off in vesicles to the Golgi, which sorts them into vesicles that fuse with the plasma membrane."],
- ["Smooth ER → lysosome → Golgi → plasma membrane (exocytosis)",0,"Secreted proteins are made on the rough ER, and lysosomes are for degradation, not secretion."],
- ["Free ribosome → nucleus → Golgi → plasma membrane (exocytosis)",0,"Free ribosomes release proteins into the cytosol; secreted proteins are threaded into the ER."]]},
-
-{"ch":0,"p":"39","src":"new","q":"A drug blocks the Golgi enzymes that add carbohydrates (glycosylation). What would you expect at the cell surface?","opts":[
- ["Glycoproteins and glycolipids would lack their normal carbohydrate chains",1,"Adding carbohydrates to proteins and lipids is one of the Golgi's three functions."],
- ["Cholesterol would be missing from the plasma membrane bilayer",0,"Cholesterol is not a product of glycosylation."],
- ["No phospholipids would reach the membrane, since the Golgi makes them",0,"Phospholipids are made in the smooth ER; the Golgi modifies and sorts them."],
- ["Peripheral proteins on the cytoplasmic face would gain extra sugars",0,"Blocking glycosylation removes sugars, and membrane carbohydrates face outward anyway."]]},
-
-{"ch":0,"p":"37","src":"new","q":"Which describes the cytosol, as opposed to the cytoplasm?","opts":[
- ["Everything inside the plasma membrane except the nucleus",0,"That is the definition of the cytoplasm, which includes the organelles."],
- ["The region inside the plasma membrane but outside the organelles",1,"The notes define the cytosol as the region outside the organelles but inside the plasma membrane."],
- ["The space enclosed by the inner mitochondrial membrane",0,"That is the mitochondrial matrix."],
- ["The interior space enclosed by the ER membranes",0,"That is the ER lumen."]]},
-
-{"ch":1,"p":"41","src":"new","q":"Which pairing of mitochondrial part and feature is correct?","opts":[
- ["Outer membrane: holds the electron transport chain and ATP synthase",0,"The ETC and ATP synthase are in the inner membrane; the outer membrane has porins."],
- ["Inner membrane: has porins, large nonselective channels",0,"Porins are in the outer membrane."],
- ["Intermembrane space: site of the citric acid cycle",0,"The citric acid cycle happens in the matrix."],
- ["Matrix: site of the citric acid cycle, with ribosomes and DNA",1,"The notes list the citric acid cycle, ribosomes and DNA in the matrix."]]},
-
-{"ch":1,"p":"42","src":"new","q":"Fig 3.18 shows two hypotheses for the origin of the eukaryotic cell. How do they differ?","opts":[
- ["In hypothesis 1 the host was a bacterium; in hypothesis 2 the host was already a eukaryote",0,"In both hypotheses the starting host is an archaeon."],
- ["Hypothesis 1 says mitochondria came from cyanobacteria; hypothesis 2 says proteobacteria",0,"Both hypotheses have the mitochondrion coming from a proteobacterium."],
- ["In hypothesis 1 membrane infolding came before engulfing the proteobacterium; in hypothesis 2 it came after",1,"Hypothesis 1: archaeon infolds into a eukaryote, then engulfs. Hypothesis 2: archaeon and proteobacterium join first, infolding comes later."],
- ["Hypothesis 1 involves endosymbiosis; hypothesis 2 has no engulfing event at all",0,"Both involve a proteobacterium becoming a mitochondrion."]]},
-
-{"ch":1,"p":"41","src":"new","q":"Which is NOT a feature shared by mitochondria and chloroplasts?","opts":[
- ["Both contain their own circular genome",0,"True of both; it is part of why they are called semi-autonomous."],
- ["Both are part of the endomembrane system",1,"The notes name mitochondria and chloroplasts as the two membranous organelles that are not part of the endomembrane system."],
- ["Both grow and multiply independently",0,"True of both; they are semi-autonomous."],
- ["Both are surrounded by a double membrane",0,"True of both; each has an outer and an inner membrane."]]},
-
-{"ch":2,"p":"33","src":"new","q":"Which statement about phospholipid structure is correct?","opts":[
- ["A phospholipid has three fatty acid tails attached to glycerol",0,"Three fatty acids on glycerol is a triacylglycerol; a phospholipid has two tails."],
- ["The two fatty acid tails are polar and face the surrounding water",0,"The tails are nonpolar and hydrophobic; they face the inside of the bilayer."],
- ["The phosphate group is part of the hydrophobic region of the molecule",0,"The phosphate is in the polar, hydrophilic head."],
- ["The hydrophilic head contains glycerol, a phosphate group and a polar group",1,"The notes list glycerol, a phosphate and a polar group as the hydrophilic head region."]]},
-
-{"ch":3,"p":"34","src":"new","q":"A lipid with a large, bulky polar head and only one hydrophobic tail is added to water. What does it form?","opts":[
- ["A bilayer sheet",0,"Bilayers form from lipids with smaller heads and two tails."],
- ["A liposome with an inner watery space",0,"A liposome is a closed bilayer, which needs the two-tailed shape."],
- ["A micelle",1,"The notes say a bulky head with one buried tail forms spheres called micelles."],
- ["A lipid raft",0,"Lipid rafts are microdomains within an existing membrane, not structures formed in water."]]},
-
-{"ch":3,"p":"35","src":"new","q":"Fig 3.4 compares stearic acid and oleic acid. What does it show?","opts":[
- ["Oleic acid's double bond kinks its chain, so it packs less tightly than straight stearic acid",1,"Oleic acid is unsaturated (one C=C) and kinked; stearic acid is saturated and straight, favouring tight packing."],
- ["Stearic acid has a double bond that kinks it, so it packs more loosely than oleic acid",0,"Stearic acid has no double bonds; it is the straight, tightly packing one."],
- ["Both chains are straight, but oleic acid packs loosely because it is shorter",0,"Oleic acid is not straight; its double bond introduces a kink."],
- ["Oleic acid is saturated, which is why it increases membrane fluidity",0,"Oleic acid is unsaturated; saturated tails decrease fluidity."]]},
-
-{"ch":4,"p":"45","src":"new","q":"A membrane that lets water through but not sucrose separates a 1% sucrose solution from a 5% sucrose solution. What happens over time?","opts":[
- ["Sucrose moves to the 1% side until both sides are equal",0,"The membrane is not permeable to sucrose, so only water can move."],
- ["Water moves to the 1% side, toward the lower solute concentration",0,"Water moves toward the higher solute (lower water) concentration."],
- ["There is no net movement, since water can cross in both directions",0,"Water crosses both ways, but more moves toward the 5% side, so there is net movement."],
- ["Water moves to the 5% side, so the volume on that side rises",1,"As in Fig 3.21, water moves toward the side with more solute (lower water concentration)."]]},
-
-{"ch":4,"p":"45","src":"new","q":"A red blood cell is placed in a hypotonic solution. Which outcome and term match?","opts":[
- ["It loses water and shrivels: crenation",0,"Crenation happens in a hypertonic solution."],
- ["It takes in water, swells and may burst: hemolysis",1,"Water moves into the cell; a red blood cell bursting this way is lysis (hemolysis)."],
- ["It takes in water and becomes turgid against its wall",0,"Turgor needs a cell wall; red blood cells do not have one."],
- ["It loses water and its membrane pulls away: plasmolysis",0,"Plasmolysis is a plant cell in a hypertonic solution."]]},
-
-{"ch":5,"p":"43","src":"new","q":"Which pairing of a molecule and the way it passively crosses the plasma membrane is correct?","opts":[
- ["CO₂: simple diffusion directly through the bilayer",1,"The notes give O₂ and CO₂ as small molecules that cross by simple diffusion."],
- ["Na⁺ ions: simple diffusion directly through the bilayer",0,"Charged ions cannot cross the hydrophobic core; they need a channel."],
- ["O₂: facilitated diffusion through a carrier protein",0,"O₂ is small and nonpolar and crosses the bilayer directly."],
- ["Triacylglycerols: facilitated diffusion through a channel",0,"The notes list hydrophobic molecules such as triacylglycerols under simple diffusion."]]},
-
-{"ch":5,"p":"43","src":"new","q":"Which order describes how a carrier protein moves a molecule by facilitated diffusion?","opts":[
- ["Conformational change → molecule binds on one side → molecule exposed to other side → it diffuses away",0,"Binding of the molecule is what triggers the conformational change, so binding comes first."],
- ["Molecule binds on one side → conformational change → molecule exposed to other side → it diffuses away",1,"The notes: the molecule binds, this triggers a shape change, the molecule is exposed to the other surface and diffuses down its gradient."],
- ["Molecule binds on one side → ATP is hydrolyzed → conformational change → it diffuses away",0,"Facilitated diffusion is passive; no ATP is used."],
- ["Molecule passes through an open pore → conformational change → gate closes → it diffuses away",0,"Passing through an aqueous pore describes a channel protein, not a carrier."]]},
-
-{"ch":6,"p":"46","src":"new","q":"For each cycle of the Na⁺/K⁺-ATPase, which ions move and in which direction?","opts":[
- ["2 Na⁺ out of the cell and 3 K⁺ into the cell",0,"The numbers are reversed; the pump moves 3 Na⁺ and 2 K⁺."],
- ["3 Na⁺ into the cell and 2 K⁺ out of the cell",0,"The directions are reversed; Na⁺ goes out and K⁺ comes in."],
- ["3 Na⁺ out of the cell and 2 K⁺ into the cell",1,"The notes: 3 Na⁺ out and 2 K⁺ in, both against their concentration gradients."],
- ["3 Na⁺ and 2 K⁺ both out of the cell",0,"It is an antiporter, so the two ions move in opposite directions."]]},
-
-{"ch":6,"p":"47","src":"new","q":"A Na⁺ channel in an animal cell membrane opens. Why does Na⁺ rush into the cell?","opts":[
- ["Only its concentration gradient drives it; charge has no effect on ions",0,"Ions are charged, so the electrical part of the gradient also acts on them."],
- ["The Na⁺/K⁺ pump uses ATP to push Na⁺ in through the channel",0,"The pump moves Na⁺ out, and channels are passive."],
- ["The inside of the cell is positive, which pulls the Na⁺ ions inward",0,"The inside is negative relative to the outside, and a positive inside would repel Na⁺."],
- ["Both its higher concentration outside and the negative inside of the cell push it in",1,"Na⁺ moves down its electrochemical gradient: chemical (more outside) plus electrical (inside negative)."]]},
-
-{"ch":7,"p":"47","src":"new","q":"A transporter lets H⁺ flow into the cell down its gradient and uses that energy to push Ca²⁺ out against its gradient. How is this classified?","opts":[
- ["Secondary active transport by an antiporter",1,"It uses an existing H⁺ gradient (secondary) and the two ions move in opposite directions (antiport), as in Fig 3.24."],
- ["Secondary active transport by a symporter",0,"A symporter moves both solutes in the same direction; here they move opposite ways."],
- ["Primary active transport by an antiporter",0,"Primary transport uses ATP directly; this uses an ion gradient."],
- ["Facilitated diffusion by a uniporter",0,"A uniporter moves one solute, and Ca²⁺ is moving against its gradient, so it is not passive."]]},
-
-{"ch":7,"p":"48","src":"new","q":"Which order shows how glucose gets from the gut into the blood through an intestinal cell?","opts":[
- ["Facilitated diffusion at the apical membrane → diffusion through cytoplasm → Na⁺/glucose symport at the basal membrane",0,"The mechanisms are swapped: symport is apical, facilitated diffusion is basal."],
- ["Simple diffusion across the apical membrane → vesicle transport → Na⁺/glucose symport at the basal membrane",0,"Glucose is polar and needs a transporter; symport happens at the apical side."],
- ["Na⁺/glucose symport at the apical membrane → diffusion through cytoplasm → facilitated diffusion at the basal membrane",1,"The notes: Na⁺ entering apically drives glucose in, glucose diffuses through the cell, then leaves basally by facilitated diffusion."],
- ["Na⁺/K⁺ pump carries glucose in at the apical membrane → diffusion through cytoplasm → exocytosis at the basal membrane",0,"The Na⁺/K⁺ pump does not carry glucose; it builds the Na⁺ gradient the symporter uses."]]},
-
-{"ch":8,"p":"49","src":"new","q":"Which is NOT one of the ways a phagocyte kills ingested bacteria, according to your notes?","opts":[
- ["Lysozyme in the lysosome degrades bacterial cell walls",0,"The notes list lysozyme as a lysosomal enzyme that breaks down bacterial cell walls."],
- ["The acidic pH in the lysosome kills some microorganisms",0,"The notes list the acidic lysosomal pH as a killing mechanism."],
- ["Clathrin coating the phagosome digests the bacterial membrane",1,"Clathrin coats the cytoplasmic side of pits in receptor-mediated endocytosis; it is not a digestive agent."],
- ["Oxidases in the phagosome produce H₂O₂, which kills some bacteria",0,"The notes list oxidases making H₂O₂ on the inner surface of the phagosome."]]},
-
-{"ch":8,"p":"49","src":"new","q":"Which order describes receptor-mediated endocytosis?","opts":[
- ["Ligand binds receptors in a coated pit → clathrin-coated vesicle pinches off → early endosome → late endosome",1,"Receptors concentrate in the clathrin-coated pit, the vesicle forms, and material goes to peripheral early endosomes then interior late endosomes."],
- ["Clathrin-coated vesicle pinches off → ligand binds receptors in a coated pit → late endosome → early endosome",0,"The ligand binds before the vesicle forms, and early endosomes come before late ones."],
- ["Ligand binds receptors in a coated pit → vesicle fuses directly with a primary lysosome → late endosome → early endosome",0,"Material goes to early endosomes first; phagosomes are what fuse with primary lysosomes."],
- ["Ligand binds receptors in a coated pit → late endosome in the interior → clathrin-coated vesicle forms → early endosome",0,"The vesicle must form before delivery, and early endosomes (near the periphery) come first."]]},
-
-{"ch":9,"p":"48","src":"new","q":"A drug blocks the Na⁺/K⁺-ATPase in intestinal cells. Over time, which process stops working?","opts":[
- ["O₂ entering the cell by simple diffusion",0,"Simple diffusion of gases does not depend on the pump or its gradients."],
- ["Uptake of glucose from the gut against its concentration gradient",1,"The Na⁺/glucose symporter depends on the Na⁺ gradient the pump builds; once it runs down, glucose uptake stops."],
- ["CO₂ leaving the cell by simple diffusion",0,"CO₂ crosses the bilayer directly, no pump needed."],
- ["Lateral movement of lipids within the plasma membrane",0,"Membrane fluidity depends on lipid tails and cholesterol, not on the pump."]]}
+ {
+  "ch": 3,
+  "p": "33",
+  "src": "review",
+  "q": "A secretory vesicle fuses with the plasma membrane and no hole is left behind. Which property of membranes best explains this?",
+  "opts": [
+   [
+    "Phospholipids are covalently bonded to each other, so the vesicle is stitched into the membrane",
+    0,
+    "Lipids in a bilayer are not covalently linked to one another; they are held by hydrophobic interactions."
+   ],
+   [
+    "Carbohydrates on the outer face glue the vesicle membrane onto the plasma membrane",
+    0,
+    "Membrane carbohydrates face outward and are not what keeps the sheet continuous."
+   ],
+   [
+    "The bilayer is held by hydrophobic interactions, so lipids rearrange and the two bilayers merge",
+    1,
+    "Because the lipids are mobile and water excludes their tails, two bilayers can become one continuous sheet that reseals itself."
+   ],
+   [
+    "Lipid flip-flop between the two layers quickly fills in the gap where the vesicle joined",
+    0,
+    "Flip-flop is rare; the notes say lipids rarely move between layers."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "34",
+  "src": "review",
+  "q": "Why do phospholipids form a bilayer in water without any energy input from the cell?",
+  "opts": [
+   [
+    "Their fatty acid tails hydrogen-bond with water, which spreads the lipids into two layers",
+    0,
+    "The tails are nonpolar and cannot hydrogen-bond with water; that is why they hide from it."
+   ],
+   [
+    "Cytosolic enzymes assemble them, using ATP to bury the tails in the middle of the sheet",
+    0,
+    "Bilayer formation is spontaneous; no enzyme or ATP is needed."
+   ],
+   [
+    "Their phosphate heads are hydrophobic, so they cluster together in the middle of the sheet",
+    0,
+    "The heads are the hydrophilic part and face the water, not the middle."
+   ],
+   [
+    "They are amphipathic: polar heads face water and nonpolar tails hide from it",
+    1,
+    "The amphipathic structure plus water's tendency to exclude nonpolar tails makes the bilayer form on its own."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "35",
+  "src": "review",
+  "q": "Which membrane would be the LEAST fluid at the same temperature?",
+  "opts": [
+   [
+    "One with short fatty acid tails that have several C=C double bonds",
+    0,
+    "Short tails and kinks from double bonds both increase fluidity, so this is the most fluid."
+   ],
+   [
+    "One with long, saturated fatty acid tails",
+    1,
+    "Longer tails and no double bonds (straight tails that pack tightly) both decrease fluidity."
+   ],
+   [
+    "One with long fatty acid tails that have several C=C double bonds",
+    0,
+    "The double bonds add kinks that loosen packing and raise fluidity."
+   ],
+   [
+    "One with short, saturated fatty acid tails",
+    0,
+    "Saturated tails lower fluidity, but shorter tails raise it compared with long ones."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "36",
+  "src": "review",
+  "q": "Which statement about membrane proteins and carbohydrates is correct?",
+  "opts": [
+   [
+    "Peripheral proteins span the whole bilayer and are permanently held in it",
+    0,
+    "That describes integral (transmembrane) proteins; peripheral proteins are only temporarily associated."
+   ],
+   [
+    "Integral proteins attach temporarily to the bilayer surface by noncovalent bonds",
+    0,
+    "That describes peripheral proteins; integral proteins are permanently associated with the membrane."
+   ],
+   [
+    "Membrane carbohydrates face outward, linked to proteins or lipids",
+    1,
+    "The notes say all membrane carbohydrates face the extracellular space, forming glycoproteins or glycolipids."
+   ],
+   [
+    "Membrane carbohydrates face the cytosol, where they attach to the cytoskeleton",
+    0,
+    "Membrane carbohydrates face outward, to the extracellular space, not the cytosol."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "46",
+  "src": "review",
+  "q": "Which feature separates active transport from passive transport?",
+  "opts": [
+   [
+    "It can use a membrane protein to carry a substance across the membrane",
+    0,
+    "Facilitated diffusion is passive and also uses channel or carrier proteins."
+   ],
+   [
+    "It moves a substance against its concentration gradient",
+    1,
+    "Only active transport moves substances from low to high concentration, which needs ATP or an existing gradient."
+   ],
+   [
+    "It moves a substance from high concentration to low concentration",
+    0,
+    "Moving down the gradient is what passive transport does."
+   ],
+   [
+    "It stops once the concentration is the same on both sides",
+    0,
+    "That describes diffusion, where net movement stops when the gradient is gone."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "45",
+  "src": "review",
+  "q": "A plant cell is placed in distilled water. What happens to it?",
+  "opts": [
+   [
+    "Water enters, and the cell bursts because the solution is hypotonic",
+    0,
+    "Bursting (lysis) happens to animal cells; the plant cell wall resists swelling."
+   ],
+   [
+    "Water leaves, and the plasma membrane pulls away from the cell wall",
+    0,
+    "That is plasmolysis, which happens in a hypertonic solution, not in pure water."
+   ],
+   [
+    "Water moves in and out equally, so the cell does not change",
+    0,
+    "That is an isotonic solution; distilled water has less solute than the cell."
+   ],
+   [
+    "Water enters, and the cell becomes turgid against its wall",
+    1,
+    "Distilled water is hypotonic to the cell, so water moves in and the swollen vacuole pushes on the wall (turgor pressure)."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "46",
+  "src": "review",
+  "q": "In the Na⁺/K⁺-ATPase cycle, what directly causes the pump to change shape and release Na⁺ outside the cell?",
+  "opts": [
+   [
+    "Phosphorylation of the pump by the phosphate from ATP hydrolysis",
+    1,
+    "After 3 Na⁺ bind inside, ATP is hydrolyzed, the phosphate attaches to the pump, and that shape change releases Na⁺ outside."
+   ],
+   [
+    "Binding of K⁺ ions to the pump on the outside of the membrane",
+    0,
+    "K⁺ binds after Na⁺ has already been released outside."
+   ],
+   [
+    "Removal of the phosphate group from the pump",
+    0,
+    "Dephosphorylation makes the pump snap back and release K⁺ inside, later in the cycle."
+   ],
+   [
+    "Na⁺ flowing into the cell down its electrochemical gradient",
+    0,
+    "The pump moves Na⁺ out, against its gradient; Na⁺ flowing in is what drives secondary transport."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "47",
+  "src": "review",
+  "q": "What is the key difference between primary and secondary active transport?",
+  "opts": [
+   [
+    "Primary moves one solute; secondary always moves two solutes in the same direction",
+    0,
+    "Secondary transport can be antiport (opposite directions), and the Na⁺/K⁺ pump moves two ions."
+   ],
+   [
+    "Primary moves substances down their gradient; secondary moves them against it",
+    0,
+    "Both are active transport, so both move a substance against its gradient."
+   ],
+   [
+    "Primary uses ATP directly; secondary uses an electrochemical gradient built by a primary pump",
+    1,
+    "This is the key box in the notes: primary = chemical energy of ATP, secondary = an electrochemical gradient."
+   ],
+   [
+    "Primary needs a carrier protein; secondary happens directly through the lipid bilayer",
+    0,
+    "Secondary transport also uses carrier proteins (symporters and antiporters)."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "40",
+  "src": "review",
+  "q": "Where are lysosomal enzymes made, and what keeps the inside of a lysosome at about pH 5?",
+  "opts": [
+   [
+    "Made by free ribosomes in the cytosol; the enzymes release H⁺ as they digest",
+    0,
+    "Lysosomal enzymes are made in the RER, and the acidity comes from a membrane proton pump."
+   ],
+   [
+    "Made in the smooth ER; the Na⁺/K⁺ pump in the lysosome membrane acidifies it",
+    0,
+    "The smooth ER makes lipids, and the Na⁺/K⁺ pump does not move protons."
+   ],
+   [
+    "Made in the rough ER; a proton pump in the lysosome membrane acidifies it",
+    1,
+    "The notes say lysosomal enzymes are made in the RER and sorted in the Golgi, and a proton pump keeps the pH near 5."
+   ],
+   [
+    "Made inside the lysosome; acidic material taken in by endocytosis lowers the pH",
+    0,
+    "Lysosomes do not make their own enzymes, and the pH is maintained by a proton pump."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "49",
+  "src": "review",
+  "q": "A cell takes in droplets of extracellular fluid in small vesicles, with no receptor binding, and the vesicles do not need to fuse with a lysosome. Which process is this?",
+  "opts": [
+   [
+    "Phagocytosis",
+    0,
+    "Phagocytosis engulfs a large particle that binds the surface, and the phagosome fuses with a lysosome."
+   ],
+   [
+    "Receptor-mediated endocytosis",
+    0,
+    "This uses receptors with binding specificity concentrated in clathrin-coated pits."
+   ],
+   [
+    "Exocytosis",
+    0,
+    "Exocytosis releases vesicle contents out of the cell; it does not bring fluid in."
+   ],
+   [
+    "Pinocytosis",
+    1,
+    "Pinocytosis (cell drinking) takes up fluid without recognition, in small vesicles that need not merge with a lysosome."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "42",
+  "src": "review",
+  "q": "According to the endosymbiotic theory in your notes, which bacteria gave rise to chloroplasts and mitochondria?",
+  "opts": [
+   [
+    "Chloroplasts from proteobacteria; mitochondria from cyanobacteria",
+    0,
+    "This swaps them: chloroplasts resemble photosynthetic cyanobacteria."
+   ],
+   [
+    "Chloroplasts from cyanobacteria; mitochondria from proteobacteria",
+    1,
+    "Chloroplasts resemble cyanobacteria (photosynthetic) and mitochondria resemble proteobacteria (aerobic respiration)."
+   ],
+   [
+    "Both from cyanobacteria, engulfed together in a single event",
+    0,
+    "Mitochondria came from proteobacteria, not cyanobacteria."
+   ],
+   [
+    "Both from archaea whose own membranes folded inward",
+    0,
+    "Infolding of the host membrane built the endomembrane system, not these organelles; they came from engulfed bacteria."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "38",
+  "src": "new",
+  "q": "Which of these would need active transport to pass through a nuclear pore?",
+  "opts": [
+   [
+    "A K⁺ ion moving into the nucleus",
+    0,
+    "Small ions can passively diffuse through nuclear pores."
+   ],
+   [
+    "A water molecule moving out of the nucleus",
+    0,
+    "Small molecules like water pass through the pores passively."
+   ],
+   [
+    "An mRNA molecule moving out of the nucleus",
+    1,
+    "Fig 3.11: large proteins and RNA need active transport through the pore."
+   ],
+   [
+    "A small sugar molecule moving into the nucleus",
+    0,
+    "Small molecules diffuse through the pores without active transport."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "39",
+  "src": "new",
+  "q": "Which order shows the path of a protein that will be secreted from the cell?",
+  "opts": [
+   [
+    "Golgi → vesicle → rough ER → vesicle → plasma membrane",
+    0,
+    "The protein is made at the rough ER first, then goes to the Golgi, not the other way."
+   ],
+   [
+    "Rough ER → vesicle → Golgi → vesicle → plasma membrane (exocytosis)",
+    1,
+    "Proteins made on RER ribosomes bud off in vesicles to the Golgi, which sorts them into vesicles that fuse with the plasma membrane."
+   ],
+   [
+    "Smooth ER → lysosome → Golgi → plasma membrane (exocytosis)",
+    0,
+    "Secreted proteins are made on the rough ER, and lysosomes are for degradation, not secretion."
+   ],
+   [
+    "Free ribosome → nucleus → Golgi → plasma membrane (exocytosis)",
+    0,
+    "Free ribosomes release proteins into the cytosol; secreted proteins are threaded into the ER."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "39",
+  "src": "new",
+  "q": "A drug blocks the Golgi enzymes that add carbohydrates (glycosylation). What would you expect at the cell surface?",
+  "opts": [
+   [
+    "Glycoproteins and glycolipids would lack their normal carbohydrate chains",
+    1,
+    "Adding carbohydrates to proteins and lipids is one of the Golgi's three functions."
+   ],
+   [
+    "Cholesterol would be missing from the plasma membrane bilayer",
+    0,
+    "Cholesterol is not a product of glycosylation."
+   ],
+   [
+    "No phospholipids would reach the membrane, since the Golgi makes them",
+    0,
+    "Phospholipids are made in the smooth ER; the Golgi modifies and sorts them."
+   ],
+   [
+    "Peripheral proteins on the cytoplasmic face would gain extra sugars",
+    0,
+    "Blocking glycosylation removes sugars, and membrane carbohydrates face outward anyway."
+   ]
+  ]
+ },
+ {
+  "ch": 0,
+  "p": "37",
+  "src": "new",
+  "q": "Which describes the cytosol, as opposed to the cytoplasm?",
+  "opts": [
+   [
+    "Everything inside the plasma membrane except the nucleus",
+    0,
+    "That is the definition of the cytoplasm, which includes the organelles."
+   ],
+   [
+    "The region inside the plasma membrane but outside the organelles",
+    1,
+    "The notes define the cytosol as the region outside the organelles but inside the plasma membrane."
+   ],
+   [
+    "The space enclosed by the inner mitochondrial membrane",
+    0,
+    "That is the mitochondrial matrix."
+   ],
+   [
+    "The interior space enclosed by the ER membranes",
+    0,
+    "That is the ER lumen."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "41",
+  "src": "new",
+  "q": "Which pairing of mitochondrial part and feature is correct?",
+  "opts": [
+   [
+    "Outer membrane: holds the electron transport chain and ATP synthase",
+    0,
+    "The ETC and ATP synthase are in the inner membrane; the outer membrane has porins."
+   ],
+   [
+    "Inner membrane: has porins, large nonselective channels",
+    0,
+    "Porins are in the outer membrane."
+   ],
+   [
+    "Intermembrane space: site of the citric acid cycle",
+    0,
+    "The citric acid cycle happens in the matrix."
+   ],
+   [
+    "Matrix: site of the citric acid cycle, with ribosomes and DNA",
+    1,
+    "The notes list the citric acid cycle, ribosomes and DNA in the matrix."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "42",
+  "src": "new",
+  "q": "Fig 3.18 shows two hypotheses for the origin of the eukaryotic cell. How do they differ?",
+  "opts": [
+   [
+    "In hypothesis 1 the host was a bacterium; in hypothesis 2 the host was already a eukaryote",
+    0,
+    "In both hypotheses the starting host is an archaeon."
+   ],
+   [
+    "Hypothesis 1 says mitochondria came from cyanobacteria; hypothesis 2 says proteobacteria",
+    0,
+    "Both hypotheses have the mitochondrion coming from a proteobacterium."
+   ],
+   [
+    "Hypothesis 1 has membrane infolding before engulfing the proteobacterium; 2 has it after",
+    1,
+    "Hypothesis 1: archaeon infolds into a eukaryote, then engulfs. Hypothesis 2: archaeon and proteobacterium join first, infolding comes later."
+   ],
+   [
+    "Hypothesis 1 involves endosymbiosis; hypothesis 2 has no engulfing event at all",
+    0,
+    "Both involve a proteobacterium becoming a mitochondrion."
+   ]
+  ]
+ },
+ {
+  "ch": 1,
+  "p": "41",
+  "src": "new",
+  "q": "Which is NOT a feature shared by mitochondria and chloroplasts?",
+  "opts": [
+   [
+    "Both contain their own circular genome",
+    0,
+    "True of both; it is part of why they are called semi-autonomous."
+   ],
+   [
+    "Both are part of the endomembrane system",
+    1,
+    "The notes name mitochondria and chloroplasts as the two membranous organelles that are not part of the endomembrane system."
+   ],
+   [
+    "Both grow and multiply independently",
+    0,
+    "True of both; they are semi-autonomous."
+   ],
+   [
+    "Both are surrounded by a double membrane",
+    0,
+    "True of both; each has an outer and an inner membrane."
+   ]
+  ]
+ },
+ {
+  "ch": 2,
+  "p": "33",
+  "src": "new",
+  "q": "Which statement about phospholipid structure is correct?",
+  "opts": [
+   [
+    "A phospholipid has three fatty acid tails attached to glycerol",
+    0,
+    "Three fatty acids on glycerol is a triacylglycerol; a phospholipid has two tails."
+   ],
+   [
+    "The two fatty acid tails are polar and face the surrounding water",
+    0,
+    "The tails are nonpolar and hydrophobic; they face the inside of the bilayer."
+   ],
+   [
+    "The phosphate group is part of the hydrophobic region of the molecule",
+    0,
+    "The phosphate is in the polar, hydrophilic head."
+   ],
+   [
+    "The hydrophilic head contains glycerol, a phosphate group and a polar group",
+    1,
+    "The notes list glycerol, a phosphate and a polar group as the hydrophilic head region."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "34",
+  "src": "new",
+  "q": "A lipid with a large, bulky polar head and only one hydrophobic tail is added to water. What does it form?",
+  "opts": [
+   [
+    "A bilayer sheet",
+    0,
+    "Bilayers form from lipids with smaller heads and two tails."
+   ],
+   [
+    "A liposome with an inner watery space",
+    0,
+    "A liposome is a closed bilayer, which needs the two-tailed shape."
+   ],
+   [
+    "A micelle",
+    1,
+    "The notes say a bulky head with one buried tail forms spheres called micelles."
+   ],
+   [
+    "A lipid raft",
+    0,
+    "Lipid rafts are microdomains within an existing membrane, not structures formed in water."
+   ]
+  ]
+ },
+ {
+  "ch": 3,
+  "p": "35",
+  "src": "new",
+  "q": "Fig 3.4 compares stearic acid and oleic acid. What does it show?",
+  "opts": [
+   [
+    "Oleic acid's double bond kinks its chain, so it packs less tightly",
+    1,
+    "Oleic acid is unsaturated (one C=C) and kinked; stearic acid is saturated and straight, favouring tight packing."
+   ],
+   [
+    "Stearic acid has a double bond that kinks it, so it packs more loosely than oleic acid",
+    0,
+    "Stearic acid has no double bonds; it is the straight, tightly packing one."
+   ],
+   [
+    "Both chains are straight, but oleic acid packs loosely because it is shorter",
+    0,
+    "Oleic acid is not straight; its double bond introduces a kink."
+   ],
+   [
+    "Oleic acid is saturated, which is why it increases membrane fluidity",
+    0,
+    "Oleic acid is unsaturated; saturated tails decrease fluidity."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "45",
+  "src": "new",
+  "q": "A membrane that lets water through but not sucrose separates a 1% sucrose solution from a 5% sucrose solution. What happens over time?",
+  "opts": [
+   [
+    "Sucrose moves to the 1% side until both sides are equal",
+    0,
+    "The membrane is not permeable to sucrose, so only water can move."
+   ],
+   [
+    "Water moves to the 1% side, toward the lower solute concentration",
+    0,
+    "Water moves toward the higher solute (lower water) concentration."
+   ],
+   [
+    "There is no net movement, since water can cross in both directions",
+    0,
+    "Water crosses both ways, but more moves toward the 5% side, so there is net movement."
+   ],
+   [
+    "Water moves to the 5% side, so the volume on that side rises",
+    1,
+    "As in Fig 3.21, water moves toward the side with more solute (lower water concentration)."
+   ]
+  ]
+ },
+ {
+  "ch": 4,
+  "p": "45",
+  "src": "new",
+  "q": "A red blood cell is placed in a hypotonic solution. Which outcome and term match?",
+  "opts": [
+   [
+    "It loses water and shrivels: crenation",
+    0,
+    "Crenation happens in a hypertonic solution."
+   ],
+   [
+    "It takes in water, swells and may burst: hemolysis",
+    1,
+    "Water moves into the cell; a red blood cell bursting this way is lysis (hemolysis)."
+   ],
+   [
+    "It takes in water and becomes turgid against its wall",
+    0,
+    "Turgor needs a cell wall; red blood cells do not have one."
+   ],
+   [
+    "It loses water and its membrane pulls away: plasmolysis",
+    0,
+    "Plasmolysis is a plant cell in a hypertonic solution."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "43",
+  "src": "new",
+  "q": "Which pairing of a molecule and the way it passively crosses the plasma membrane is correct?",
+  "opts": [
+   [
+    "CO₂: simple diffusion directly through the bilayer",
+    1,
+    "The notes give O₂ and CO₂ as small molecules that cross by simple diffusion."
+   ],
+   [
+    "Na⁺ ions: simple diffusion directly through the bilayer",
+    0,
+    "Charged ions cannot cross the hydrophobic core; they need a channel."
+   ],
+   [
+    "O₂: facilitated diffusion through a carrier protein",
+    0,
+    "O₂ is small and nonpolar and crosses the bilayer directly."
+   ],
+   [
+    "Triacylglycerols: facilitated diffusion through a channel",
+    0,
+    "The notes list hydrophobic molecules such as triacylglycerols under simple diffusion."
+   ]
+  ]
+ },
+ {
+  "ch": 5,
+  "p": "43",
+  "src": "new",
+  "q": "Which order describes how a carrier protein moves a molecule by facilitated diffusion?",
+  "opts": [
+   [
+    "Conformational change → molecule binds on one side → molecule exposed to other side → it diffuses away",
+    0,
+    "Binding of the molecule is what triggers the conformational change, so binding comes first."
+   ],
+   [
+    "Molecule binds on one side → conformational change → molecule exposed to other side → it diffuses away",
+    1,
+    "The notes: the molecule binds, this triggers a shape change, the molecule is exposed to the other surface and diffuses down its gradient."
+   ],
+   [
+    "Molecule binds on one side → ATP is hydrolyzed → conformational change → it diffuses away",
+    0,
+    "Facilitated diffusion is passive; no ATP is used."
+   ],
+   [
+    "Molecule passes through an open pore → conformational change → gate closes → it diffuses away",
+    0,
+    "Passing through an aqueous pore describes a channel protein, not a carrier."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "46",
+  "src": "new",
+  "q": "For each cycle of the Na⁺/K⁺-ATPase, which ions move and in which direction?",
+  "opts": [
+   [
+    "2 Na⁺ out of the cell and 3 K⁺ into the cell",
+    0,
+    "The numbers are reversed; the pump moves 3 Na⁺ and 2 K⁺."
+   ],
+   [
+    "3 Na⁺ into the cell and 2 K⁺ out of the cell",
+    0,
+    "The directions are reversed; Na⁺ goes out and K⁺ comes in."
+   ],
+   [
+    "3 Na⁺ out of the cell and 2 K⁺ into the cell",
+    1,
+    "The notes: 3 Na⁺ out and 2 K⁺ in, both against their concentration gradients."
+   ],
+   [
+    "3 Na⁺ and 2 K⁺ both out of the cell",
+    0,
+    "It is an antiporter, so the two ions move in opposite directions."
+   ]
+  ]
+ },
+ {
+  "ch": 6,
+  "p": "47",
+  "src": "new",
+  "q": "A Na⁺ channel in an animal cell membrane opens. Why does Na⁺ rush into the cell?",
+  "opts": [
+   [
+    "Only its concentration gradient drives it; charge has no effect on ions",
+    0,
+    "Ions are charged, so the electrical part of the gradient also acts on them."
+   ],
+   [
+    "The Na⁺/K⁺ pump uses ATP to push Na⁺ in through the channel",
+    0,
+    "The pump moves Na⁺ out, and channels are passive."
+   ],
+   [
+    "The inside of the cell is positive, which pulls the Na⁺ ions inward",
+    0,
+    "The inside is negative relative to the outside, and a positive inside would repel Na⁺."
+   ],
+   [
+    "Na⁺ is more concentrated outside, and the inside is negative",
+    1,
+    "Na⁺ moves down its electrochemical gradient: chemical (more outside) plus electrical (inside negative)."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "47",
+  "src": "new",
+  "q": "A transporter lets H⁺ flow into the cell down its gradient and uses that energy to push Ca²⁺ out against its gradient. How is this classified?",
+  "opts": [
+   [
+    "Secondary active transport by an antiporter",
+    1,
+    "It uses an existing H⁺ gradient (secondary) and the two ions move in opposite directions (antiport), as in Fig 3.24."
+   ],
+   [
+    "Secondary active transport by a symporter",
+    0,
+    "A symporter moves both solutes in the same direction; here they move opposite ways."
+   ],
+   [
+    "Primary active transport by an antiporter",
+    0,
+    "Primary transport uses ATP directly; this uses an ion gradient."
+   ],
+   [
+    "Facilitated diffusion by a uniporter",
+    0,
+    "A uniporter moves one solute, and Ca²⁺ is moving against its gradient, so it is not passive."
+   ]
+  ]
+ },
+ {
+  "ch": 7,
+  "p": "48",
+  "src": "new",
+  "q": "Which order shows how glucose gets from the gut into the blood through an intestinal cell?",
+  "opts": [
+   [
+    "Facilitated diffusion at the apical membrane → diffusion through cytoplasm → Na⁺/glucose symport at the basal membrane",
+    0,
+    "The mechanisms are swapped: symport is apical, facilitated diffusion is basal."
+   ],
+   [
+    "Simple diffusion across the apical membrane → vesicle transport → Na⁺/glucose symport at the basal membrane",
+    0,
+    "Glucose is polar and needs a transporter; symport happens at the apical side."
+   ],
+   [
+    "Na⁺/glucose symport at the apical membrane → diffusion through cytoplasm → facilitated diffusion at the basal membrane",
+    1,
+    "The notes: Na⁺ entering apically drives glucose in, glucose diffuses through the cell, then leaves basally by facilitated diffusion."
+   ],
+   [
+    "Na⁺/K⁺ pump carries glucose in at the apical membrane → diffusion through cytoplasm → exocytosis at the basal membrane",
+    0,
+    "The Na⁺/K⁺ pump does not carry glucose; it builds the Na⁺ gradient the symporter uses."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "49",
+  "src": "new",
+  "q": "Which is NOT one of the ways a phagocyte kills ingested bacteria, according to your notes?",
+  "opts": [
+   [
+    "Lysozyme in the lysosome degrades bacterial cell walls",
+    0,
+    "The notes list lysozyme as a lysosomal enzyme that breaks down bacterial cell walls."
+   ],
+   [
+    "The acidic pH in the lysosome kills some microorganisms",
+    0,
+    "The notes list the acidic lysosomal pH as a killing mechanism."
+   ],
+   [
+    "Clathrin coating the phagosome digests the bacterial membrane",
+    1,
+    "Clathrin coats the cytoplasmic side of pits in receptor-mediated endocytosis; it is not a digestive agent."
+   ],
+   [
+    "Oxidases in the phagosome produce H₂O₂, which kills some bacteria",
+    0,
+    "The notes list oxidases making H₂O₂ on the inner surface of the phagosome."
+   ]
+  ]
+ },
+ {
+  "ch": 8,
+  "p": "49",
+  "src": "new",
+  "q": "Which order describes receptor-mediated endocytosis?",
+  "opts": [
+   [
+    "Ligand binds receptors in a coated pit → clathrin-coated vesicle pinches off → early endosome → late endosome",
+    1,
+    "Receptors concentrate in the clathrin-coated pit, the vesicle forms, and material goes to peripheral early endosomes then interior late endosomes."
+   ],
+   [
+    "Clathrin-coated vesicle pinches off → ligand binds receptors in a coated pit → late endosome → early endosome",
+    0,
+    "The ligand binds before the vesicle forms, and early endosomes come before late ones."
+   ],
+   [
+    "Ligand binds receptors in a coated pit → vesicle fuses directly with a primary lysosome → late endosome → early endosome",
+    0,
+    "Material goes to early endosomes first; phagosomes are what fuse with primary lysosomes."
+   ],
+   [
+    "Ligand binds receptors in a coated pit → late endosome in the interior → clathrin-coated vesicle forms → early endosome",
+    0,
+    "The vesicle must form before delivery, and early endosomes (near the periphery) come first."
+   ]
+  ]
+ },
+ {
+  "ch": 9,
+  "p": "48",
+  "src": "new",
+  "q": "A drug blocks the Na⁺/K⁺-ATPase in intestinal cells. Over time, which process stops working?",
+  "opts": [
+   [
+    "O₂ entering the cell by simple diffusion",
+    0,
+    "Simple diffusion of gases does not depend on the pump or its gradients."
+   ],
+   [
+    "Uptake of glucose against its concentration gradient",
+    1,
+    "The Na⁺/glucose symporter depends on the Na⁺ gradient the pump builds; once it runs down, glucose uptake stops."
+   ],
+   [
+    "CO₂ leaving the cell by simple diffusion",
+    0,
+    "CO₂ crosses the bilayer directly, no pump needed."
+   ],
+   [
+    "Lateral movement of lipids within the plasma membrane",
+    0,
+    "Membrane fluidity depends on lipid tails and cholesterol, not on the pump."
+   ]
+  ]
+ }
 ]

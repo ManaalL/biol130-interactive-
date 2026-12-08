@@ -35,7 +35,7 @@
  ["Regeneration, reduction, carboxylation",0,"This runs the cycle backwards: reduction comes after carboxylation, not before it."],
  ["Carboxylation, reduction, regeneration",1,"CO₂ is fixed onto RuBP, PGA is reduced to triose phosphate, and RuBP is rebuilt."]]},
 {"ch":6,"p":"123","src":"review","q":"Which statement about how ATP and NADPH are used in the Calvin cycle is correct?","opts":[
- ["ATP is used in both reduction and regeneration; NADPH is used only in reduction",1,"ATP phosphorylates PGA and powers RuBP regeneration; NADPH supplies the electrons in reduction."],
+ ["ATP is used in both reduction and regeneration; NADPH is used only in reduction",1,"Figure 8.9: ATP and NADPH drive the reduction step, and regeneration of RuBP uses ATP only."],
  ["NADPH is used to regenerate RuBP; ATP is used only in carboxylation",0,"Regeneration uses ATP, and carboxylation by rubisco does not use ATP."],
  ["Rubisco uses ATP to attach CO₂ to RuBP during the carboxylation step",0,"Carboxylation needs no ATP; ATP is used in reduction and regeneration."],
  ["The Calvin cycle produces ATP and NADPH for the light reactions",0,"It is the other way round: the light reactions make ATP and NADPH and the Calvin cycle uses them."]]},
@@ -45,8 +45,8 @@
  ["Attaching CO₂ to RuBP, so no PGA is made",1,"Rubisco catalyzes carboxylation, the step that brings CO₂ into an organic molecule."],
  ["Exporting triose phosphate, while PGA keeps being made",0,"PGA is made by rubisco's reaction, so it would stop being made too."]]},
 {"ch":5,"p":"122","src":"review","q":"Which statement correctly compares the photosynthetic electron transport chain with the one in mitochondria?","opts":[
- ["Both chains pump H⁺ into the stroma, which then drives ATP synthase",0,"The photosynthetic chain pumps H⁺ into the thylakoid lumen; the mitochondrial chain pumps into the intermembrane space."],
- ["Photosynthetic electrons come from water and end on NADP⁺; mitochondrial electrons come from NADH and FADH₂ and end on O₂",1,"This matches the donor and final acceptor of each chain."],
+ ["Both chains pump H⁺ into the stroma, and in both the H⁺ flows back through ATP synthase",0,"The photosynthetic chain pumps H⁺ into the thylakoid lumen; the mitochondrial chain pumps into the intermembrane space."],
+ ["Photosynthetic electrons go from water to NADP⁺; mitochondrial ones go from NADH and FADH₂ to O₂",1,"This matches the donor and final acceptor of each chain."],
  ["The photosynthetic chain is in the inner chloroplast membrane; the mitochondrial chain is in the outer membrane",0,"The photosynthetic chain is in the thylakoid membrane, and the mitochondrial one is in the inner membrane."],
  ["Chloroplast ATP is exported to the whole cell, while mitochondrial ATP stays in the mitochondrion",0,"This is reversed: chloroplast ATP stays in the chloroplast, which is why plants need mitochondria."]]},
 {"ch":0,"p":"117","src":"review","q":"Why is photosynthesis essential even for organisms that cannot do it?","opts":[
@@ -149,7 +149,7 @@
  ["Bacteria with one photosystem; cyanobacteria with two use water as donor; a eukaryote engulfs a cyanobacterium; it becomes the chloroplast",1,"This follows the notes: one photosystem, then two in cyanobacteria, then endosymbiosis."],
  ["Cyanobacteria with two photosystems; bacteria with a single photosystem; a eukaryote engulfs a cyanobacterium; it becomes the chloroplast",0,"Early photosynthetic bacteria had a single photosystem before two evolved."],
  ["Bacteria with a single photosystem; a eukaryote engulfs one of them; the chloroplast develops a second photosystem; it starts using water",0,"The engulfed cyanobacterium already had both photosystems and used water."]]},
-{"ch":8,"p":"125","src":"new","q":"Which order follows the energy from one photon to stored starch?","opts":[
+{"ch":8,"p":"117","src":"new","q":"Which order follows the energy from one photon to stored starch?","opts":[
  ["Electron flow makes ATP and NADPH; photon absorbed; energy reaches the reaction center; Calvin cycle makes triose phosphate; starch",0,"Light must be absorbed and reach the reaction center before electrons can flow."],
  ["Photon absorbed; Calvin cycle makes triose phosphate; energy reaches the reaction center; electron flow makes ATP and NADPH; starch",0,"The Calvin cycle needs the ATP and NADPH from electron flow first."],
  ["Photon absorbed; energy reaches the reaction center; electron flow makes ATP and NADPH; Calvin cycle makes triose phosphate; starch",1,"Light capture comes first, then the Calvin cycle uses its products, and the excess is stored."],

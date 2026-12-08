@@ -18,13 +18,13 @@
  ["Breaking any chemical bond releases energy, and glucose has many bonds",0,"Breaking bonds takes energy; the energy comes from electrons ending up at lower energy levels in the products."],
  ["Electrons in glucose's C–C and C–H bonds end up on O₂, at a lower energy level",1,"Moving electrons from high to low energy releases free energy, which the cell captures in ATP and reduced carriers."],
  ["O₂ donates high-energy electrons to glucose, which then splits into CO₂",0,"The direction is reversed: glucose is the electron donor and O₂ is the final electron acceptor."],
- ["CO₂ and H₂O have more free energy than glucose and O₂, and the difference is stored in ATP",0,"The products have much less free energy; ΔG falls to about −700 kcal/mol on the notes' graph."]]},
+ ["CO₂ and H₂O have more free energy than glucose and O₂, and the difference is stored in ATP",0,"The products have much less free energy; on the notes' graph ΔG drops steeply from glucose down to CO₂."]]},
 {"ch":7,"p":"111","src":"review","q":"Which statement correctly distinguishes aerobic respiration from fermentation?","opts":[
  ["Fermentation happens in the mitochondria, while aerobic respiration finishes in the cytosol",0,"Fermentation happens in the cytosol after glycolysis; stages 2 to 4 of aerobic respiration are in the mitochondria."],
  ["Fermentation makes about 32 ATP per glucose, just more slowly than aerobic respiration",0,"Fermentation gives only the 2 ATP from glycolysis per glucose."],
  ["Both begin with glycolysis, but only aerobic respiration oxidizes glucose completely to CO₂ and H₂O",1,"Glycolysis is shared; with O₂ the pyruvate is fully oxidized, without O₂ it is only reduced to lactic acid or ethanol."],
  ["Aerobic respiration uses pyruvate as the final electron acceptor, and fermentation uses O₂",0,"This is reversed: O₂ is the final acceptor in aerobic respiration, and pyruvate (or acetaldehyde) takes the electrons in fermentation."]]},
-{"ch":7,"p":"111","src":"review","q":"When O₂ is present, how is the NADH made in glycolysis turned back into NAD⁺?","opts":[
+{"ch":5,"p":"109","src":"review","q":"When O₂ is present, how is the NADH made in glycolysis turned back into NAD⁺?","opts":[
  ["It reduces pyruvate to lactic acid in the cytosol",0,"That is how NAD⁺ is regenerated without O₂, in fermentation."],
  ["Its electrons are passed to the electron transport chain and end up on O₂",1,"With O₂ available, NADH is oxidized back to NAD⁺ by giving its electrons to the electron transport chain."],
  ["It is oxidized by ATP synthase as protons flow into the matrix",0,"ATP synthase uses the proton gradient; it does not take electrons from NADH."],
@@ -53,7 +53,7 @@
  ["Intermembrane space: the citric acid cycle",0,"The citric acid cycle runs in the matrix; the intermembrane space is where protons are pumped to."],
  ["Inner membrane: the electron transport chain and ATP synthase",1,"Both are embedded in the inner membrane, which is what lets them build and use the proton gradient."],
  ["Outer membrane: proton pumping by complexes I, III and IV",0,"The complexes are in the inner membrane, not the outer one."],
- ["Matrix: glycolysis",0,"Glycolysis happens in the cytosol, outside the mitochondrion."]]},
+ ["Matrix: glycolysis, splitting glucose into two pyruvates",0,"Glycolysis happens in the cytosol, outside the mitochondrion."]]},
 {"ch":0,"p":"100","src":"new","q":"Which statement about the stages of cellular respiration is NOT correct?","opts":[
  ["Stage 3 releases CO₂, a small amount of energy and electron carriers",0,"This is true: the citric acid cycle breaks down acetyl-CoA and releases all three."],
  ["Stage 4 is where the electron carriers from stages 1 to 3 release their high-energy electrons",0,"This is true: oxidative phosphorylation uses NADH and FADH₂ from the earlier stages."],
@@ -64,7 +64,7 @@
  ["Original donor: glucose; final acceptor: O₂",1,"Glucose is oxidized and gives up the electrons; O₂ accepts them at the end and forms H₂O."],
  ["Original donor: O₂; final acceptor: glucose",0,"This is reversed: glucose is oxidized and O₂ is reduced."],
  ["Original donor: glucose; final acceptor: NAD⁺",0,"NAD⁺ is an intermediate carrier, not the final acceptor."]]},
-{"ch":1,"p":"102","src":"new","q":"On the free-energy graph of cellular respiration (Figure 7.4), ΔG falls step by step from 0 to about −700 kcal/mol as glucose is broken down. What does this fall represent?","opts":[
+{"ch":1,"p":"102","src":"new","q":"On the free-energy graph of cellular respiration (Figure 7.4), ΔG falls step by step as glucose is broken down. What does this fall represent?","opts":[
  ["Energy that has to be put in to break glucose down",0,"A falling ΔG means energy is released, not supplied."],
  ["Energy that ends up stored in the products CO₂ and H₂O",0,"CO₂ and H₂O are at the bottom of the graph; they hold less free energy, not more."],
  ["Energy released all at once as heat in a single step",0,"The graph falls in many steps because the energy of glucose is released slowly."],
@@ -95,9 +95,9 @@
  ["It is the enzyme complex that removes CO₂ from pyruvate",0,"The pyruvate dehydrogenase complex catalyzes the reactions; coenzyme A is a carrier."],
  ["It transports pyruvate from the cytosol into the matrix",0,"Coenzyme A picks up the acetyl group after pyruvate is in the matrix and oxidized."]]},
 {"ch":4,"p":"107","src":"new","q":"In the citric acid cycle (Figure 7.10), which step releases CO₂?","opts":[
- ["Acetyl-CoA joining oxaloacetate to form citrate",0,"Carbons are added here (2C + 4C = 6C), not lost."],
+ ["Acetyl-CoA plus oxaloacetate to citrate",0,"Carbons are added here (2C + 4C = 6C), not lost."],
  ["Succinate to fumarate",0,"This step makes FADH₂; both are four-carbon molecules."],
- ["Isocitrate (6C) to α-ketoglutarate (5C)",1,"A carbon is lost as CO₂ and NADH is made; the other CO₂ comes at α-ketoglutarate to succinyl-CoA."],
+ ["Isocitrate to α-ketoglutarate",1,"Isocitrate (6C) becomes α-ketoglutarate (5C): a carbon is lost as CO₂ and NADH is made. The other CO₂ comes at α-ketoglutarate to succinyl-CoA."],
  ["Malate to oxaloacetate",0,"This step makes NADH; both molecules have four carbons."]]},
 {"ch":4,"p":"107","src":"new","q":"Which match of a citric acid cycle step and its product is correct?","opts":[
  ["Succinyl-CoA to succinate: NADH and CO₂",0,"This step makes GTP, then ATP, by substrate-level phosphorylation."],

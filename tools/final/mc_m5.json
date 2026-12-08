@@ -13,7 +13,7 @@
 
 {"ch":3,"p":"72","src":"review","q":"How do primary and secondary structure differ?","opts":[
 ["Primary is held by hydrogen bonds between R groups; secondary is held by peptide bonds between backbone groups.",0,"This swaps them: primary is peptide-bonded sequence, secondary is held by backbone H-bonds."],
-["Primary is the linear sequence of amino acids; secondary is local folding of the backbone held by H-bonds between backbone groups.",1,"That matches the notes: 1° is the sequence N to C, and 2° (α helix, β sheet) comes from backbone H-bonds without R groups."],
+["Primary is the linear sequence of amino acids; secondary is backbone folding held by backbone H-bonds.",1,"That matches the notes: 1° is the sequence N to C, and 2° (α helix, β sheet) comes from backbone H-bonds without R groups."],
 ["Primary is the 3-D shape of one whole polypeptide; secondary is how several subunits fit together into one protein.",0,"Those describe tertiary and quaternary structure."],
 ["Primary is set by how the protein folds; secondary is the sequence of amino acids that the genome codes for.",0,"Backwards: the sequence is primary structure, and it determines how the protein folds."]]},
 
@@ -29,7 +29,7 @@
 ["The secondary structure is unaffected, but the peptide bonds on either side of the new residue break apart.",0,"A substitution does not break peptide bonds; the backbone stays intact."],
 ["Aspartic acid forms a disulfide bond inside the core, which makes the enzyme more stable than before.",0,"Only cysteine has the –SH group needed to form a disulfide bond."]]},
 
-{"ch":6,"p":"76","src":"review","q":"A synthetase error attaches alanine to a tRNA whose anticodon pairs with a cysteine codon. What happens when this tRNA is used in translation?","opts":[
+{"ch":5,"p":"76","src":"review","q":"A synthetase error attaches alanine to a tRNA whose anticodon pairs with a cysteine codon. What happens when this tRNA is used in translation?","opts":[
 ["Alanine is inserted wherever the mRNA has that cysteine codon, because the ribosome matches codon to anticodon only.",1,"The ribosome checks codon–anticodon base pairing, not the amino acid, which is why accurate synthetases matter."],
 ["The ribosome detects the wrong amino acid and rejects the tRNA before it can enter the A site.",0,"The A site accepts a tRNA based on anticodon pairing; the amino acid it carries is not checked there."],
 ["Alanine is inserted at alanine codons, because the amino acid attached decides which codon the tRNA binds.",0,"The anticodon, not the amino acid, decides which codon a tRNA pairs with."],
@@ -53,7 +53,7 @@
 ["Ribosome shifts one codon → charged tRNA enters the P site → chain moves to the E-site tRNA → empty tRNA leaves from the A site",0,"Incoming tRNAs enter the A site, the chain is never moved to the E site, and tRNAs exit from E."],
 ["Charged tRNA enters the A site → ribosome shifts one codon → chain moves from the A-site tRNA to the P-site amino acid → empty tRNA leaves from the E site",0,"The peptide bond forms before the shift, and the chain moves from the P-site tRNA onto the A-site amino acid."]]},
 
-{"ch":9,"p":"78","src":"review","q":"A point mutation changes an mRNA codon from UGG (Trp) to UGA. What is the most likely effect on the protein?","opts":[
+{"ch":4,"p":"78","src":"review","q":"A point mutation changes an mRNA codon from UGG (Trp) to UGA. What is the most likely effect on the protein?","opts":[
 ["Nothing changes, because the code is redundant and UGA is just another codon for Trp.",0,"UGA is one of the three stop codons, not a Trp codon."],
 ["One Trp is replaced by a different amino acid, and the rest of the protein is made normally.",0,"UGA does not code for any amino acid; it signals termination."],
 ["Every codon after the mutation is read in a new reading frame, so all later amino acids change.",0,"A substitution keeps the number of bases the same, so the reading frame does not shift."],
@@ -128,7 +128,7 @@
 {"ch":4,"p":"76","src":"new","q":"One extra nucleotide is inserted into an mRNA just after the AUG start codon. What happens downstream?","opts":[
 ["Only the one amino acid at the insertion changes, because each codon is read on its own.",0,"Codons are read as consecutive nonoverlapping triplets, so one extra base shifts every later triplet."],
 ["The ribosome skips the extra base and returns to the original reading frame.",0,"The ribosome moves exactly one codon at a time from the start; it has no way to skip a base."],
-["Every codon after the insertion is read in a new reading frame, so the amino acids change from that point on.",1,"The reading frame is fixed at the start codon, so one extra base changes every triplet after it."],
+["Every later codon is read in a new reading frame, so the amino acids change from that point on.",1,"The reading frame is fixed at the start codon, so one extra base changes every triplet after it."],
 ["Nothing changes, because the code is redundant and most codons still give the same amino acid.",0,"Redundancy covers some single-base substitutions, not a shifted reading frame."]]},
 
 {"ch":4,"p":"78","src":"new","q":"The template DNA strand contains 3′-TAC-5′. What is the anticodon on the tRNA that reads the resulting mRNA codon?","opts":[
@@ -144,7 +144,7 @@
 ["UGA",0,"UGA is one of the three stop codons."]]},
 
 {"ch":5,"p":"75","src":"new","q":"Which statement about ribosomes is correct?","opts":[
-["They are made of rRNA and protein in a small and a large subunit, and the large subunit holds the A, P and E sites.",1,"The notes describe ribosomes as RNA plus protein in two subunits, with the three tRNA sites in the large subunit."],
+["They are made of rRNA and protein, arranged as one small subunit and one large subunit.",1,"The notes describe ribosomes as a complex of RNA and protein with a small and a large subunit."],
 ["They are made entirely of protein, and the only RNA found inside them is the mRNA being translated.",0,"Ribosomes contain ribosomal RNA as well as protein."],
 ["Prokaryotic ribosomes are larger than eukaryotic ribosomes, which is why bacteria translate faster.",0,"The notes say eukaryotic ribosomes are larger than prokaryotic ones."],
 ["They move along the mRNA from the 3′ end toward the 5′ end, reading one codon at a time.",0,"Ribosomes move along the mRNA 5′ to 3′."]]},
@@ -195,7 +195,7 @@
 ["SRP binds its receptor on the ER → SRP binds the signal sequence → protein enters the ER lumen → translation begins",0,"Translation has to start first so the signal sequence exists for SRP to bind."],
 ["SRP binds the signal sequence → synthesis resumes through a channel → SRP binds its receptor on the ER → protein ends up in the ER lumen",0,"Synthesis resumes only after SRP has docked at its receptor and the ribosome is at the channel."],
 ["Translation finishes in the cytosol → SRP binds the signal sequence → SRP binds its receptor on the ER → protein is threaded into the lumen",0,"SRP acts while the chain is growing and halts translation; the protein is threaded in as it is made."],
-["SRP binds the signal sequence and halts translation → SRP binds its receptor on the ER → SRP leaves and synthesis resumes through a channel → protein ends up in the ER lumen",1,"These are the four steps of Figure 5.20 in order."]]},
+["SRP binds the signal sequence → SRP binds its receptor on the ER → synthesis resumes through a channel → protein ends up in the ER lumen",1,"These are the four steps of Figure 5.20 in order."]]},
 
 {"ch":9,"p":"83","src":"new","q":"Which order shows eukaryotic gene expression from start to finish?","opts":[
 ["Transcription → transport through nuclear pores → RNA processing → translation",0,"RNA processing happens in the nucleus, before the mRNA is transported out."],
