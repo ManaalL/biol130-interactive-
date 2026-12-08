@@ -1,0 +1,199 @@
+[
+{"ch":0,"p":"90","src":"review","q":"Heliobacteria get their energy from sunlight but take their carbon from organic compounds. They are:","opts":[
+["Photoautotrophs",0,"Autotrophs make their own organic carbon from CO₂; heliobacteria take carbon from organic compounds."],
+["Chemoheterotrophs",0,"Chemotrophs get energy from chemical compounds, but heliobacteria use sunlight."],
+["Photoheterotrophs",1,"Energy from sunlight makes them phototrophs, and organic carbon makes them heterotrophs (Figure 6.1)."],
+["Chemoautotrophs",0,"Both halves are wrong: their energy comes from light and their carbon from organic compounds."]]},
+
+{"ch":1,"p":"91","src":"review","q":"Which statement correctly contrasts catabolic and anabolic pathways?","opts":[
+["Catabolic pathways build macromolecules and make ATP; anabolic pathways break them down and use ATP.",0,"The direction is swapped: catabolism breaks down and anabolism builds."],
+["Catabolic pathways break macromolecules into subunits and make ATP; anabolic pathways build them and use ATP.",1,"This matches Figure 6.2: catabolism makes ATP from ADP + Pᵢ, and anabolism spends it."],
+["Both kinds of pathway make ATP, but only anabolic pathways are catalyzed by enzymes.",0,"Anabolism uses ATP, and the notes say both anabolic and catabolic reactions are catalyzed by enzymes."],
+["Catabolic pathways need an input of ATP to run; anabolic pathways release energy that is stored as ATP.",0,"The energy roles are swapped: catabolism produces ATP and anabolism requires it."]]},
+
+{"ch":4,"p":"93","src":"review","q":"A muscle cell converts the chemical energy in food into the kinetic energy of movement. Which statement fits both laws of thermodynamics?","opts":[
+["Some of the energy is destroyed during the conversion, which is why the cell has to keep taking in food.",0,"The first law says energy is never destroyed; it is converted, partly to heat."],
+["All of the chemical energy becomes movement, because energy can only change from one form to another.",0,"The second law says transformations are not 100% efficient; some energy is released as heat."],
+["New energy is created when ATP is hydrolyzed, and that extra energy is what powers the movement.",0,"The first law says energy can't be created; ATP hydrolysis releases energy already stored in its bonds."],
+["The total energy is unchanged, but some is released as heat, so less is left to do work.",1,"Energy is conserved (first law), but each transformation loses usable energy, often as heat, increasing entropy (second law)."]]},
+
+{"ch":2,"p":"91","src":"review","q":"Which statement about potential and kinetic energy is correct?","opts":[
+["Potential energy is stored and not tied to movement, and it can be converted into kinetic energy.",1,"The notes define potential energy as stored and say energy can be converted from one form to another."],
+["Kinetic energy is the form of energy stored in the chemical bonds between atoms in a molecule.",0,"Chemical energy in bonds is a form of potential energy; kinetic energy is energy of motion."],
+["Once energy is stored as potential energy, it stays in that form and cannot become kinetic energy.",0,"The ball in Figure 6.3 shows potential energy turning into kinetic energy as it bounces down."],
+["Strong chemical bonds hold more potential energy than weak chemical bonds do.",0,"The notes say strong bonds hold less potential energy and weak bonds hold more."]]},
+
+{"ch":5,"p":"94","src":"review","q":"A graph of free energy against the course of a reaction shows the products sitting lower than the reactants. Which describes this reaction?","opts":[
+["Endergonic, +ΔG, nonspontaneous; the drop is the energy required",0,"Endergonic reactions have products higher than reactants, as in Figure 6.8a."],
+["Exergonic, −ΔG, spontaneous; the drop is the energy released",1,"Figure 6.8b: reactants above products means energy is released, ΔG is negative and the reaction is spontaneous."],
+["Exergonic, +ΔG, spontaneous; the drop is the energy released",0,"Exergonic reactions have a negative ΔG, since products minus reactants is below zero."],
+["Endergonic, −ΔG, spontaneous; the drop is the activation energy",0,"Activation energy is the hump to the transition state, not the difference between reactants and products."]]},
+
+{"ch":7,"p":"96","src":"review","q":"Which statement about how an enzyme speeds up a reaction is correct?","opts":[
+["It raises the kinetic energy of the reactants so that more of them can clear the same activation barrier.",0,"Enzymes lower the barrier itself rather than adding energy to the reactants."],
+["It makes the ΔG of the reaction more negative, so the reaction releases more energy and runs faster.",0,"ΔG is the same with and without an enzyme (Figure 6.10)."],
+["Its active site binds the substrate and stabilizes the transition state, which lowers the activation energy.",1,"The notes say the active site stabilizes the transition state, lowering Eₐ so the reaction can proceed."],
+["It is used up as it reacts with the substrate, so each enzyme molecule can catalyze only one reaction.",0,"The cycle ends with E + P, so the enzyme is released unchanged and can act again."]]},
+
+{"ch":6,"p":"95","src":"review","q":"Why is ATP hydrolysis an exergonic reaction?","opts":[
+["The products have less free energy than ATP and water, because ADP has fewer repelling phosphates and lower potential energy.",1,"The notes say ADP has lower potential energy than ATP, so ΔG is negative (−7.3 kcal/mol)."],
+["The bonds between ATP's phosphate groups are very strong, so breaking them releases the large amount of energy they store.",0,"The notes say the bonds are weak and unstable; weak bonds hold more potential energy."],
+["Water adds its own energy to ATP, so the products end up with more free energy than the reactants did.",0,"If products had more free energy, ΔG would be positive and the reaction endergonic."],
+["The reaction needs a large input of energy to break the phosphate bond, which is then released again as heat.",0,"ATP hydrolysis is spontaneous; it releases free energy rather than needing a net input."]]},
+
+{"ch":6,"p":"96","src":"review","q":"An endergonic reaction in a cell has ΔG = +5.0 kcal/mol. Which change would let it proceed?","opts":[
+["Adding an enzyme, which lowers its ΔG from +5.0 kcal/mol to below zero",0,"Enzymes lower activation energy but do not change ΔG."],
+["Coupling it to a reaction with ΔG = −3.0 kcal/mol, giving a net ΔG of +2.0 kcal/mol",0,"The net ΔG is still positive, so the coupled reaction is still nonspontaneous."],
+["Coupling it to ATP hydrolysis (ΔG = −7.3 kcal/mol), giving a net ΔG of −2.3 kcal/mol",1,"Coupling works when the net ΔG is negative, as in Figure 6.11."],
+["Coupling it to a second endergonic reaction so that the two positive ΔG values cancel out",0,"Two positive ΔG values add to a larger positive value; coupling needs an exergonic partner."]]},
+
+{"ch":8,"p":"97","src":"review","q":"A drug has nearly the same shape as an enzyme's substrate and binds in the enzyme's active site. Which describes it?","opts":[
+["A noncompetitive inhibitor: it binds away from the active site and changes the enzyme's shape",0,"This drug binds the active site itself, which is the competitive case."],
+["A competitive inhibitor: it competes with the substrate for the active site and lowers the rate",1,"The notes define a competitive inhibitor as one that binds the active site, competing with the substrate."],
+["An activator: it fills the active site and holds it open, which speeds the reaction up",0,"A molecule that blocks the substrate from the active site reduces the rate."],
+["A feedback inhibitor: it is the pathway's end product and binds a site other than the active site",0,"Nothing says it is an end product, and it binds the active site, not another site."]]},
+
+{"ch":8,"p":"97","src":"review","q":"A mutation changes threonine dehydratase so that isoleucine can no longer bind to it. What happens when isoleucine builds up in the cell?","opts":[
+["The pathway stops at once, because isoleucine now binds the active site in place of threonine.",0,"The mutation stops isoleucine binding; it does not move isoleucine into the active site."],
+["Threonine stops being converted, because threonine dehydratase needs isoleucine bound to work.",0,"Isoleucine is an inhibitor of the enzyme, not something it needs to work."],
+["Only the last enzyme in the pathway is inhibited, so P4 builds up instead of isoleucine.",0,"In this pathway isoleucine regulates the first enzyme, threonine dehydratase."],
+["The pathway keeps running and keeps making isoleucine, using energy the cell could have saved.",1,"Without feedback inhibition the first step is never turned off, so the cell loses the balance and energy savings regulation gives."]]},
+
+{"ch":5,"p":"95","src":"review","q":"A reaction has a negative ΔG, yet almost none of it happens in a test tube. What best explains this?","opts":[
+["A negative ΔG means the reaction is nonspontaneous and needs an energy input before it can run.",0,"A negative ΔG means the reaction is spontaneous (exergonic)."],
+["The products have more free energy than the reactants, so the reaction tends to run backward.",0,"That would be a positive ΔG; here the reactants have more free energy."],
+["The reactants lack enough kinetic energy to get over the activation energy barrier.",1,"Spontaneous does not mean fast: every reaction must reach the transition state, which takes Eₐ."],
+["The first law prevents any energy from being released until an enzyme is added to the tube.",0,"The first law is about conservation of energy, not whether a reaction starts."]]},
+
+{"ch":7,"p":"96","src":"review","q":"A mutation changes an amino acid far from the active-site residues in the linear sequence, yet the enzyme stops working. What is the best explanation?","opts":[
+["Folding brings distant amino acids together to form the active site, so the change can alter the fold and the site's shape.",1,"Figure 6.12: active-site amino acids are often far apart in the sequence, and folding sets the 3-D shape."],
+["Only amino acids next to each other in the sequence form the active site, so the mutation must have hit one of them.",0,"The notes say active-site amino acids are often far apart in the linear sequence."],
+["The mutation changed the ΔG of the reaction the enzyme catalyzes, so the reaction became endergonic.",0,"Enzymes do not set ΔG; it is the same with or without them."],
+["Enzymes are made of RNA, so any sequence change stops them from base pairing with their substrate.",0,"The notes say reactions are catalyzed by proteins called enzymes, and substrates bind by shape and chemistry."]]},
+
+{"ch":0,"p":"90","src":"new","q":"Which statement about phototrophs and chemotrophs is correct?","opts":[
+["Phototrophs such as plants use energy from the sun to turn CO₂ and water into sugar and O₂.",1,"This is the notes' description of phototrophs, with plants as the most common example."],
+["Chemotrophs such as plants get their energy from chemical compounds they absorb from the soil.",0,"Plants are phototrophs; animals are the most common chemotrophs."],
+["Phototrophs get energy by ingesting other organisms and breaking them down into CO₂ and water.",0,"That describes chemotrophs such as animals."],
+["Whether an organism is a phototroph depends on where it gets its carbon, not where it gets its energy.",0,"Phototroph and chemotroph refer to the energy source; autotroph and heterotroph refer to the carbon source."]]},
+
+{"ch":0,"p":"90","src":"new","q":"Which organism in Figure 6.1 is a chemoautotroph?","opts":[
+["Cyanobacteria",0,"Cyanobacteria are photoautotrophs: energy from sunlight, carbon from CO₂."],
+["Heliobacteria",0,"Heliobacteria are photoheterotrophs."],
+["Animals",0,"Animals are chemoheterotrophs: they get both energy and carbon from organic compounds."],
+["Sulfur-oxidizing bacteria",1,"Figure 6.1 lists sulfur-oxidizing and hydrogen bacteria as chemoautotrophs."]]},
+
+{"ch":1,"p":"91","src":"new","q":"Which best describes a metabolic pathway?","opts":[
+["A single reaction that converts a macromolecule directly into ATP",0,"A pathway is a series of linked reactions, not one reaction."],
+["A series of linked reactions in which the products of one are the reactants of the next",1,"This is the notes' definition of a metabolic pathway."],
+["The route a protein takes from the ribosome to its final place in the cell",0,"That describes protein sorting from Module 5."],
+["A group of unrelated reactions that happen in the same organelle at once",0,"Pathway reactions are linked through shared products and reactants."]]},
+
+{"ch":1,"p":"91","src":"new","q":"Based on Figure 6.2, which process makes ATP from ADP + Pᵢ?","opts":[
+["Joining nucleotides into a nucleic acid",0,"Building a macromolecule is anabolism, which uses ATP."],
+["Linking amino acids into a protein",0,"Building a protein is anabolism, which uses ATP."],
+["Breaking a lipid down into fatty acids",1,"Breaking a macromolecule into subunits is catabolism, which makes ATP."],
+["Building a carbohydrate from sugars",0,"Building a carbohydrate is anabolism, which uses ATP."]]},
+
+{"ch":2,"p":"91","src":"new","q":"Chemical energy is best described as:","opts":[
+["Kinetic energy of molecules moving and colliding in solution",0,"Chemical energy is stored, not energy of motion."],
+["Heat released whenever a molecule is broken into smaller pieces",0,"Heat may be released when bonds break, but chemical energy is what the bonds hold."],
+["Potential energy held in the bonds between pairs of atoms in a molecule",1,"The notes define chemical energy as the potential energy held in chemical bonds."],
+["Energy that exists only while a molecule is being built by the cell",0,"Chemical energy stays stored in the bonds of the finished molecule."]]},
+
+{"ch":3,"p":"92","src":"new","q":"A molecule contains adenine, ribose and two phosphate groups. It is:","opts":[
+["ADP",1,"Adenosine with two phosphate groups is adenosine diphosphate."],
+["AMP",0,"AMP has only one phosphate group."],
+["ATP",0,"ATP has three phosphate groups."],
+["Adenosine",0,"Adenosine is adenine plus ribose with no phosphate groups."]]},
+
+{"ch":3,"p":"92","src":"new","q":"Which statement about the structure of ATP is correct?","opts":[
+["ATP contains deoxyribose, the same five-carbon sugar found in DNA.",0,"ATP's five-carbon sugar is ribose."],
+["Adenine plus ribose forms adenosine, and adding three phosphate groups gives ATP.",1,"This is Figure 6.4: adenosine plus three phosphates is adenosine triphosphate."],
+["ATP's usable energy is held mainly in the bond between adenine and ribose.",0,"The notes stress that ATP's energy is in the bonds connecting the phosphate groups."],
+["ATP's three phosphate groups are positively charged and attract one another.",0,"They are negatively charged and repel one another, which makes the bonds unstable."]]},
+
+{"ch":4,"p":"93","src":"new","q":"In Figure 6.6, 4 units of energy go into a transformation; 3 come out able to do work and 1 comes out mostly as heat. What does this show?","opts":[
+["One unit of energy is destroyed, so this transformation breaks the first law.",0,"The heat unit still exists; total energy before equals total energy after."],
+["The transformation is only 75% efficient because no enzyme was present to help.",0,"Enzymes change activation energy, not the efficiency limit set by the second law."],
+["The heat is still fully available to do work, so no usable energy is lost.",0,"The heat is the part no longer available for work; that is the loss of usable energy."],
+["Total energy is conserved, but usable energy drops and entropy increases.",1,"Figure 6.6 shows both laws: total stays at 4, but one unit is lost as heat, increasing entropy."]]},
+
+{"ch":4,"p":"93","src":"new","q":"When an electron moves from a higher energy level to a lower one, what happens?","opts":[
+["Energy is released as heat or light",1,"The notes say this move releases energy as heat or light."],
+["Energy must be put in, as in an endergonic reaction",0,"Moving to a lower energy level releases energy rather than needing it."],
+["The electron's extra energy is destroyed",0,"The first law says energy is never destroyed; it is released."],
+["The electron gains potential energy",0,"A lower energy level means less potential energy, not more."]]},
+
+{"ch":4,"p":"93","src":"new","q":"Which statement is NOT consistent with the second law of thermodynamics?","opts":[
+["A ball rolls down a staircase without any input of energy.",0,"Consistent: going from higher to lower energy is spontaneous."],
+["Each energy transformation in a cell leaves less usable energy than before.",0,"Consistent: transformations are not 100% efficient."],
+["A cell converts the energy in glucose into ATP with no energy released as heat.",1,"Not consistent: every transformation releases some energy, often as heat, so none is 100% efficient."],
+["Events in the universe proceed from a higher energy state to a lower one.",0,"Consistent: this is how the notes state the second law."]]},
+
+{"ch":5,"p":"94","src":"new","q":"For the reaction CO₂ + H₂O ⇌ H₂CO₃, a large amount of extra carbonic acid is added. What is the most likely effect?","opts":[
+["The reaction shifts forward, making even more H₂CO₃",0,"Adding product pushes the reaction toward the reactants, not toward more product."],
+["The reaction shifts backward, making more CO₂ and H₂O",1,"The notes say the concentrations of products and reactants influence whether a reaction goes forward or backward."],
+["Nothing, because concentrations do not affect a reaction's direction",0,"The notes say concentrations do influence direction (chemical equilibrium)."],
+["The reaction stops for good, because the product is now in excess",0,"The reaction is reversible; excess product drives the backward direction."]]},
+
+{"ch":5,"p":"94","src":"new","q":"Which statement about Gibbs free energy (G) is correct?","opts":[
+["G is the total energy of a system, also called its enthalpy (H).",0,"Total energy is enthalpy, H; G is only the part available to do work."],
+["A positive ΔG means the reaction releases energy for other processes.",0,"A positive ΔG is endergonic: the reaction needs an input of energy."],
+["G is the energy available to do work, and ΔG is products minus reactants.",1,"The notes define G this way, with Δ = final state − initial state."],
+["ΔG tells how fast a reaction runs, so a large negative ΔG means a fast reaction.",0,"ΔG tells whether a reaction is spontaneous; speed depends on activation energy."]]},
+
+{"ch":6,"p":"95","src":"new","q":"What is the ΔG of ATP + H₂O → ADP + Pᵢ, as given in the notes?","opts":[
+["+7.3 kcal/mol",0,"The sign is wrong; ATP hydrolysis releases energy, so ΔG is negative."],
+["−4.0 kcal/mol",0,"That is the net ΔG of the coupled glucose phosphorylation in Figure 6.11."],
+["+3.3 kcal/mol",0,"That is the ΔG of glucose + Pᵢ → glucose 6-phosphate."],
+["−7.3 kcal/mol",1,"The notes give ATP hydrolysis as exergonic with ΔG = −7.3 kcal/mol."]]},
+
+{"ch":6,"p":"95","src":"new","q":"Which statement comparing ATP and ADP is correct?","opts":[
+["ADP has two phosphate groups, so it has lower potential energy than ATP.",1,"The notes say ADP, with two phosphates, has lower potential energy than ATP."],
+["ADP has two phosphate groups, so it has higher potential energy than ATP.",0,"Fewer repelling phosphates means less potential energy, not more."],
+["ADP has one phosphate group, which makes it the same molecule as AMP.",0,"ADP has two phosphate groups; AMP has one."],
+["ADP and ATP hold the same energy and differ only in which sugar they contain.",0,"Both contain ribose; they differ in the number of phosphate groups and so in energy."]]},
+
+{"ch":6,"p":"96","src":"new","q":"In Figure 6.11, glucose + ATP → glucose 6-phosphate + ADP proceeds. What links the two reactions so they can be coupled?","opts":[
+["They share H₂O, which the enzyme holds between the two steps.",0,"The figure says the shared intermediate is Pᵢ, not water."],
+["They share Pᵢ: the phosphate released from ATP is the one added to glucose.",1,"The figure says the coupled reaction works because Pᵢ is shared between the two reactions."],
+["Both reactions are exergonic, so their released energies simply add together.",0,"Glucose + Pᵢ → glucose 6-phosphate is endergonic (+3.3 kcal/mol)."],
+["The endergonic step runs first, and its product then breaks down ATP.",0,"The endergonic step can't run on its own first; it proceeds only because it is coupled."]]},
+
+{"ch":7,"p":"95","src":"new","q":"In Figure 6.10 (free energy against the course of the reaction), what sits at the peak of each curve?","opts":[
+["The products",0,"The products are at the right end of the curve, after the peak."],
+["The enzyme–product complex",0,"That is a step in the enzyme cycle, not the point the energy graph marks at the peak."],
+["The transition state",1,"Activation energy is the energy needed to reach the transition state at the top of the barrier."],
+["The ΔG of the reaction",0,"ΔG is the difference between reactants and products, not the peak."]]},
+
+{"ch":7,"p":"96","src":"new","q":"Which is NOT something an enzyme's active site does?","opts":[
+["Binds the substrate or substrates",0,"The notes say the active site binds the substrate(s)."],
+["Changes the ΔG of the reaction",1,"Enzymes lower activation energy only; ΔG is the same with or without them."],
+["Converts substrate into product",0,"The notes say the active site converts substrate(s) to product(s)."],
+["Helps stabilize the transition state",0,"The notes say this is how the active site lowers activation energy."]]},
+
+{"ch":7,"p":"97","src":"new","q":"In Figure 6.13, an enzyme joins two substrates into one product. Which describes this reaction?","opts":[
+["Catabolic, because it builds a larger molecule from smaller units",0,"Building up is anabolism; catabolism breaks molecules down."],
+["Anabolic, because it splits one molecule into smaller units",0,"Splitting one substrate into two products is the catabolic case."],
+["Catabolic, because one substrate is split into two products",0,"This enzyme joins two substrates, so nothing is being split."],
+["Anabolic, because it builds a larger molecule from smaller units",1,"In the figure, joining two substrates into one product is the anabolic reaction."]]},
+
+{"ch":8,"p":"97","src":"new","q":"Which statement about changing enzyme activity is correct?","opts":[
+["Activators and inhibitors both work only by binding inside the active site.",0,"Noncompetitive and allosteric inhibitors bind sites other than the active site."],
+["All inhibitors are irreversible, so an inhibited enzyme can never work again.",0,"The notes say inhibitors can be reversible or irreversible."],
+["Inhibitors, reversible or irreversible, reduce activity, and activators increase it.",1,"This matches the notes on affecting enzyme activity."],
+["Inhibitors raise activity when substrate is low and lower it when substrate is high.",0,"Inhibitors reduce enzyme activity; they do not raise it."]]},
+
+{"ch":8,"p":"97","src":"new","q":"Why is threonine dehydratase described as an allosteric enzyme?","opts":[
+["Isoleucine binds it at a site other than its active site",1,"The notes say binding at a site other than the active site makes isoleucine an allosteric inhibitor."],
+["Isoleucine binds it in the active site in place of threonine",0,"Binding in the active site would make isoleucine a competitive inhibitor."],
+["It catalyzes the last of the five steps that make isoleucine",0,"It catalyzes the first step, which is why feedback inhibition targets it."],
+["It becomes more active, not less, when isoleucine levels rise",0,"Isoleucine inhibits threonine dehydratase."]]},
+
+{"ch":9,"p":"91","src":"new","q":"Which describes how ATP links catabolism and anabolism?","opts":[
+["Anabolism makes ATP from ADP + Pᵢ, and catabolism hydrolyzes ATP to break molecules down.",0,"The roles are swapped: catabolism makes ATP and anabolism spends it."],
+["Catabolism and anabolism both make ATP, which the cell stores to use later.",0,"Anabolism uses ATP; it doesn't make it."],
+["Catabolism makes ATP from ADP + Pᵢ, and anabolism hydrolyzes ATP to power building reactions.",1,"Figure 6.2: energy from breakdown is captured as ATP, and ATP hydrolysis drives building."],
+["ATP is made only by phototrophs, so chemotrophs run anabolism without it.",0,"ATP is the energy currency all cells use; chemotrophs make it by catabolism."]]}
+]

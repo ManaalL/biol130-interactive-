@@ -186,8 +186,8 @@
  ["Ribosomes bind the primary transcript in the nucleus → cap added → splicing → mRNA exported",0,"Ribosomes translate in the cytoplasm, after processing and export."]]},
 
 {"ch":9,"p":"61","src":"new","q":"Which statement is true of transcription in BOTH prokaryotes and eukaryotes?","opts":[
- ["It takes place inside the nucleus",0,"Prokaryotes have no nucleus; they transcribe in the cytoplasm."],
- ["A sigma factor directs RNA polymerase to the promoter",0,"Sigma factor is only bacterial; eukaryotes use general transcription factors."],
- ["The primary transcript is spliced to remove introns",0,"Splicing is part of eukaryotic RNA processing; the prokaryotic primary transcript is already the mRNA."],
+ ["It takes place inside the nucleus, separated from the ribosomes",0,"Prokaryotes have no nucleus; they transcribe in the cytoplasm."],
+ ["A sigma factor binds RNA polymerase and directs it to the promoter",0,"Sigma factor is only bacterial; eukaryotes use general transcription factors."],
+ ["The primary transcript is spliced to remove introns before translation",0,"Splicing is part of eukaryotic RNA processing; the prokaryotic primary transcript is already the mRNA."],
  ["RNA is made 5′ to 3′ from a DNA template using ribonucleotide triphosphates",1,"The notes say the process is similar in both, with the same three requirements and the same direction of growth."]]}
 ]
