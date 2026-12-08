@@ -162,10 +162,10 @@
  ["A channel for the growing mRNA to exit",0,"This channel is listed in the notes."]]},
 
 {"ch":7,"p":"65","src":"new","q":"According to your notes, why must a eukaryotic primary transcript be processed when a prokaryotic one does not?","opts":[
- ["Eukaryotic RNA polymerase makes many errors that processing repairs",0,"Processing is not described as error repair."],
- ["The nuclear membrane separates transcription from translation, so the message must be modified to leave the nucleus",1,"The notes: the nuclear membrane adds a layer of complexity, and the primary transcript is modified so it can move to the cytoplasm."],
- ["Prokaryotic mRNA is polycistronic, so it can be translated without ribosomes",0,"Prokaryotic mRNA is still translated by ribosomes."],
- ["Eukaryotic genes lack promoters, so a cap is needed to mark the start",0,"Eukaryotic genes do have promoters, such as the TATA box."]]},
+ ["Eukaryotic RNA polymerase makes many errors, and processing repairs them before translation",0,"Processing is not described as error repair."],
+ ["A nuclear membrane separates transcription from translation, so the message is modified to leave the nucleus",1,"The notes: the nuclear membrane adds a layer of complexity, and the primary transcript is modified so it can move to the cytoplasm."],
+ ["Prokaryotic mRNA is polycistronic, so it can be translated without needing ribosomes",0,"Prokaryotic mRNA is still translated by ribosomes."],
+ ["Eukaryotic genes lack promoters, so a cap is needed to mark where transcription starts",0,"Eukaryotic genes do have promoters, such as the TATA box."]]},
 
 {"ch":8,"p":"66","src":"new","q":"About how many adenines are added to make the poly(A) tail?","opts":[
  ["About 25",0,"25 bp is the usual distance from the TATA box to the start site."],
@@ -174,10 +174,10 @@
  ["About 250",1,"The notes say about 250 consecutive adenines are added to the 3′ end."]]},
 
 {"ch":8,"p":"66","src":"new","q":"A eukaryotic mRNA is made without a 5′ cap. What is the most likely result?","opts":[
- ["The ribosome does not recognize it, so it is not translated, and it is broken down more easily",1,"The cap is needed for ribosome recognition and protects the mRNA from exonucleases."],
- ["The gene cannot be transcribed at all, so no RNA is made",0,"The cap is added to a transcript that has already been made."],
- ["It is translated inside the nucleus instead of the cytoplasm",0,"Translation happens on ribosomes in the cytoplasm."],
- ["Its exons are cut out and its introns are kept",0,"The cap does not reverse splicing; introns are always the parts removed."]]},
+ ["Ribosomes do not recognize it, so it is not translated, and exonucleases degrade it",1,"The cap is needed for ribosome recognition and protects the mRNA from exonucleases."],
+ ["The gene cannot be transcribed at all, so no RNA of any kind is made",0,"The cap is added to a transcript that has already been made."],
+ ["It is translated by ribosomes inside the nucleus instead of in the cytoplasm",0,"Translation happens on ribosomes in the cytoplasm."],
+ ["Its exons are cut out during splicing and its introns are kept instead",0,"The cap does not reverse splicing; introns are always the parts removed."]]},
 
 {"ch":9,"p":"65","src":"new","q":"Which order takes a eukaryotic gene from DNA to protein?","opts":[
  ["Pol II starts at the promoter → mRNA exported → cap, splicing and poly(A) added in the cytoplasm → translation on ribosomes",0,"Processing happens in the nucleus, before the mRNA is exported (Figure 4.11)."],
