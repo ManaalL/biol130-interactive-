@@ -1,0 +1,77 @@
+{"facts":[
+ {"t":"Tissue = cells working together for a specific function. Organ = two or more tissues working together. Skin is an organ.","p":"141","ch":0},
+ {"t":"Stem cell: undifferentiated, unlimited mitotic divisions. Somatic cell: nonreproductive, most common. Germ cell: makes gametes.","p":"141","ch":0},
+ {"t":"Tissue integrity depends on cells adhering to each other (cell junctions) and to the extracellular matrix.","p":"141","ch":0},
+ {"t":"Epidermis: water-resistant barrier, mostly keratinocytes, plus melanocytes (pigment). Bottom layer attached to the basal lamina by hemidesmosomes.","p":"142","ch":0},
+ {"t":"Dermis: connective tissue, mostly ECM with few cells. Main cell is the fibroblast, which makes the ECM. Has nerves and blood vessels.","p":"142","ch":0},
+ {"t":"All eukaryotic cells have microtubules and microfilaments. Only animal cells also have intermediate filaments.","p":"143","ch":1},
+ {"t":"Microtubules: hollow tubes of α/β tubulin dimers, radiate from the centrosome, help the cell withstand compression and arrange organelles.","p":"144","ch":1},
+ {"t":"Microfilaments: actin double helix, thinnest fiber, short and branched beneath the membrane. Bundles fill microvilli; a band circles each epithelial cell.","p":"144","ch":1},
+ {"t":"Microfilaments also do: transport inside cells, muscle shortening, separating daughter cells after division.","p":"145","ch":1},
+ {"t":"Plus end grows faster than minus end, but subunits can be added or removed at both ends.","p":"145","ch":2},
+ {"t":"Animal cells: microtubule minus ends at the centrosome, plus ends toward the cell membrane.","p":"146","ch":2},
+ {"t":"Dynamic instability: slow growth (polymerization), rapid shrinkage (catastrophe). Lets spindle microtubules find chromosomes.","p":"146","ch":2},
+ {"t":"Kinesin carries cargo to the plus end (periphery). Dynein carries it to the minus end (centrosome). Steps are ATP-powered shape changes.","p":"147","ch":3},
+ {"t":"Cilia and flagella contain microtubules and are moved by dynein. Flagellum moves the sperm; cilia sweep mucus.","p":"147","ch":3},
+ {"t":"Myosin moves along actin microfilaments (muscle contraction, cytokinesis). Standard answer, not detailed in the notes.","p":"147","ch":3},
+ {"t":"Intermediate filaments: animal only, diameter between microfilaments and microtubules, give mechanical strength, more than 100 types.","p":"147","ch":4},
+ {"t":"Polarity: apical membrane faces the lumen or outside; basolateral membrane is attached to the basal lamina.","p":"149","ch":5},
+ {"t":"Cadherins (cell to cell, bind the same type) and integrins (cell to ECM) are both integral transmembrane glycoproteins linked to the cytoskeleton.","p":"150","ch":5},
+ {"t":"Tight junctions seal the space between cells. To cross the epithelium a substance must go through the cells.","p":"152","ch":7},
+ {"t":"Gap junctions: connexons (made of connexins) span a 2–4 nm gap. Only low molecular weight material such as ions passes.","p":"152","ch":7},
+ {"t":"Plasmodesmata: much larger than gap junctions, membranes continuous, pass RNA and proteins between plant cells.","p":"152","ch":7},
+ {"t":"ECM: insoluble meshwork of proteins and polysaccharides. Supports and protects, and allows expression of different cell functions.","p":"154","ch":8},
+ {"t":"Collagen: most abundant animal protein (1/4 of body protein), more than 20 forms, Type I most abundant, gives tensile strength.","p":"155","ch":8},
+ {"t":"Basal lamina: specialized ECM beneath all epithelial tissues. Includes a type of collagen, gives flexible support, acts as a scaffold.","p":"156","ch":8}
+],
+"lists":[
+ {"title":"Three classes of cells in an adult","items":["Stem cells","Somatic cells","Germ cells"],"p":"141","ch":0},
+ {"title":"Cytoskeletal elements and subunits (Table 10.1)","items":["Microfilaments: actin monomers","Intermediate filaments: diverse proteins","Microtubules: tubulin dimers (α and β)"],"p":"148","ch":4},
+ {"title":"Intermediate filament types by cell","items":["Epithelial cells: keratins","Fibroblasts: vimentin","Neurons: neurofilaments","Nucleus: lamins"],"p":"148","ch":4},
+ {"title":"Cell junctions by group (Table 10.2)","items":["Anchoring: adherens junction, desmosome, hemidesmosome","Barrier: tight junction","Communicating: gap junction, plasmodesma"],"p":"153","ch":7},
+ {"title":"Table 10.2: component and cytoskeletal attachment","items":["Adherens: cadherins, microfilaments","Desmosome: cadherins, intermediate filaments","Hemidesmosome: integrins, intermediate filaments","Tight junction: claudins and occludins, none","Gap junction: connexins, none","Plasmodesma: cell membrane, none"],"p":"153","ch":7},
+ {"title":"Plant cell wall, outside to inside","items":["Middle lamella: carbohydrates, cell adhesion","Primary wall: cellulose, pectin, proteins; thin, flexible","Secondary wall: cellulose, lignin; thick, rigid","Cell membrane"],"p":"154","ch":8},
+ {"title":"Collagen, smallest to largest","items":["Polypeptide","Triple helix (one collagen molecule, three polypeptides)","Fibril","Fiber"],"p":"155","ch":8}
+],
+"pairs":[
+ {"a":"Microtubules","b":"Microfilaments","diff":"Microtubules are hollow tubulin tubes radiating from the centrosome (spindle, cilia, organelle tracks). Microfilaments are thin actin helices under the membrane (microvilli, muscle, cytokinesis).","qs":[
+  {"q":"Fill each microvillus of an intestinal cell.","ans":"b"},
+  {"q":"Separate chromosomes during cell division.","ans":"a"},
+  {"q":"Pinch daughter cells apart at the end of division.","ans":"b"},
+  {"q":"Show dynamic instability from the centrosome.","ans":"a"}],"p":"148","ch":4},
+ {"a":"Kinesin","b":"Dynein","diff":"Kinesin walks toward the plus end, out to the periphery. Dynein walks toward the minus end, in to the centrosome, and also bends cilia and flagella.","qs":[
+  {"q":"Carries a vesicle from the centrosome out toward the membrane.","ans":"a"},
+  {"q":"Causes the beating of a sperm flagellum.","ans":"b"},
+  {"q":"Carries cargo toward the centrosome.","ans":"b"}],"p":"147","ch":3},
+ {"a":"Plus end","b":"Minus end","diff":"Both ends can gain or lose subunits. The plus end grows faster and points to the membrane; the minus end is slower and sits at the centrosome.","qs":[
+  {"q":"Anchored at the centrosome in an animal cell.","ans":"b"},
+  {"q":"Kinesin heads toward this end.","ans":"a"},
+  {"q":"The faster-growing end.","ans":"a"}],"p":"146","ch":2},
+ {"a":"Cadherin","b":"Integrin","diff":"Cadherins join a cell to another cell by binding a cadherin of the same type. Integrins join a cell to the extracellular matrix.","qs":[
+  {"q":"Found in hemidesmosomes.","ans":"b"},
+  {"q":"Found in adherens junctions and desmosomes.","ans":"a"},
+  {"q":"Binds ECM proteins of the basal lamina.","ans":"b"}],"p":"150","ch":5},
+ {"a":"Adherens junction","b":"Desmosome","diff":"Both use cadherins. Adherens junctions are a belt linked to actin microfilaments; desmosomes are button-like spot welds linked to intermediate filaments.","qs":[
+  {"q":"Linked to intermediate filaments inside the cell.","ans":"b"},
+  {"q":"A belt around the circumference of the cell.","ans":"a"},
+  {"q":"Like a spot weld or rivet.","ans":"b"}],"p":"151","ch":6},
+ {"a":"Desmosome","b":"Hemidesmosome","diff":"Desmosomes join cell to cell with cadherins. Hemidesmosomes join cell to basal lamina with integrins. Both grip intermediate filaments.","qs":[
+  {"q":"Anchors the bottom layer of keratinocytes to the basal lamina.","ans":"b"},
+  {"q":"Joins two neighbouring keratinocytes.","ans":"a"}],"p":"151","ch":6},
+ {"a":"Tight junction","b":"Gap junction","diff":"Tight junctions seal the space between cells (barrier). Gap junctions open channels between cytoplasms (communication).","qs":[
+  {"q":"Made of connexins.","ans":"b"},
+  {"q":"Forces substances to go through the cells to cross the epithelium.","ans":"a"},
+  {"q":"Lets ions pass from one cell's cytoplasm to the next.","ans":"b"}],"p":"152","ch":7},
+ {"a":"Gap junction","b":"Plasmodesma","diff":"Gap junctions are small connexon channels in animal cells that pass ions. Plasmodesmata are much larger, membrane-lined channels in plant cells that pass RNA and proteins.","qs":[
+  {"q":"Can transfer RNA molecules and proteins.","ans":"b"},
+  {"q":"Spans a 2–4 nm gap between two separate membranes.","ans":"a"},
+  {"q":"The membranes of the two cells are continuous.","ans":"b"}],"p":"152","ch":7},
+ {"a":"Primary cell wall","b":"Secondary cell wall","diff":"The primary wall is laid down first, while the cell grows; it is thin and flexible. The secondary wall is laid down inside it after growth stops; it is thick, rigid and has lignin.","qs":[
+  {"q":"Contains lignin.","ans":"b"},
+  {"q":"Contains pectin and lets the cell keep growing.","ans":"a"},
+  {"q":"Lies right next to the cell membrane.","ans":"b"}],"p":"154","ch":8},
+ {"a":"Epidermis","b":"Dermis","diff":"The epidermis is the outer epithelial barrier of keratinocytes. The dermis below is connective tissue, mostly ECM made by fibroblasts, with nerves and blood vessels.","qs":[
+  {"q":"Contains melanocytes.","ans":"a"},
+  {"q":"Its main cell type is the fibroblast.","ans":"b"},
+  {"q":"Contains the blood vessels of the skin.","ans":"b"}],"p":"142","ch":0}
+]}

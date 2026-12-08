@@ -1,9 +1,9 @@
 [
 {"ch":1,"p":"129","src":"review","q":"Which statement correctly distinguishes a signalling molecule from a receptor?","opts":[
  ["The receptor is released by the signalling cell and travels to find the signalling molecule on the target cell.",0,"Backwards: the signalling molecule is released and travels; the receptor belongs to the responding cell."],
- ["The signalling molecule is the message released by the signalling cell; the receptor is the responding cell's protein that binds it.",1,"The ligand carries the information, and only a cell expressing the matching receptor can detect it."],
+ ["The signalling molecule is the message sent out; the receptor is the responding cell's protein that binds it.",1,"The ligand carries the information, and only a cell expressing the matching receptor can detect it."],
  ["Any cell can detect a signalling molecule; the receptor only sets how strong the response will be.",0,"Receptors are specific, so a cell without the matching receptor does not detect the signal at all."],
- ["Both are always proteins embedded in the plasma membrane of the responding cell.",0,"Signalling molecules include peptides, steroids and other small molecules, and some receptors are inside the cell."]]},
+ ["Both are always proteins embedded in the plasma membrane of the responding cell, side by side.",0,"Signalling molecules include peptides, steroids and other small molecules, and some receptors are inside the cell."]]},
 
 {"ch":0,"p":"127","src":"review","q":"In pneumococcal bacteria, what changes as the population becomes dense enough to take up DNA?","opts":[
  ["Cells start making the signalling peptide only once enough neighbours are present.",0,"The notes say the peptide is synthesized continuously, at low and high density."],
@@ -48,9 +48,9 @@
  ["Epinephrine binds GPCR → GTP replaces GDP on α → α activates adenylyl cyclase → α separates from β and γ",0,"α must separate from β and γ before it can bind its target protein."]]},
 
 {"ch":8,"p":"137","src":"review","q":"A drug prevents PDGF receptor kinases from forming dimers. PDGF is released at a paper cut. What happens in nearby skin cells?","opts":[
- ["The receptors stay unphosphorylated, so Ras is not activated and cell-division genes are not turned on.",1,"Dimerization is needed for the receptors to phosphorylate each other, which starts the Ras and MAP kinase signal."],
+ ["The receptors stay unphosphorylated, so Ras stays off and cell-division genes stay off.",1,"Dimerization is needed for the receptors to phosphorylate each other, which starts the Ras and MAP kinase signal."],
  ["The receptors phosphorylate themselves individually, so the pathway runs normally.",0,"Each member of the pair phosphorylates the other, so without a partner there is no phosphorylation."],
- ["Ras is activated directly by PDGF instead, so cell division increases.",0,"Ras is a cytoplasmic protein activated by the phosphorylated receptors, not by PDGF itself."],
+ ["Ras is activated directly by PDGF instead, so cell division still increases.",0,"Ras is a cytoplasmic protein activated by the phosphorylated receptors, not by PDGF itself."],
  ["The cells switch to making cAMP, which activates the MAP kinase cascade.",0,"cAMP belongs to the GPCR pathway in the notes; the MAP kinase pathway starts from Ras."]]},
 
 {"ch":8,"p":"138","src":"review","q":"A channel opens when the voltage across the membrane changes, and K⁺ flows out of the cell. Which description fits?","opts":[
@@ -121,8 +121,8 @@
 
 {"ch":4,"p":"132","src":"new","q":"A mutant G protein α subunit cannot release its GDP. Epinephrine binds the GPCR on a heart cell. What happens?","opts":[
  ["The G protein stays on permanently, so the heart rate stays high.",0,"A stuck-on G protein would result from failing to convert GTP to GDP, not from failing to release GDP."],
- ["α separates from β and γ, but it cannot bind adenylyl cyclase.",0,"α separates only after GTP replaces GDP, which cannot happen here."],
- ["The G protein stays off, so α stays bound to β and γ and adenylyl cyclase stays inactive.",1,"Activation requires GDP to be replaced by GTP; without that the G protein remains inactive."],
+ ["α separates from β and γ, but it then cannot bind adenylyl cyclase.",0,"α separates only after GTP replaces GDP, which cannot happen here."],
+ ["The G protein stays off, α stays with β and γ, and no adenylyl cyclase is activated.",1,"Activation requires GDP to be replaced by GTP; without that the G protein remains inactive."],
  ["cAMP is made normally, but protein kinase A cannot be activated.",0,"cAMP production needs active α to stimulate adenylyl cyclase, which does not happen."]]},
 
 {"ch":5,"p":"133","src":"new","q":"In the epinephrine pathway, which enzyme directly phosphorylates heart muscle proteins to increase the rate of contraction?","opts":[
@@ -138,8 +138,8 @@
  ["AMP and the inactive protein carrying a phosphate",0,"Phosphorylation by the kinase switches the protein on, and the figure shows ADP."]]},
 
 {"ch":5,"p":"133","src":"new","q":"A drug blocks protein kinase A in heart muscle. Epinephrine then binds its receptor. Which outcome is expected?","opts":[
- ["The G protein is not activated, so no cAMP is made.",0,"The drug acts on PKA, which is downstream; the receptor and G protein still work."],
- ["cAMP is made, but heart proteins are not phosphorylated, so heart rate does not increase.",1,"Everything up to cAMP works, but the step that phosphorylates heart proteins is blocked."],
+ ["The G protein is never activated, so no cAMP is made at all.",0,"The drug acts on PKA, which is downstream; the receptor and G protein still work."],
+ ["cAMP is made, but heart proteins stay unphosphorylated and heart rate does not rise.",1,"Everything up to cAMP works, but the step that phosphorylates heart proteins is blocked."],
  ["Adenylyl cyclase phosphorylates the heart proteins instead, so heart rate still rises.",0,"Adenylyl cyclase is not a kinase for these proteins; it makes cAMP."],
  ["cAMP is degraded immediately, so the G protein turns itself off faster.",0,"Blocking PKA does not change cAMP degradation or the G protein's own GTP hydrolysis."]]},
 
@@ -156,8 +156,8 @@
  ["cAMP stays high and keeps activating PKA, so the response lasts longer.",1,"Degrading cAMP to AMP is what stops new PKA activation; without it the signal persists."]]},
 
 {"ch":7,"p":"135","src":"new","q":"Which statement about binding affinity is correct?","opts":[
- ["It is the number of receptors a cell expresses on its surface.",0,"Affinity is about how tightly one receptor holds its ligand, not how many receptors there are."],
- ["A receptor with higher affinity holds its ligand longer, so the ligand stays bound longer.",1,"The notes define binding affinity as how tightly the receptor holds the ligand, which sets how long it stays bound."],
+ ["It is the number of receptors a cell expresses on its outer surface.",0,"Affinity is about how tightly one receptor holds its ligand, not how many receptors there are."],
+ ["A receptor with higher affinity holds its ligand more tightly, so it stays bound longer.",1,"The notes define binding affinity as how tightly the receptor holds the ligand, which sets how long it stays bound."],
  ["A receptor with higher affinity releases its ligand faster, ending the signal sooner.",0,"Higher affinity means tighter binding, so the ligand stays longer."],
  ["It is set by how quickly phosphatases dephosphorylate target proteins.",0,"Phosphatase activity is a separate part of termination, not the receptor's affinity."]]},
 

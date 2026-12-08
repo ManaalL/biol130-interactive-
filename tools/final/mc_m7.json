@@ -16,7 +16,7 @@
  ["ATP made by ATP synthase as protons flow back into the matrix",1,"Oxidative phosphorylation uses the proton gradient built by the electron transport chain to drive ATP synthase."]]},
 {"ch":1,"p":"102","src":"review","q":"Why does breaking glucose down to CO₂ and H₂O release energy?","opts":[
  ["Breaking any chemical bond releases energy, and glucose has many bonds",0,"Breaking bonds takes energy; the energy comes from electrons ending up at lower energy levels in the products."],
- ["Electrons in the C–C and C–H bonds of glucose move to O₂, a lower energy level, so the products have less free energy",1,"Moving electrons from high to low energy releases free energy, which the cell captures in ATP and reduced carriers."],
+ ["Electrons in glucose's C–C and C–H bonds end up on O₂, at a lower energy level",1,"Moving electrons from high to low energy releases free energy, which the cell captures in ATP and reduced carriers."],
  ["O₂ donates high-energy electrons to glucose, which then splits into CO₂",0,"The direction is reversed: glucose is the electron donor and O₂ is the final electron acceptor."],
  ["CO₂ and H₂O have more free energy than glucose and O₂, and the difference is stored in ATP",0,"The products have much less free energy; ΔG falls to about −700 kcal/mol on the notes' graph."]]},
 {"ch":7,"p":"111","src":"review","q":"Which statement correctly distinguishes aerobic respiration from fermentation?","opts":[
@@ -25,7 +25,7 @@
  ["Both begin with glycolysis, but only aerobic respiration oxidizes glucose completely to CO₂ and H₂O",1,"Glycolysis is shared; with O₂ the pyruvate is fully oxidized, without O₂ it is only reduced to lactic acid or ethanol."],
  ["Aerobic respiration uses pyruvate as the final electron acceptor, and fermentation uses O₂",0,"This is reversed: O₂ is the final acceptor in aerobic respiration, and pyruvate (or acetaldehyde) takes the electrons in fermentation."]]},
 {"ch":7,"p":"111","src":"review","q":"When O₂ is present, how is the NADH made in glycolysis turned back into NAD⁺?","opts":[
- ["It reduces pyruvate to lactic acid",0,"That is how NAD⁺ is regenerated without O₂, in fermentation."],
+ ["It reduces pyruvate to lactic acid in the cytosol",0,"That is how NAD⁺ is regenerated without O₂, in fermentation."],
  ["Its electrons are passed to the electron transport chain and end up on O₂",1,"With O₂ available, NADH is oxidized back to NAD⁺ by giving its electrons to the electron transport chain."],
  ["It is oxidized by ATP synthase as protons flow into the matrix",0,"ATP synthase uses the proton gradient; it does not take electrons from NADH."],
  ["It gives its electrons to acetyl-CoA in the citric acid cycle",0,"The citric acid cycle produces NADH; it does not oxidize it."]]},
@@ -33,7 +33,7 @@
  ["Proton pumping speeds up, because electrons pile up in complexes I and III",0,"Electrons back up and stop moving, so the complexes stop releasing the energy that pumps protons."],
  ["ATP synthase keeps making ATP at the normal rate, since it does not use electrons",0,"ATP synthase depends on the proton gradient, which runs down once pumping stops."],
  ["Glycolysis stops immediately, because each of its steps needs O₂",0,"Glycolysis does not consume O₂; it can keep running with fermentation."],
- ["Electron flow and proton pumping stop, the gradient runs down, and ATP synthase stops making ATP",1,"With no final acceptor the chain stops, so the gradient that powers ATP synthase is lost."]]},
+ ["Electron flow and proton pumping stop, so ATP synthase stops making ATP",1,"With no final acceptor the chain stops, so the gradient that powers ATP synthase is lost."]]},
 {"ch":4,"p":"107","src":"review","q":"Follow the six carbons of one glucose molecule through aerobic respiration. Which is correct?","opts":[
  ["2 leave as CO₂ in pyruvate oxidation and 4 leave as CO₂ in the citric acid cycle",1,"Each pyruvate loses 1 CO₂ (2 per glucose), and each turn of the cycle releases 2 CO₂ (4 per glucose)."],
  ["All 6 leave as CO₂ in the citric acid cycle; pyruvate oxidation releases none",0,"Pyruvate oxidation releases one CO₂ per pyruvate before acetyl-CoA enters the cycle."],
@@ -76,13 +76,13 @@
  ["Energy is consumed (2 ATP); ATP and NADH are produced; glucose is split in two",0,"The split (phase 2) comes before the payoff phase, which happens to each three-carbon half."]]},
 {"ch":2,"p":"104","src":"new","q":"Why does phase 1 of glycolysis add two phosphate groups to glucose?","opts":[
  ["To trap glucose inside the cell and destabilize it so it can be split",1,"The notes say phosphorylation traps the molecule in the cell and makes it ready for phase 2."],
- ["To release energy that is captured as NADH",0,"Phase 1 consumes energy (2 ATP); NADH is made in phase 3."],
+ ["To release energy from glucose that is captured as NADH",0,"Phase 1 consumes energy (2 ATP); NADH is made in phase 3."],
  ["To stabilize glucose so it can be stored as glycogen",0,"Phosphorylation destabilizes glucose; storage as glycogen is a separate process."],
- ["To produce the CO₂ released during glycolysis",0,"Glycolysis releases no CO₂."]]},
+ ["To produce the CO₂ that is released during glycolysis",0,"Glycolysis releases no CO₂."]]},
 {"ch":2,"p":"103","src":"new","q":"In Figure 7.5, steps 6 to 10 of glycolysis happen twice for each glucose. Why?","opts":[
  ["Glucose is phosphorylated twice in phase 1, so it is processed twice",0,"The two phosphorylations are part of phase 1; they are not why phase 3 runs twice."],
  ["Glycolysis runs once with O₂ and once without O₂",0,"Glycolysis is the same pathway whether or not O₂ is present."],
- ["Phase 2 produces two glyceraldehyde 3-phosphate, and each one goes through phase 3",1,"Fructose 1,6-bisphosphate splits, DHAP is converted, and both G3P molecules go through steps 6 to 10."],
+ ["Phase 2 makes two glyceraldehyde 3-phosphate, and each goes through phase 3",1,"Fructose 1,6-bisphosphate splits, DHAP is converted, and both G3P molecules go through steps 6 to 10."],
  ["Two ATP were spent, so two rounds are needed to pay them back",0,"The doubling comes from the split into two three-carbon molecules, not from repaying ATP."]]},
 {"ch":2,"p":"103","src":"new","q":"In which step of glycolysis is NAD⁺ reduced to NADH?","opts":[
  ["Glucose to glucose 6-phosphate",0,"This step uses ATP to add a phosphate; no NADH is made."],

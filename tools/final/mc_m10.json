@@ -12,8 +12,8 @@
  ["A plant cell from a leaf",1,"All eukaryotic cells have microtubules and microfilaments, but only animal cells also have intermediate filaments."]]},
 
 {"ch":2,"p":"146","src":"review","q":"A drug locks microtubules in place so they cannot depolymerize. Which process is most directly impaired?","opts":[
- ["Shortening of muscle cells during contraction",0,"Muscle shortening depends on actin microfilaments, not microtubule dynamics."],
- ["Spindle microtubules searching for and attaching to chromosomes in cell division",1,"Spindle microtubules find chromosomes by growing and shrinking back (dynamic instability), which needs depolymerization."],
+ ["Shortening of muscle cells during muscle contraction",0,"Muscle shortening depends on actin microfilaments, not microtubule dynamics."],
+ ["Spindle microtubules finding and attaching to chromosomes",1,"Spindle microtubules find chromosomes by growing and shrinking back (dynamic instability), which needs depolymerization."],
  ["Mechanical strength provided by keratin in epithelial cells",0,"Keratins are intermediate filaments, which the drug does not affect."],
  ["Adhesion of cadherins to cadherins on a neighbouring cell",0,"Cadherin binding happens outside the cell and does not depend on microtubules shrinking."]]},
 
@@ -44,8 +44,8 @@
 {"ch":5,"p":"149","src":"review","q":"A mutation removes the cytoplasmic domain of a cadherin but leaves its extracellular domain intact. What is most likely lost?","opts":[
  ["The ability of the cadherin to bind a cadherin on the adjacent cell",0,"Binding between cadherins uses the extracellular domain, which is intact."],
  ["The ability of the cell to attach to the extracellular matrix",0,"Cell to ECM attachment is the job of integrins."],
- ["The passage of ions between the two cells' cytoplasms",0,"Ions pass through gap junctions, which are made of connexins."],
- ["The link to the cytoskeleton, so the cytoskeletons of neighbouring cells are no longer connected",1,"The cytoplasmic part links to the cytoskeleton, which gives structural continuity from cell to cell."]]},
+ ["The passage of ions directly between the two cells' cytoplasms",0,"Ions pass through gap junctions, which are made of connexins."],
+ ["The link to the cytoskeleton, which connects the cytoskeletons of neighbouring cells",1,"The cytoplasmic part links to the cytoskeleton, which gives structural continuity from cell to cell."]]},
 
 {"ch":7,"p":"152","src":"review","q":"Which feature belongs to a tight junction but NOT to an adherens junction?","opts":[
  ["It is built from cadherins that bind cadherins on the neighbouring cell.",0,"That describes the adherens junction; tight junctions are made of claudins and occludins."],
@@ -67,14 +67,14 @@
 
 {"ch":0,"p":"141","src":"new","q":"Why is the skin classified as an organ and not as a tissue?","opts":[
  ["It is the largest collection of a single cell type in the body.",0,"A tissue is cells working together; size and one cell type do not make an organ."],
- ["It is made of two or more tissues, epithelial and connective, that function together.",1,"An organ is two or more tissues combined; skin has an epithelial epidermis on a connective-tissue dermis."],
- ["It contains stem cells, which tissues do not have.",0,"Having stem cells is not the definition of an organ."],
- ["It contains extracellular matrix, which tissues lack.",0,"Connective tissue is mostly ECM, so tissues can contain ECM."]]},
+ ["It is two or more tissues (epithelial and connective) working together.",1,"An organ is two or more tissues combined; skin has an epithelial epidermis on a connective-tissue dermis."],
+ ["It contains stem cells, which tissues on their own do not have.",0,"Having stem cells is not the definition of an organ."],
+ ["It contains extracellular matrix, which a tissue never contains.",0,"Connective tissue is mostly ECM, so tissues can contain ECM."]]},
 
 {"ch":1,"p":"145","src":"new","q":"A drug that breaks down actin microfilaments is added to dividing animal cells. Which process fails?","opts":[
- ["Separation of the daughter cells at the end of division",1,"Microfilaments separate daughter cells at the end of animal cell division (cytokinesis)."],
+ ["Separation of daughter cells at the end of division",1,"Microfilaments separate daughter cells at the end of animal cell division (cytokinesis)."],
  ["Segregation of chromosomes by the spindle",0,"Chromosome segregation uses microtubules."],
- ["Beating of cilia to move mucus",0,"Cilia move by microtubules and dynein."],
+ ["Beating of airway cilia to move mucus",0,"Cilia move by microtubules and dynein."],
  ["Mechanical strength from keratin filaments",0,"Keratins are intermediate filaments."]]},
 
 {"ch":1,"p":"145","src":"new","q":"The band of longer microfilaments that runs around the circumference of each intestinal epithelial cell is attached to which structure?","opts":[
@@ -90,16 +90,16 @@
  ["Both ends are anchored in the centrosome, forming loops.",0,"Microtubules radiate outward from the centrosome."]]},
 
 {"ch":2,"p":"146","src":"new","q":"A graph tracks the length of one microtubule over time. It rises slowly, then drops steeply, then rises slowly again. What does the graph show?","opts":[
- ["Steady growth at the plus end only",0,"The graph shows shrinkage as well as growth."],
- ["Fast growth followed by slow shrinkage",0,"Microtubules grow slowly and shrink rapidly."],
- ["Dynamic instability: slow polymerization and rapid depolymerization",1,"The steep drop is a catastrophe; cycles of slow growth and rapid shrinkage are dynamic instability."],
+ ["Steady growth that happens at the plus end only",0,"The graph shows shrinkage as well as growth."],
+ ["Fast growth followed by a slow, steady shrinkage",0,"Microtubules grow slowly and shrink rapidly."],
+ ["Dynamic instability: slow growth, then rapid shrinkage",1,"The steep drop is a catastrophe; cycles of slow growth and rapid shrinkage are dynamic instability."],
  ["Intermediate filaments assembling into cables",0,"The question is about a microtubule, and intermediate filaments are not described as cycling this way."]]},
 
 {"ch":3,"p":"147","src":"new","q":"How does the job of a sperm flagellum differ from that of the cilia lining the airway?","opts":[
- ["The flagellum moves the cell itself; the cilia move substances around the cells.",1,"The notes give the sperm flagellum moving the cell and airway cilia sweeping mucus."],
+ ["The flagellum moves the cell itself; the cilia move substances around cells.",1,"The notes give the sperm flagellum moving the cell and airway cilia sweeping mucus."],
  ["The flagellum is built from actin; the cilia are built from microtubules.",0,"Both contain microtubules."],
  ["The flagellum is moved by kinesin; the cilia are moved by dynein.",0,"Dynein causes the movement of both cilia and flagella."],
- ["The flagellum moves mucus; the cilia move the cell.",0,"This reverses the two examples."]]},
+ ["The flagellum moves mucus along; the cilia move the whole cell.",0,"This reverses the two examples."]]},
 
 {"ch":3,"p":"147","src":"new","q":"Muscle cells shorten during contraction. Which motor protein and track are responsible?","opts":[
  ["Kinesin moving along microtubules",0,"Kinesin carries cargo on microtubules; it does not shorten muscle."],
@@ -138,20 +138,20 @@
  ["The dermis can no longer make collagen.",0,"Fibroblasts make collagen; integrin binding does not control this."]]},
 
 {"ch":6,"p":"151","src":"new","q":"Adherens junctions and desmosomes both use cadherins. How do they differ?","opts":[
- ["Adherens junctions are button-like points linked to intermediate filaments; desmosomes are belts linked to actin.",0,"This swaps the two junctions."],
- ["Adherens junctions use integrins, while desmosomes use cadherins.",0,"Both use cadherins; integrins are in hemidesmosomes."],
- ["Adherens junctions are belts linked to actin microfilaments; desmosomes are button-like points linked to intermediate filaments.",1,"Same adhesion molecule, but different shape and different cytoskeletal partner."],
+ ["Adherens junctions are button-like and grip intermediate filaments; desmosomes are belts that grip actin.",0,"This swaps the two junctions."],
+ ["Adherens junctions use integrins to bind neighbours, while desmosomes use cadherins.",0,"Both use cadherins; integrins are in hemidesmosomes."],
+ ["Adherens junctions are belts that grip actin; desmosomes are button-like and grip intermediate filaments.",1,"Same adhesion molecule, but different shape and different cytoskeletal partner."],
  ["Desmosomes anchor cells to the basal lamina, while adherens junctions join cells to each other.",0,"Anchoring to the basal lamina is done by hemidesmosomes; desmosomes join cell to cell."]]},
 
 {"ch":7,"p":"153","src":"new","q":"According to Table 10.2, what are the major components of tight junctions?","opts":[
- ["Connexins",0,"Connexins make gap junctions."],
- ["Cadherins",0,"Cadherins are in adherens junctions and desmosomes."],
+ ["Connexins and cadherins",0,"Connexins make gap junctions, and cadherins are in anchoring junctions."],
+ ["Cadherins and integrins",0,"Cadherins are in adherens junctions and desmosomes; integrins are in hemidesmosomes."],
  ["Claudins and occludins",1,"Table 10.2 lists claudins and occludins for tight junctions."],
- ["Integrins",0,"Integrins are in hemidesmosomes."]]},
+ ["Integrins and collagen",0,"Integrins are in hemidesmosomes, and collagen is an ECM protein."]]},
 
 {"ch":7,"p":"152","src":"new","q":"A toxin breaks down the tight junctions of an intestinal epithelium. What is the most likely result?","opts":[
- ["Substances can leak between neighbouring cells, so the epithelial boundary is lost.",1,"Tight junctions seal the extracellular space; without them, material passes between cells."],
- ["The cells detach from the basal lamina underneath them.",0,"Attachment to the basal lamina depends on hemidesmosomes."],
+ ["Substances leak between neighbouring cells; the epithelial boundary is lost.",1,"Tight junctions seal the extracellular space; without them, material passes between cells."],
+ ["The cells detach from the basal lamina that lies underneath them.",0,"Attachment to the basal lamina depends on hemidesmosomes."],
  ["Ions can no longer pass directly between the cells' cytoplasms.",0,"Direct cytoplasmic passage is through gap junctions."],
  ["The actin band around each cell loses its link to neighbours.",0,"The actin band is attached to adherens junctions."]]},
 
@@ -175,9 +175,9 @@
 
 {"ch":8,"p":"154","src":"new","q":"Which statement about the primary and secondary plant cell walls is correct?","opts":[
  ["The secondary wall is laid down outside the primary wall while the cell is still growing.",0,"It is laid down inside the primary wall, once growth stops."],
- ["The primary wall is thin and flexible and laid down while the cell grows; the secondary is thick and rigid.",1,"The primary wall allows growth; the secondary, with lignin, is laid down after growth stops."],
- ["The primary wall contains lignin, which makes it water resistant.",0,"Lignin is in the secondary wall; the primary wall has cellulose, pectin and proteins."],
- ["The middle lamella lies between the primary and secondary walls.",0,"The middle lamella is the outermost layer, between neighbouring cells."]]},
+ ["The primary wall is thin, flexible and made during growth; the secondary is thick and rigid.",1,"The primary wall allows growth; the secondary, with lignin, is laid down after growth stops."],
+ ["The primary wall contains lignin, which makes it hard and water resistant.",0,"Lignin is in the secondary wall; the primary wall has cellulose, pectin and proteins."],
+ ["The middle lamella lies between the primary wall and the secondary wall.",0,"The middle lamella is the outermost layer, between neighbouring cells."]]},
 
 {"ch":8,"p":"155","src":"new","q":"What does collagen give the animal extracellular matrix?","opts":[
  ["Tensile strength, so it resists stretching",1,"The notes say collagen gives the ECM tensile strength."],
@@ -185,15 +185,15 @@
  ["Resistance to compression, like microtubules",0,"Withstanding compression is described for microtubules inside cells."],
  ["Channels for ions between neighbouring cells",0,"Ion channels between cells are gap junctions."]]},
 
-{"ch":8,"p":"155","src":"new","q":"Which statement about collagen's abundance is correct?","opts":[
- ["It makes up about 1/10 of the protein in the body, and Type IV is the most abundant form.",0,"The notes give 1/4, and Type I is the most abundant."],
- ["It makes up about 1/4 of the protein in the body, and Type I is the most abundant form.",1,"Collagen is the most abundant animal protein, and there are more than 20 forms."],
- ["It makes up about 1/2 of the protein in the body, and there is only one form.",0,"More than 20 forms exist, and the fraction is 1/4."],
- ["It makes up about 1/4 of the protein in the body, and it is made by keratinocytes.",0,"In the dermis, collagen is made by fibroblasts."]]},
+{"ch":8,"p":"155","src":"new","q":"About how much of the body's protein is collagen, and which form is most abundant?","opts":[
+ ["About 1/10 of body protein; Type IV is the most abundant form",0,"The notes give 1/4, and Type I is the most abundant."],
+ ["About 1/4 of body protein; Type I is the most abundant form",1,"Collagen is the most abundant animal protein, and there are more than 20 forms."],
+ ["About 1/2 of body protein; only one form of collagen exists",0,"More than 20 forms exist, and the fraction is 1/4."],
+ ["About 1/4 of body protein; keratinocytes make all of it",0,"In the dermis, collagen is made by fibroblasts."]]},
 
 {"ch":9,"p":"142","src":"new","q":"In skin, which pairing of structure and role is NOT correct?","opts":[
  ["Hemidesmosomes: anchor the bottom keratinocytes to the basal lamina",0,"This is correct; integrins in hemidesmosomes bind the basal lamina."],
- ["Collagen in the dermis: gives the skin its strength",0,"This is correct; fibroblasts make collagen in the dermis."],
- ["Gap junctions: seal the space between keratinocytes so water cannot leak through",1,"Sealing the extracellular space is the job of tight junctions; gap junctions connect cytoplasms."],
+ ["Collagen in the dermis: gives the skin its tensile strength",0,"This is correct; fibroblasts make collagen in the dermis."],
+ ["Gap junctions: seal the space between neighbouring keratinocytes",1,"Sealing the extracellular space is the job of tight junctions; gap junctions connect cytoplasms."],
  ["Desmosomes: link keratinocytes through their intermediate filaments",0,"This is correct; desmosome cadherins link to intermediate filaments."]]}
 ]

@@ -1,0 +1,193 @@
+[
+{"ch":0,"p":"54","src":"review","q":"Suppose Avery's experiment had come out differently: the DNase-treated and RNase-treated samples still transformed the nonvirulent bacteria, but the protease-treated sample did not. What would that have suggested?","opts":[
+ ["DNA is the molecule that carries the genetic information",0,"If destroying DNA did not stop transformation, DNA could not be the transforming molecule."],
+ ["RNA is the molecule that carries the genetic information",0,"The RNase sample still transformed, so destroying RNA made no difference."],
+ ["Protein is the molecule that carries the genetic information",1,"The logic of the experiment: whichever enzyme blocks transformation identifies the transforming molecule. Here that is protease."],
+ ["Transformation does not need any molecule from the dead cells",0,"Transformation was blocked in one sample, so a specific molecule was needed."]]},
+
+{"ch":0,"p":"53","src":"review","q":"How does the structure of DNA let it carry out its second function, copying itself to pass on genetic information?","opts":[
+ ["The sugar-phosphate backbone carries the code, which is copied link by link",0,"The information is in the sequence of bases, not in the backbone."],
+ ["Complementary base pairing means each strand can guide the building of a new partner strand",1,"Because A pairs with T and G with C, the sequence of one strand specifies the other, so it can be copied."],
+ ["Phosphodiester bonds hold the two strands together and are re-formed after copying",0,"The two strands are held by hydrogen bonds; phosphodiester bonds link nucleotides within one strand."],
+ ["RNA polymerase copies the DNA directly into a new DNA molecule",0,"RNA polymerase makes RNA, not DNA."]]},
+
+{"ch":1,"p":"55","src":"review","q":"What does a phosphodiester bond link?","opts":[
+ ["The base on one strand to the paired base on the other strand",0,"Paired bases are held by hydrogen bonds, not phosphodiester bonds."],
+ ["The 1′ carbon of a sugar to its nitrogenous base",0,"That is how the base attaches to the sugar within one nucleotide."],
+ ["The 2′ carbon of one sugar to the 5′ carbon of the next, through a phosphate",0,"The link is at the 3′ carbon, which carries the free –OH where new nucleotides are added."],
+ ["The 3′ carbon of one sugar to the 5′ carbon of the next, through a phosphate",1,"Phosphodiester bonds join neighbouring nucleotides into the sugar-phosphate backbone, 3′ to 5′."]]},
+
+{"ch":4,"p":"60","src":"review","q":"Which statement about RNA compared with DNA is correct?","opts":[
+ ["Like DNA, an RNA strand has polarity, with a 5′ phosphate end and a 3′ hydroxyl end",1,"The notes list polarity as the way RNA and DNA are similar."],
+ ["RNA uses deoxyribose, which has no oxygen at the 2′ carbon",0,"RNA uses ribose, which has a hydroxyl at the 2′ carbon."],
+ ["RNA is usually double-stranded and longer than DNA",0,"RNA is usually single-stranded and shorter than DNA."],
+ ["In RNA, uracil replaces cytosine, so G pairs with U",0,"Uracil replaces thymine, so A pairs with U."]]},
+
+{"ch":2,"p":"57","src":"review","q":"Why is it useful that paired bases in DNA are held together by hydrogen bonds?","opts":[
+ ["They are covalent, so the two strands never separate by accident",0,"Hydrogen bonds are not covalent; they are weak."],
+ ["Each is weak, so DNA can unzip down the middle, but many together keep the helix stable",1,"The notes: H-bonds are weak individually so DNA can unzip, but in large numbers they stabilize the helix."],
+ ["They form between neighbouring bases on the same strand, holding the backbone together",0,"Interactions between bases on the same strand are base stacking; the backbone is held by phosphodiester bonds."],
+ ["They make every base pair equally strong, whatever the sequence",0,"A–T pairs have 2 hydrogen bonds and G–C pairs have 3, so they differ in strength."]]},
+
+{"ch":3,"p":"58","src":"review","q":"Why is the step from mRNA to protein called translation rather than transcription?","opts":[
+ ["It copies DNA into more DNA, keeping the same language",0,"That would be replication, and translation does not use DNA as a template."],
+ ["It moves the RNA from the nucleus out to the cytoplasm",0,"That is mRNA export, not what the word translation describes."],
+ ["It changes the language, from nucleic acids to amino acids",1,"Transcription keeps the nucleic acid language; translation switches to the amino acid language of proteins."],
+ ["It converts the RNA message back into DNA",0,"That is reverse transcription, an exception to the central dogma."]]},
+
+{"ch":5,"p":"61","src":"review","q":"Which of these is NOT needed for transcription?","opts":[
+ ["A DNA template",0,"The DNA template strand is one of the three requirements."],
+ ["Deoxyribonucleotide triphosphates (dATP, dGTP, dCTP, dTTP)",1,"Transcription builds RNA, so it uses ribonucleotide triphosphates, not deoxyribonucleotides."],
+ ["RNA polymerase",0,"RNA polymerase is the enzyme that carries out transcription."],
+ ["Ribonucleotide triphosphates (ATP, GTP, CTP, UTP)",0,"These are the building blocks, and their phosphates provide the energy."]]},
+
+{"ch":5,"p":"62–63","src":"review","q":"Which statement correctly compares how transcription starts in bacteria and in eukaryotes?","opts":[
+ ["Bacteria use general transcription factors and RNA Pol II; eukaryotes use a sigma factor",0,"This is reversed: sigma factor is bacterial, and general transcription factors and RNA Pol II are eukaryotic."],
+ ["Both use a sigma factor, but only eukaryotes also have enhancers",0,"Eukaryotes do not use sigma factor; they need at least six general transcription factors."],
+ ["Bacteria use a sigma factor to guide RNA polymerase; eukaryotes use general transcription factors",1,"Sigma factor directs bacterial RNA Pol to promoters; in eukaryotes at least six general transcription factors bind the promoter."],
+ ["Eukaryotes use one RNA polymerase for all genes; bacteria use three",0,"It is the other way around: bacteria have one type, eukaryotes have three."]]},
+
+{"ch":6,"p":"64","src":"review","q":"Which order shows how RNA polymerase adds one ribonucleotide to a growing transcript?","opts":[
+ ["3′–OH attacks the innermost phosphate → pyrophosphate released → incoming nucleotide checked for pairing → next nucleotide linked",0,"The nucleotide is checked for correct pairing before it is joined."],
+ ["Incoming nucleotide checked for pairing → 3′–OH attacks the innermost phosphate → pyrophosphate released → next nucleotide linked",1,"This is the order in Figure 4.18: accept a correctly paired nucleotide, attack by the 3′–OH, release P–P, then the chain can grow again."],
+ ["Incoming nucleotide checked for pairing → the 5′ phosphate of the chain attacks the new 3′–OH → pyrophosphate released → next nucleotide linked",0,"It is the 3′–OH of the growing chain that attacks the incoming triphosphate, which is why RNA grows 5′ to 3′."],
+ ["Pyrophosphate released → incoming nucleotide checked for pairing → 3′–OH attacks the innermost phosphate → next nucleotide linked",0,"Pyrophosphate is released as a result of the attack, not before it."]]},
+
+{"ch":8,"p":"65","src":"review","q":"Which of these is NOT part of eukaryotic RNA processing?","opts":[
+ ["Adding a 5′ cap",0,"The 5′ cap is the first modification listed in the notes."],
+ ["Adding a poly(A) tail to the 3′ end",0,"Polyadenylation is one of the three processing steps."],
+ ["Removing introns and joining the exons",0,"RNA splicing is one of the three processing steps."],
+ ["Removing exons and joining the introns",1,"This is backwards: introns are cut out and exons, the expressed sequences, are kept."]]},
+
+{"ch":8,"p":"66","src":"review","q":"Which role belongs to the 5′ cap but NOT to the poly(A) tail?","opts":[
+ ["Protecting the mRNA from exonucleases",0,"Both the cap and the tail protect the mRNA from exonucleases."],
+ ["Helping export the mRNA to the cytoplasm",0,"The notes list export as a role of the poly(A) tail."],
+ ["Letting the ribosome recognize the mRNA",1,"The notes say that without the 5′ cap the ribosome would not recognize the mRNA, so translation could not occur."],
+ ["Playing a part in transcription termination",0,"The notes list transcription termination as a role of the poly(A) tail."]]},
+
+{"ch":0,"p":"53","src":"new","q":"In Griffith's experiment, what did injecting heat-killed virulent bacteria alone show?","opts":[
+ ["That DNA from the dead cells carries the virulence trait",0,"Griffith did not identify the molecule; that came later."],
+ ["That the dead virulent cells by themselves could not cause disease",1,"The mouse stayed healthy, so the later death in the mixed injection could not be from the dead cells alone."],
+ ["That nonvirulent bacteria cannot cause pneumonia",0,"That was shown by injecting live nonvirulent bacteria."],
+ ["That heat turns nonvirulent cells into virulent cells",0,"Heat killed virulent cells; it did not change nonvirulent ones."]]},
+
+{"ch":0,"p":"54","src":"new","q":"Which conclusion could Griffith NOT draw from his 1928 experiment?","opts":[
+ ["Live virulent bacteria cause fatal pneumonia in mice",0,"Injection a showed this directly."],
+ ["Some molecule in the dead cells' debris carried information for virulence",0,"This was his conclusion."],
+ ["Nonvirulent cells can be transformed into virulent cells",0,"The mixed injection showed transformation."],
+ ["DNA is the molecule that carries the information for virulence",1,"The molecule was not identified at that time; DNA was identified later by Avery, MacLeod and McCarty."]]},
+
+{"ch":1,"p":"55","src":"new","q":"A DNA strand reads 5′-AACG-3′. Which is the SAME strand written starting from its other end?","opts":[
+ ["3′-GCAA-5′",1,"Reading the same strand backwards reverses the letters and swaps the end labels, like 5′-AGCT-3′ = 3′-TCGA-5′ in the notes."],
+ ["5′-GCAA-3′",0,"Reversing the letters without swapping the end labels gives a different sequence."],
+ ["3′-TTGC-5′",0,"This is the complementary strand, not the same strand."],
+ ["5′-TTGC-3′",0,"This uses complementary bases, so it is a different strand altogether."]]},
+
+{"ch":1,"p":"55","src":"new","q":"Figure 4.5 shows a nucleotide. Which feature tells you it comes from DNA and not RNA?","opts":[
+ ["The phosphate group attached to the 5′ carbon",0,"DNA and RNA nucleotides both have the phosphate on the 5′ carbon."],
+ ["The base attached to the 1′ carbon",0,"In both DNA and RNA the base is on the 1′ carbon."],
+ ["Only hydrogens on the 2′ carbon of the sugar",1,"No oxygen at the 2′ carbon means deoxyribose, so it is DNA."],
+ ["A hydroxyl group on the 3′ carbon of the sugar",0,"Both sugars have a 3′–OH; it is where the next nucleotide is added."]]},
+
+{"ch":2,"p":"56","src":"new","q":"According to Figure 4.8, one complete turn of the DNA double helix is:","opts":[
+ ["2 nm long and contains about 10 base pairs",0,"2 nm (20 Å) is the diameter of the helix, not the length of a turn."],
+ ["3.4 nm long and contains about 20 base pairs",0,"A turn holds about 10 base pairs."],
+ ["34 nm long and contains about 100 base pairs",0,"A turn is 34 Å, which is 3.4 nm, not 34 nm."],
+ ["3.4 nm long and contains about 10 base pairs",1,"The notes give one turn as 34 Å = 3.4 nm, or 10 base pairs."]]},
+
+{"ch":2,"p":"56","src":"new","q":"Which statement about the DNA double helix is NOT correct?","opts":[
+ ["The bases sit on the outside and the sugar-phosphate backbones point inward",1,"It is the reverse: the backbones wind around the outside and the bases point inward."],
+ ["The two strands coil around each other to the right",0,"The notes describe a helix that coils to the right."],
+ ["The two strands run in opposite directions",0,"The strands are antiparallel."],
+ ["Its outer contours form a major and a minor groove",0,"The notes describe this uneven pair of grooves."]]},
+
+{"ch":2,"p":"57","src":"new","q":"Four DNA molecules have the same length. Which would need the most energy to separate its two strands?","opts":[
+ ["One that is 70% A–T pairs",0,"A–T pairs have only 2 hydrogen bonds, so more of them makes the strands easier to separate."],
+ ["One that is 70% G–C pairs",1,"G–C pairs have 3 hydrogen bonds compared with 2 for A–T, so the most G–C means the most H-bonds to break."],
+ ["One that is 50% G–C pairs",0,"This has fewer G–C pairs than the 70% G–C molecule."],
+ ["One that is 40% G–C pairs",0,"This has even fewer three-bond G–C pairs."]]},
+
+{"ch":2,"p":"53","src":"new","q":"Which order shows the levels of chromosome packing in Figure 4.1, from smallest to largest?","opts":[
+ ["DNA → chromatin fiber → nucleosome fiber → coiled coil → coiled chromatin fiber → condensed chromatid",0,"The nucleosome fiber (10 nm) comes before the 30 nm chromatin fiber, and coiled chromatin (300 nm) before the coiled coil (700 nm)."],
+ ["Nucleosome fiber → DNA → chromatin fiber → coiled chromatin fiber → condensed chromatid → coiled coil",0,"The 2 nm DNA molecule is the smallest level, and the condensed chromatid (1400 nm) is the largest."],
+ ["DNA → nucleosome fiber → chromatin fiber → coiled chromatin fiber → coiled coil → condensed chromatid",1,"2 nm → 10 nm → 30 nm → 300 nm → 700 nm → 1400 nm."],
+ ["DNA → nucleosome fiber → coiled coil → chromatin fiber → condensed chromatid → coiled chromatin fiber",0,"The 30 nm chromatin fiber comes before the 700 nm coiled coil, and the chromatid is the last level."]]},
+
+{"ch":3,"p":"59","src":"new","q":"A drug blocks the export of RNA through nuclear pores. In which cells would protein synthesis be directly affected?","opts":[
+ ["Eukaryotic cells, because their mRNA is made in the nucleus but translated in the cytoplasm",1,"In eukaryotes the mRNA has to leave the nucleus to reach the ribosomes."],
+ ["Prokaryotic cells, because their ribosomes are found inside the nucleus",0,"Prokaryotes have no nucleus; both transcription and translation happen in the cytoplasm."],
+ ["Both cell types equally, because both carry out transcription in a nucleus",0,"Only eukaryotes have a nucleus."],
+ ["Neither cell type, because translation takes place inside the nucleus",0,"Translation takes place on ribosomes in the cytoplasm."]]},
+
+{"ch":3,"p":"58","src":"new","q":"A gene is described as turned off in a liver cell. What does this mean?","opts":[
+ ["The gene has been removed from the liver cell's genome",0,"The DNA sequence is still there; it is just not being expressed."],
+ ["The gene is present, but its functional product is not being made",1,"Gene expression is making a functional product; a gene that is not expressed is turned off, and this is regulated."],
+ ["The gene's DNA is being translated straight into protein instead",0,"DNA is never translated directly; it is transcribed into RNA first."],
+ ["The gene is being copied into more DNA instead of into RNA",0,"Copying DNA is replication, not what turned off means."]]},
+
+{"ch":4,"p":"60","src":"new","q":"Figure 4.12 compares uracil and thymine. How do they differ?","opts":[
+ ["Uracil has a hydroxyl (–OH) where thymine has a hydrogen",0,"An –OH versus –H difference is how ribose differs from deoxyribose, not the bases."],
+ ["Uracil is a double-ring purine and thymine is a single-ring pyrimidine",0,"Both are single-ring pyrimidines."],
+ ["Uracil has a hydrogen (–H) where thymine has a methyl (–CH₃) group",1,"Figure 4.12b shows this single difference between the two bases."],
+ ["Uracil pairs with guanine while thymine pairs with adenine",0,"Uracil pairs with adenine, taking thymine's place in RNA."]]},
+
+{"ch":5,"p":"62","src":"new","q":"In a eukaryotic gene, where is the first nucleotide to be transcribed usually found?","opts":[
+ ["About 25 base pairs away from the TATA box",1,"The notes say the first transcribed nucleotide is usually about 25 bp from the TATA box."],
+ ["Inside the TATA box, at its first T",0,"The TATA box is part of the promoter where proteins bind; transcription starts a short distance away."],
+ ["At the terminator sequence",0,"The terminator is where transcription ends."],
+ ["At the enhancer, where activator proteins bind",0,"Enhancers bind activators, often far from where transcription starts."]]},
+
+{"ch":5,"p":"62","src":"new","q":"Figure 4.14 shows two genes on the same DNA molecule being transcribed in opposite directions. What does this show?","opts":[
+ ["For some genes, RNA grows in the 3′ to 5′ direction",0,"RNA always grows 5′ to 3′; only the template strand changes."],
+ ["Both strands of a single gene are always transcribed",0,"Only one strand of a gene, the template strand, is copied."],
+ ["Which DNA strand is the template can differ from one gene to the next",1,"Each gene's promoter sets the direction, so the template strand can be different for neighbouring genes."],
+ ["Promoters are single-stranded sequences found on one strand only",0,"Promoters are conserved double-stranded DNA sequences."]]},
+
+{"ch":5,"p":"62","src":"new","q":"A mutation stops transcriptional activator proteins from binding to the enhancer of a eukaryotic gene. What is the most likely effect?","opts":[
+ ["Sigma factor can no longer guide RNA polymerase to the promoter",0,"Sigma factor works in bacteria, not eukaryotes."],
+ ["The gene is transcribed from the nontemplate strand instead",0,"The enhancer does not decide which strand is the template."],
+ ["The mRNA is still made normally but lacks a 5′ cap",0,"Capping is RNA processing, not something enhancers control."],
+ ["Less transcription of that gene, because RNA Pol II is not recruited well",1,"Activators on enhancers recruit RNA Pol II through DNA looping and the mediator, so without them initiation drops."]]},
+
+{"ch":6,"p":"61","src":"new","q":"The template strand of a gene reads 3′-TACGGA-5′. What is the RNA transcript?","opts":[
+ ["5′-UACGGA-3′",0,"This copies the template's letters with U for T; the RNA must be complementary to the template."],
+ ["5′-AUGCCU-3′",1,"Pair each base (T→A, A→U, C→G, G→C) and write it antiparallel, 5′ to 3′."],
+ ["3′-AUGCCU-5′",0,"The bases are right but the ends are reversed; RNA antiparallel to a 3′→5′ template runs 5′→3′."],
+ ["5′-ATGCCT-3′",0,"This contains T, so it is DNA (the nontemplate strand), not RNA."]]},
+
+{"ch":6,"p":"63","src":"new","q":"Which is NOT one of the channels in RNA polymerase described in your notes?","opts":[
+ ["A channel for incoming ribonucleotide triphosphates",0,"The notes say RNA nucleotide triphosphates enter via channels."],
+ ["A channel for amino acids to enter and be linked",1,"Amino acids are linked during translation on ribosomes, not by RNA polymerase."],
+ ["A channel for the DNA double helix to enter and exit",0,"This channel is listed in the notes."],
+ ["A channel for the growing mRNA to exit",0,"This channel is listed in the notes."]]},
+
+{"ch":7,"p":"65","src":"new","q":"According to your notes, why must a eukaryotic primary transcript be processed when a prokaryotic one does not?","opts":[
+ ["Eukaryotic RNA polymerase makes many errors that processing repairs",0,"Processing is not described as error repair."],
+ ["The nuclear membrane separates transcription from translation, so the message must be modified to leave the nucleus",1,"The notes: the nuclear membrane adds a layer of complexity, and the primary transcript is modified so it can move to the cytoplasm."],
+ ["Prokaryotic mRNA is polycistronic, so it can be translated without ribosomes",0,"Prokaryotic mRNA is still translated by ribosomes."],
+ ["Eukaryotic genes lack promoters, so a cap is needed to mark the start",0,"Eukaryotic genes do have promoters, such as the TATA box."]]},
+
+{"ch":8,"p":"66","src":"new","q":"About how many adenines are added to make the poly(A) tail?","opts":[
+ ["About 25",0,"25 bp is the usual distance from the TATA box to the start site."],
+ ["About 14",0,"14 bp is the length of the transcription bubble."],
+ ["About 2500",0,"This is ten times too many."],
+ ["About 250",1,"The notes say about 250 consecutive adenines are added to the 3′ end."]]},
+
+{"ch":8,"p":"66","src":"new","q":"A eukaryotic mRNA is made without a 5′ cap. What is the most likely result?","opts":[
+ ["The ribosome does not recognize it, so it is not translated, and it is broken down more easily",1,"The cap is needed for ribosome recognition and protects the mRNA from exonucleases."],
+ ["The gene cannot be transcribed at all, so no RNA is made",0,"The cap is added to a transcript that has already been made."],
+ ["It is translated inside the nucleus instead of the cytoplasm",0,"Translation happens on ribosomes in the cytoplasm."],
+ ["Its exons are cut out and its introns are kept",0,"The cap does not reverse splicing; introns are always the parts removed."]]},
+
+{"ch":9,"p":"65","src":"new","q":"Which order takes a eukaryotic gene from DNA to protein?","opts":[
+ ["Pol II starts at the promoter → mRNA exported → cap, splicing and poly(A) added in the cytoplasm → translation on ribosomes",0,"Processing happens in the nucleus, before the mRNA is exported (Figure 4.11)."],
+ ["Activators bind the enhancer and Pol II starts at the promoter → primary transcript → cap, splicing, poly(A) → mRNA exported → translation",1,"Initiation, transcription, processing in the nucleus, export, then translation in the cytoplasm."],
+ ["Sigma factor guides Pol II to the promoter → primary transcript → translation begins in the nucleus → splicing",0,"Sigma factor is bacterial, and eukaryotic translation happens in the cytoplasm."],
+ ["Ribosomes bind the primary transcript in the nucleus → cap added → splicing → mRNA exported",0,"Ribosomes translate in the cytoplasm, after processing and export."]]},
+
+{"ch":9,"p":"61","src":"new","q":"Which statement is true of transcription in BOTH prokaryotes and eukaryotes?","opts":[
+ ["It takes place inside the nucleus",0,"Prokaryotes have no nucleus; they transcribe in the cytoplasm."],
+ ["A sigma factor directs RNA polymerase to the promoter",0,"Sigma factor is only bacterial; eukaryotes use general transcription factors."],
+ ["The primary transcript is spliced to remove introns",0,"Splicing is part of eukaryotic RNA processing; the prokaryotic primary transcript is already the mRNA."],
+ ["RNA is made 5′ to 3′ from a DNA template using ribonucleotide triphosphates",1,"The notes say the process is similar in both, with the same three requirements and the same direction of growth."]]}
+]
